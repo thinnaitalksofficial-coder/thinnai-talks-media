@@ -1,0 +1,73 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 1.0,
+ "voices": {
+  "c1": {
+   "speaker": "ashok_hi_character",
+   "model": "bulbul:v4-flash",
+   "pitch": 0.25,
+   "pace": 1.1
+  },
+  "c2": {
+   "speaker": "ashok_hi_character",
+   "model": "bulbul:v4-flash",
+   "pitch": 0.45,
+   "pace": 1.15
+  },
+  "c3": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.1
+  },
+  "c4": {
+   "speaker": "advait",
+   "pitch": 0.5,
+   "pace": 1.15
+  },
+  "c5": {
+   "speaker": "advait_hi_character",
+   "model": "bulbul:v4-flash",
+   "pace": 1.1
+  },
+  "c6": {
+   "speaker": "advait_hi_character",
+   "model": "bulbul:v4-flash",
+   "pitch": 0.35,
+   "pace": 1.15
+  }
+ },
+ "lines": [
+  {
+   "id": "c1",
+   "who": "c1",
+   "text": "அப்போ நாங்களும் உங்களுக்கு சொல்லிக் கொடுக்கலாமா பாட்டி?"
+  },
+  {
+   "id": "c2",
+   "who": "c2",
+   "text": "அப்போ நாங்களும் உங்களுக்கு சொல்லிக் கொடுக்கலாமா பாட்டி?"
+  },
+  {
+   "id": "c3",
+   "who": "c3",
+   "text": "அப்போ நாங்களும் உங்களுக்கு சொல்லிக் கொடுக்கலாமா பாட்டி?"
+  },
+  {
+   "id": "c4",
+   "who": "c4",
+   "text": "அப்போ நாங்களும் உங்களுக்கு சொல்லிக் கொடுக்கலாமா பாட்டி?"
+  },
+  {
+   "id": "c5",
+   "who": "c5",
+   "text": "அப்போ நாங்களும் உங்களுக்கு சொல்லிக் கொடுக்கலாமா பாட்டி?"
+  },
+  {
+   "id": "c6",
+   "who": "c6",
+   "text": "அப்போ நாங்களும் உங்களுக்கு சொல்லிக் கொடுக்கலாமா பாட்டி?"
+  }
+ ]
+}
