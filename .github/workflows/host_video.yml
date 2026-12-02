@@ -1,0 +1,21 @@
+name: Host finished videos
+# Push finished files to a branch named stage/<post-id>. This moves them into a public
+# release (direct download links for Windsor.ai) and deletes the branch.
+on:
+  push:
+    branches: ["stage/**"]
+permissions:
+  contents: write
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          id="${GITHUB_REF_NAME#stage/}"
+          files=$(ls stage/* 2>/dev/null)
+          [ -n "$files" ] || { echo "no files in stage/"; exit 1; }
+          gh release create "post-$id" $files --title "post-$id" --notes "Temporary hosting; deleted after posting"
+          git push origin --delete "$GITHUB_REF_NAME"

@@ -1,0 +1,23 @@
+name: Sarvam - make voice
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "Batch folder under jobs/ holding voice.json (e.g. S06_P1)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/sarvam_tts.py "jobs/${{ inputs.batch }}/voice.json" out
+      - run: |
+          cd out && zip -q lines.zip $(ls *.wav | grep -v '^voice.wav$')
+          tag="voice-${{ inputs.batch }}-${{ github.run_number }}"
+          gh release create "$tag" voice.wav timings.json lines.zip --title "$tag" --notes "Sarvam voice for ${{ inputs.batch }}"

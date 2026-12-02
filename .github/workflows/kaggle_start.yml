@@ -1,0 +1,37 @@
+name: Kaggle - start clip batch
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "Batch folder under jobs/ (e.g. S06_P1)"
+        required: true
+permissions:
+  contents: read
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q kaggle
+      - id: prep
+        run: python tools/kaggle_prepare.py "jobs/${{ inputs.batch }}"
+      - name: Upload shot images as a Kaggle dataset
+        run: |
+          if kaggle datasets status "${{ steps.prep.outputs.dataset }}" >/dev/null 2>&1; then
+            kaggle datasets version -p build/dataset -m "batch ${{ inputs.batch }}" --dir-mode zip
+          else
+            kaggle datasets create -p build/dataset --dir-mode zip
+          fi
+          for i in $(seq 1 40); do
+            s=$(kaggle datasets status "${{ steps.prep.outputs.dataset }}" 2>&1 || true); echo "dataset: $s"
+            [ "$s" = "ready" ] && break; sleep 15
+          done
+      - name: Start the notebook on Kaggle GPUs (2x T4)
+        run: kaggle kernels push -p build/kernel
+      - run: echo "Started ${{ steps.prep.outputs.kernel }}. Run 'Kaggle - collect clips' when it finishes."
