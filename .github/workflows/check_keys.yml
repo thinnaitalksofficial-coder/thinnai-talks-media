@@ -1,0 +1,26 @@
+name: Check keys
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+    steps:
+      - run: pip install -q kaggle
+      - name: Kaggle
+        run: |
+          [ -n "$KAGGLE_USERNAME" ] && [ -n "$KAGGLE_KEY" ] || { echo "KAGGLE secrets missing"; exit 1; }
+          kaggle kernels list --mine --page-size 3 && echo "KAGGLE OK"
+      - name: Sarvam
+        if: always()
+        run: |
+          [ -n "$SARVAM_API_KEY" ] || { echo "SARVAM_API_KEY missing"; exit 1; }
+          code=$(curl -s -o /tmp/r.json -w "%{http_code}" https://api.sarvam.ai/text-to-speech \
+            -H "api-subscription-key: $SARVAM_API_KEY" -H "Content-Type: application/json" \
+            -d '{"text":"வணக்கம்","language_code":"ta-IN","speaker":"ishita","model":"bulbul:v3"}')
+          echo "Sarvam HTTP $code"; head -c 200 /tmp/r.json | grep -v audios || true
+          [ "$code" = "200" ] && echo "SARVAM OK"
