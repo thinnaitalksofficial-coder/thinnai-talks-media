@@ -16,7 +16,9 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/sarvam_tts.py "jobs/${{ inputs.batch }}/voice.json" out
+      - env:
+          SKIP_FAILED: ${{ contains(inputs.batch, 'test') && '1' || '' }}
+        run: python3 tools/sarvam_tts.py "jobs/${{ inputs.batch }}/voice.json" out
       - run: |
           cd out && zip -q lines.zip $(ls *.wav | grep -v '^voice.wav$')
           tag="voice-${{ inputs.batch }}-${{ github.run_number }}"

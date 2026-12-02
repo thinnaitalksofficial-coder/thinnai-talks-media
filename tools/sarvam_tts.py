@@ -50,6 +50,8 @@ def tts(text, voice):
             msg = e.read().decode()[:400]
             if e.code in (429, 500, 502, 503) and attempt < 3:
                 time.sleep(5 * (attempt + 1)); continue
+            if os.environ.get("SKIP_FAILED"):
+                print(f"SKIP {voice['speaker']}: {e.code} {msg}"); return None
             raise SystemExit(f"Sarvam error {e.code} on line: {text[:40]}... {msg}")
 
 
@@ -57,6 +59,8 @@ frames, timings, t = [], [], 0.0
 params = None
 for line in cfg["lines"]:
     wav_bytes = tts(line["text"], cfg["voices"][line["who"]])
+    if wav_bytes is None:
+        continue
     open(os.path.join(out, f"{line['id']}.wav"), "wb").write(wav_bytes)
     with wave.open(io.BytesIO(wav_bytes)) as w:
         if params is None:
