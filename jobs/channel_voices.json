@@ -1,0 +1,6 @@
+{
+ "_note": "Locked channel voices (Sriram, 3 Dec 2026). Copy into each jobs/<batch>/voice.json and give every line a mood: calm, curious, excited, happy, surprised, mystery, sad, teasing.",
+ "paati": {"speaker": "aditi_en_stories", "model": "bulbul:v4-flash", "pace": 1.0},
+ "kavin": {"speaker": "advait", "pitch": 0.3, "pace": 1.05},
+ "malar": {"speaker": "kavya", "pace": 1.05}
+}
