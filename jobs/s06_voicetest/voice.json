@@ -1,0 +1,93 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.8,
+ "voices": {
+  "anand": {
+   "speaker": "anand"
+  },
+  "gokul": {
+   "speaker": "gokul"
+  },
+  "ratan": {
+   "speaker": "ratan"
+  },
+  "mani": {
+   "speaker": "mani"
+  },
+  "vijay": {
+   "speaker": "vijay"
+  },
+  "rahul": {
+   "speaker": "rahul"
+  },
+  "kabir": {
+   "speaker": "kabir"
+  },
+  "ritu_malar": {
+   "speaker": "ritu",
+   "pace": 1.1
+  },
+  "kavya": {
+   "speaker": "kavya",
+   "pace": 1.1
+  },
+  "shreya": {
+   "speaker": "shreya",
+   "pace": 1.1
+  }
+ },
+ "lines": [
+  {
+   "id": "anand",
+   "who": "anand",
+   "text": "ஒரு பாத்திரம் நிறைய சுடு தண்ணி கொண்டு வாங்க!"
+  },
+  {
+   "id": "gokul",
+   "who": "gokul",
+   "text": "ஐயா! அது என் பணப்பை! திருப்பிக் குடுங்க!"
+  },
+  {
+   "id": "ratan",
+   "who": "ratan",
+   "text": "ஐயா! அது என் பணப்பை! திருப்பிக் குடுங்க!"
+  },
+  {
+   "id": "mani",
+   "who": "mani",
+   "text": "ஒரு பாத்திரம் நிறைய சுடு தண்ணி கொண்டு வாங்க!"
+  },
+  {
+   "id": "vijay",
+   "who": "vijay",
+   "text": "ஒரு பாத்திரம் நிறைய சுடு தண்ணி கொண்டு வாங்க!"
+  },
+  {
+   "id": "rahul",
+   "who": "rahul",
+   "text": "ஐயா! அது என் பணப்பை! திருப்பிக் குடுங்க!"
+  },
+  {
+   "id": "kabir",
+   "who": "kabir",
+   "text": "ஒரு பாத்திரம் நிறைய சுடு தண்ணி கொண்டு வாங்க!"
+  },
+  {
+   "id": "ritu_malar",
+   "who": "ritu_malar",
+   "text": "சுடு தண்ணியா? அது எதுக்கு பாட்டி?"
+  },
+  {
+   "id": "kavya",
+   "who": "kavya",
+   "text": "சுடு தண்ணியா? அது எதுக்கு பாட்டி?"
+  },
+  {
+   "id": "shreya",
+   "who": "shreya",
+   "text": "சுடு தண்ணியா? அது எதுக்கு பாட்டி?"
+  }
+ ]
+}
