@@ -1,0 +1,265 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.4,
+ "voices": {
+  "A_paati": {
+   "speaker": "aditi_en_stories",
+   "model": "bulbul:v4-flash",
+   "pace": 1.0
+  },
+  "A_malar": {
+   "speaker": "shreya",
+   "pace": 1.05
+  },
+  "A_kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  },
+  "B_paati": {
+   "speaker": "ritu",
+   "pace": 1.0
+  },
+  "B_malar": {
+   "speaker": "kavya",
+   "pace": 1.05
+  },
+  "B_kavin": {
+   "speaker": "aayan",
+   "pace": 1.05
+  },
+  "C_paati": {
+   "speaker": "priya",
+   "pace": 1.0
+  },
+  "C_malar": {
+   "speaker": "suhani",
+   "pace": 1.05
+  },
+  "C_kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  }
+ },
+ "lines": [
+  {
+   "id": "A_s1",
+   "who": "A_paati",
+   "text": "பச்சைப் பெட்டிக்குள்ள வெள்ளைப் பெட்டி… வெள்ளைப் பெட்டிக்குள்ள குடிக்கத் தண்ணி! அது என்ன?",
+   "mood": "mystery"
+  },
+  {
+   "id": "A_s2a",
+   "who": "A_kavin",
+   "text": "பாட்டி, ரொம்பத் தாகமா இருக்கு!",
+   "mood": "excited"
+  },
+  {
+   "id": "A_s2b",
+   "who": "A_paati",
+   "text": "குடத்துல தண்ணி தீர்ந்துடுச்சு. ஆனா ஒரு பெட்டிக்குள்ள இனிப்பான தண்ணி இருக்கு!",
+   "mood": "teasing"
+  },
+  {
+   "id": "A_s3a",
+   "who": "A_malar",
+   "text": "இந்தப் பச்சைப் பெட்டியா பாட்டி? அய்யோ, இதுல துணிதான் இருக்கு!",
+   "mood": "surprised"
+  },
+  {
+   "id": "A_s3b",
+   "who": "A_paati",
+   "text": "அது துணிப் பெட்டி, கண்ணு!",
+   "mood": "happy"
+  },
+  {
+   "id": "A_s4a",
+   "who": "A_kavin",
+   "text": "பாட்டி, அது மரத்துல தொங்குமா?",
+   "mood": "curious"
+  },
+  {
+   "id": "A_s4b",
+   "who": "A_paati",
+   "text": "ஆமா! உசரமான மரத்துல கொத்துக் கொத்தாத் தொங்கும்.",
+   "mood": "teasing"
+  },
+  {
+   "id": "A_s5a",
+   "who": "A_kavin",
+   "text": "நீங்க சொல்லுங்க!",
+   "mood": "excited"
+  },
+  {
+   "id": "A_s5b",
+   "who": "A_malar",
+   "text": "மூணு… ரெண்டு… ஒண்ணு…",
+   "mood": "excited"
+  },
+  {
+   "id": "A_s6",
+   "who": "A_paati",
+   "text": "இளநீர்! வெளிய பச்சை, உள்ள வெள்ளை, நடுவுல இனிப்பான தண்ணி!",
+   "mood": "happy"
+  },
+  {
+   "id": "A_s7a",
+   "who": "A_malar",
+   "text": "நாளைக்கு இன்னொரு விடுகதை வேணும்!",
+   "mood": "excited"
+  },
+  {
+   "id": "A_s7b",
+   "who": "A_paati",
+   "text": "சரி! தண்ணியில பிறக்கும், தண்ணியிலயே கரையும்… அது என்ன? நாளைக்குப் பார்ப்போம்!",
+   "mood": "mystery"
+  },
+  {
+   "id": "B_s1",
+   "who": "B_paati",
+   "text": "பச்சைப் பெட்டிக்குள்ள வெள்ளைப் பெட்டி… வெள்ளைப் பெட்டிக்குள்ள குடிக்கத் தண்ணி! அது என்ன?",
+   "mood": "mystery"
+  },
+  {
+   "id": "B_s2a",
+   "who": "B_kavin",
+   "text": "பாட்டி, ரொம்பத் தாகமா இருக்கு!",
+   "mood": "excited"
+  },
+  {
+   "id": "B_s2b",
+   "who": "B_paati",
+   "text": "குடத்துல தண்ணி தீர்ந்துடுச்சு. ஆனா ஒரு பெட்டிக்குள்ள இனிப்பான தண்ணி இருக்கு!",
+   "mood": "teasing"
+  },
+  {
+   "id": "B_s3a",
+   "who": "B_malar",
+   "text": "இந்தப் பச்சைப் பெட்டியா பாட்டி? அய்யோ, இதுல துணிதான் இருக்கு!",
+   "mood": "surprised"
+  },
+  {
+   "id": "B_s3b",
+   "who": "B_paati",
+   "text": "அது துணிப் பெட்டி, கண்ணு!",
+   "mood": "happy"
+  },
+  {
+   "id": "B_s4a",
+   "who": "B_kavin",
+   "text": "பாட்டி, அது மரத்துல தொங்குமா?",
+   "mood": "curious"
+  },
+  {
+   "id": "B_s4b",
+   "who": "B_paati",
+   "text": "ஆமா! உசரமான மரத்துல கொத்துக் கொத்தாத் தொங்கும்.",
+   "mood": "teasing"
+  },
+  {
+   "id": "B_s5a",
+   "who": "B_kavin",
+   "text": "நீங்க சொல்லுங்க!",
+   "mood": "excited"
+  },
+  {
+   "id": "B_s5b",
+   "who": "B_malar",
+   "text": "மூணு… ரெண்டு… ஒண்ணு…",
+   "mood": "excited"
+  },
+  {
+   "id": "B_s6",
+   "who": "B_paati",
+   "text": "இளநீர்! வெளிய பச்சை, உள்ள வெள்ளை, நடுவுல இனிப்பான தண்ணி!",
+   "mood": "happy"
+  },
+  {
+   "id": "B_s7a",
+   "who": "B_malar",
+   "text": "நாளைக்கு இன்னொரு விடுகதை வேணும்!",
+   "mood": "excited"
+  },
+  {
+   "id": "B_s7b",
+   "who": "B_paati",
+   "text": "சரி! தண்ணியில பிறக்கும், தண்ணியிலயே கரையும்… அது என்ன? நாளைக்குப் பார்ப்போம்!",
+   "mood": "mystery"
+  },
+  {
+   "id": "C_s1",
+   "who": "C_paati",
+   "text": "பச்சைப் பெட்டிக்குள்ள வெள்ளைப் பெட்டி… வெள்ளைப் பெட்டிக்குள்ள குடிக்கத் தண்ணி! அது என்ன?",
+   "mood": "mystery"
+  },
+  {
+   "id": "C_s2a",
+   "who": "C_kavin",
+   "text": "பாட்டி, ரொம்பத் தாகமா இருக்கு!",
+   "mood": "excited"
+  },
+  {
+   "id": "C_s2b",
+   "who": "C_paati",
+   "text": "குடத்துல தண்ணி தீர்ந்துடுச்சு. ஆனா ஒரு பெட்டிக்குள்ள இனிப்பான தண்ணி இருக்கு!",
+   "mood": "teasing"
+  },
+  {
+   "id": "C_s3a",
+   "who": "C_malar",
+   "text": "இந்தப் பச்சைப் பெட்டியா பாட்டி? அய்யோ, இதுல துணிதான் இருக்கு!",
+   "mood": "surprised"
+  },
+  {
+   "id": "C_s3b",
+   "who": "C_paati",
+   "text": "அது துணிப் பெட்டி, கண்ணு!",
+   "mood": "happy"
+  },
+  {
+   "id": "C_s4a",
+   "who": "C_kavin",
+   "text": "பாட்டி, அது மரத்துல தொங்குமா?",
+   "mood": "curious"
+  },
+  {
+   "id": "C_s4b",
+   "who": "C_paati",
+   "text": "ஆமா! உசரமான மரத்துல கொத்துக் கொத்தாத் தொங்கும்.",
+   "mood": "teasing"
+  },
+  {
+   "id": "C_s5a",
+   "who": "C_kavin",
+   "text": "நீங்க சொல்லுங்க!",
+   "mood": "excited"
+  },
+  {
+   "id": "C_s5b",
+   "who": "C_malar",
+   "text": "மூணு… ரெண்டு… ஒண்ணு…",
+   "mood": "excited"
+  },
+  {
+   "id": "C_s6",
+   "who": "C_paati",
+   "text": "இளநீர்! வெளிய பச்சை, உள்ள வெள்ளை, நடுவுல இனிப்பான தண்ணி!",
+   "mood": "happy"
+  },
+  {
+   "id": "C_s7a",
+   "who": "C_malar",
+   "text": "நாளைக்கு இன்னொரு விடுகதை வேணும்!",
+   "mood": "excited"
+  },
+  {
+   "id": "C_s7b",
+   "who": "C_paati",
+   "text": "சரி! தண்ணியில பிறக்கும், தண்ணியிலயே கரையும்… அது என்ன? நாளைக்குப் பார்ப்போம்!",
+   "mood": "mystery"
+  }
+ ]
+}

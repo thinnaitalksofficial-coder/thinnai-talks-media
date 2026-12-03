@@ -57,8 +57,36 @@ def tts(text, voice):
 
 frames, timings, t = [], [], 0.0
 params = None
+# Voice modulation: a line may carry "mood" (preset below) and/or its own
+# pace / pitch / loudness / temperature, applied on top of the character's voice.
+MOODS = {
+    "calm":      {"pace": 1.00, "pitch": 0.00, "loudness": 1.0, "temperature": 0.5},
+    "curious":   {"pace": 1.05, "pitch": 0.10, "loudness": 1.0, "temperature": 0.8},
+    "excited":   {"pace": 1.12, "pitch": 0.20, "loudness": 1.2, "temperature": 0.9},
+    "happy":     {"pace": 1.08, "pitch": 0.15, "loudness": 1.1, "temperature": 0.9},
+    "surprised": {"pace": 1.10, "pitch": 0.25, "loudness": 1.1, "temperature": 0.9},
+    "mystery":   {"pace": 0.94, "pitch": -0.05, "loudness": 0.9, "temperature": 0.6},
+    "sad":       {"pace": 0.90, "pitch": -0.10, "loudness": 0.9, "temperature": 0.6},
+    "teasing":   {"pace": 1.04, "pitch": 0.08, "loudness": 1.0, "temperature": 0.9},
+}
+
+
+def line_voice(line):
+    v = dict(cfg["voices"][line["who"]])
+    m = MOODS.get(line.get("mood", ""), None)
+    if m:
+        v["pace"] = round(v.get("pace", 1.0) * m["pace"], 3)
+        v["pitch"] = round(max(-0.75, min(0.75, v.get("pitch", 0.0) + m["pitch"])), 3)
+        v["loudness"] = round(v.get("loudness", 1.0) * m["loudness"], 3)
+        v.setdefault("temperature", m["temperature"])
+    for k in ("pace", "pitch", "loudness", "temperature"):
+        if k in line:
+            v[k] = line[k]
+    return v
+
+
 for line in cfg["lines"]:
-    wav_bytes = tts(line["text"], cfg["voices"][line["who"]])
+    wav_bytes = tts(line["text"], line_voice(line))
     if wav_bytes is None:
         continue
     open(os.path.join(out, f"{line['id']}.wav"), "wb").write(wav_bytes)
