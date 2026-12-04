@@ -1,0 +1,96 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.4,
+ "voices": {
+  "paati": {
+   "speaker": "aditi_en_stories",
+   "model": "bulbul:v4-flash",
+   "pace": 1.0
+  },
+  "kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  },
+  "malar": {
+   "speaker": "kavya",
+   "pace": 1.05
+  }
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "who": "paati",
+   "text": "தண்ணியில பிறக்கும், தண்ணியிலயே கரையும்… அது என்ன?",
+   "mood": "mystery"
+  },
+  {
+   "id": "s2a",
+   "who": "kavin",
+   "text": "பாட்டி, இந்தக் கஞ்சி சப்புன்னு இருக்கு!",
+   "mood": "surprised"
+  },
+  {
+   "id": "s2b",
+   "who": "paati",
+   "text": "ஒரு பொருள் இல்லாட்டி, எந்தச் சாப்பாட்டுக்கும் ருசியே இருக்காது. அது என்னன்னு சொல்லுங்க பார்ப்போம்!",
+   "mood": "teasing"
+  },
+  {
+   "id": "s3a",
+   "who": "malar",
+   "text": "எனக்குத் தெரியும்! சர்க்கரை!",
+   "mood": "excited"
+  },
+  {
+   "id": "s3b",
+   "who": "kavin",
+   "text": "சர்க்கரைக் கஞ்சியா? அய்யோ, வேணாம் பாட்டி!",
+   "mood": "surprised"
+  },
+  {
+   "id": "s4a",
+   "who": "kavin",
+   "text": "பாட்டி, அது கடல்ல இருந்து வருமா?",
+   "mood": "curious"
+  },
+  {
+   "id": "s4b",
+   "who": "paati",
+   "text": "ஆமா! கடல் தண்ணியை வெயில்ல காய வச்சா, வெள்ளை வெள்ளையா குவியும்.",
+   "mood": "teasing"
+  },
+  {
+   "id": "s5a",
+   "who": "kavin",
+   "text": "நீங்க சொல்லுங்க!",
+   "mood": "excited"
+  },
+  {
+   "id": "s5b",
+   "who": "malar",
+   "text": "மூணு… ரெண்டு… ஒண்ணு…",
+   "mood": "excited"
+  },
+  {
+   "id": "s6",
+   "who": "paati",
+   "text": "உப்பு! கடல் தண்ணியில பிறக்கும், நம்ம கஞ்சியில கரையும்!",
+   "mood": "happy"
+  },
+  {
+   "id": "s7a",
+   "who": "kavin",
+   "text": "இப்போ கஞ்சி சூப்பரா இருக்கு!",
+   "mood": "happy"
+  },
+  {
+   "id": "s7b",
+   "who": "paati",
+   "text": "நாளைக்கு விடுகதை: கழுத்து உண்டு, தலை இல்லை; கை உண்டு, விரல் இல்லை… அது என்ன? நாளைக்குப் பார்ப்போம்!",
+   "mood": "mystery"
+  }
+ ]
+}

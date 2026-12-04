@@ -1,0 +1,96 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.4,
+ "voices": {
+  "paati": {
+   "speaker": "aditi_en_stories",
+   "model": "bulbul:v4-flash",
+   "pace": 1.0
+  },
+  "kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  },
+  "malar": {
+   "speaker": "kavya",
+   "pace": 1.05
+  }
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "who": "paati",
+   "text": "கழுத்து உண்டு, தலை இல்லை; கை உண்டு, விரல் இல்லை… அது என்ன?",
+   "mood": "mystery"
+  },
+  {
+   "id": "s2a",
+   "who": "kavin",
+   "text": "பாட்டி, இந்த மூட்டைக்குள்ள என்ன இருக்கு?",
+   "mood": "curious"
+  },
+  {
+   "id": "s2b",
+   "who": "paati",
+   "text": "ஒரு விடுகதை சொல்றேன். சரியா சொன்னா, இது உனக்குத்தான்!",
+   "mood": "teasing"
+  },
+  {
+   "id": "s3a",
+   "who": "malar",
+   "text": "நான் சொல்றேன்! ஜாடி! ஜாடிக்குக் கழுத்து இருக்கே!",
+   "mood": "excited"
+  },
+  {
+   "id": "s3b",
+   "who": "paati",
+   "text": "ஜாடிக்குக் கை இருக்கா, கண்ணு?",
+   "mood": "teasing"
+  },
+  {
+   "id": "s4a",
+   "who": "kavin",
+   "text": "பாட்டி, அதை நான் தினமும் போட்டுக்குவேனா?",
+   "mood": "curious"
+  },
+  {
+   "id": "s4b",
+   "who": "paati",
+   "text": "ஆமா! பள்ளிக்கூடம் போகும்போதும் போட்டுக்குவ.",
+   "mood": "teasing"
+  },
+  {
+   "id": "s5a",
+   "who": "kavin",
+   "text": "நீங்க சொல்லுங்க!",
+   "mood": "excited"
+  },
+  {
+   "id": "s5b",
+   "who": "malar",
+   "text": "மூணு… ரெண்டு… ஒண்ணு…",
+   "mood": "excited"
+  },
+  {
+   "id": "s6",
+   "who": "paati",
+   "text": "சட்டை! புதுச் சட்டை, உனக்குத்தான் கவின்!",
+   "mood": "happy"
+  },
+  {
+   "id": "s7a",
+   "who": "kavin",
+   "text": "நன்றி பாட்டி! அடுத்த விடுகதை இன்னும் கஷ்டமா இருக்கணும்!",
+   "mood": "excited"
+  },
+  {
+   "id": "s7b",
+   "who": "paati",
+   "text": "சரி! நாளைக்கு இன்னும் கஷ்டமான விடுகதை!",
+   "mood": "mystery"
+  }
+ ]
+}
