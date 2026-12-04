@@ -76,7 +76,7 @@ def line_voice(line):
     m = MOODS.get(line.get("mood", ""), None)
     if m:
         v["pace"] = round(v.get("pace", 1.0) * m["pace"], 3)
-        v["pitch"] = round(max(-0.75, min(0.75, v.get("pitch", 0.0) + m["pitch"])), 3)
+        v["pitch"] = round(max(-0.5, min(0.5, v.get("pitch", 0.0) + m["pitch"])), 3)
         v["loudness"] = round(v.get("loudness", 1.0) * m["loudness"], 3)
         v.setdefault("temperature", m["temperature"])
     for k in ("pace", "pitch", "loudness", "temperature"):
