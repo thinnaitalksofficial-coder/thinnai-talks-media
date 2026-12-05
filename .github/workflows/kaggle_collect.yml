@@ -32,6 +32,13 @@ jobs:
       - name: Check status
         run: |
           s=$(kaggle kernels status "${{ steps.st.outputs.kernel }}"); echo "$s"
+          if echo "$s" | grep -qi error; then
+            mkdir -p err && kaggle kernels output "${{ steps.st.outputs.kernel }}" -p err || true
+            ls -la err
+            tag="kaggle-error-${{ inputs.batch }}-${{ github.run_number }}"
+            gh release create "$tag" err/* --title "$tag" --notes "Kaggle run failed: logs" || true
+            exit 1
+          fi
           echo "$s" | grep -qi complete || { echo "Not finished yet"; exit 1; }
       - name: Download outputs and publish as a release
         run: |
