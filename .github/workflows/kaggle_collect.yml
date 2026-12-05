@@ -35,8 +35,9 @@ jobs:
           if echo "$s" | grep -qi error; then
             mkdir -p err && kaggle kernels output "${{ steps.st.outputs.kernel }}" -p err || true
             ls -la err
+            (cd err && zip -qr ../err_output.zip .)
             tag="kaggle-error-${{ inputs.batch }}-${{ github.run_number }}"
-            gh release create "$tag" err/* --title "$tag" --notes "Kaggle run failed: logs" || true
+            gh release create "$tag" err_output.zip err/*.log --title "$tag" --notes "Kaggle run failed: logs" || true
             exit 1
           fi
           echo "$s" | grep -qi complete || { echo "Not finished yet"; exit 1; }
