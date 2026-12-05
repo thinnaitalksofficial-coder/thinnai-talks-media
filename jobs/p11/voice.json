@@ -1,0 +1,72 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.4,
+ "voices": {
+  "paati": {
+   "speaker": "aditi_en_stories",
+   "model": "bulbul:v4-flash",
+   "pace": 1.0
+  },
+  "kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  },
+  "malar": {
+   "speaker": "kavya",
+   "pace": 1.05
+  }
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "who": "paati",
+   "text": "அய்யோ! முறுக்கு டப்பா காலி! யாரு எடுத்தது?",
+   "mood": "surprised"
+  },
+  {
+   "id": "s2",
+   "who": "paati",
+   "text": "காலையில நூறு முறுக்கு சுட்டேன்… இப்போ ஒண்ணு கூட இல்ல!",
+   "mood": "sad"
+  },
+  {
+   "id": "s3a",
+   "who": "kavin",
+   "text": "மலர்தான் பாட்டி! அவ வாயில உப்பு இருக்கு!",
+   "mood": "teasing"
+  },
+  {
+   "id": "s3b",
+   "who": "malar",
+   "text": "நான் இல்ல! கவின் கையிலதான் எண்ணெய்!",
+   "mood": "excited"
+  },
+  {
+   "id": "s5",
+   "who": "paati",
+   "text": "வாலு… மறுபடியும் நீயா?!",
+   "mood": "surprised"
+  },
+  {
+   "id": "s6",
+   "who": "malar",
+   "text": "பாட்டி… அவன் சாப்பிடல… குட்டிகளுக்கு கொண்டு போயிருக்கான்!",
+   "mood": "calm"
+  },
+  {
+   "id": "s7",
+   "who": "paati",
+   "text": "சரி சரி… நல்ல திருடன்தான்! இந்தா, உனக்கும் ஒண்ணு.",
+   "mood": "happy"
+  },
+  {
+   "id": "s8",
+   "who": "paati",
+   "text": "உங்க வீட்டுல யாரு இப்படி திருடுவாங்க? Comment-ல சொல்லுங்க!",
+   "mood": "happy"
+  }
+ ]
+}
