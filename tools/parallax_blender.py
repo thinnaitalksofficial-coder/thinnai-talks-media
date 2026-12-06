@@ -27,15 +27,15 @@ def plane(img, z, height):
     p.data.materials.append(m)
     return p
 
-plane(bg, -4.0, 13.5)   # far wall, scaled up so it still fills the frame at depth
+plane(bg, -0.8, 9.0 * 12.8 / 12.0)  # far layer sized to line up with the near one at the start
 plane(fg, 0.0, 9.0)     # cat, near
 cam_d = bpy.data.cameras.new("cam"); cam = bpy.data.objects.new("cam", cam_d)
 sc.collection.objects.link(cam); sc.camera = cam
 cam_d.sensor_fit = "VERTICAL"; cam_d.angle = math.radians(40)
 cam.rotation_euler = (0, 0, 0)
 # slow dolly in and a small sideways drift: near layer moves more than far layer = depth
-cam.location = (-0.6, 0.2, 13.0); cam.keyframe_insert("location", frame=sc.frame_start)
-cam.location = (0.6, 0.0, 11.2); cam.keyframe_insert("location", frame=sc.frame_end)
+cam.location = (-0.3, 0.0, 12.0); cam.keyframe_insert("location", frame=sc.frame_start)
+cam.location = (0.3, -0.1, 11.0); cam.keyframe_insert("location", frame=sc.frame_end)
 for fc in cam.animation_data.action.fcurves if hasattr(cam.animation_data.action, "fcurves") else []:
     for k in fc.keyframe_points: k.interpolation = "BEZIER"
 bpy.ops.render.render(animation=True)

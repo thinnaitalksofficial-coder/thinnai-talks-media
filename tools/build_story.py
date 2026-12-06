@@ -40,7 +40,7 @@ for sc in P["scenes"]:
         sfx += bell(t + 0.15)
     for k, i in enumerate(sc.get("lines", [])):
         a = read(f"{V}/{i}.wav")
-        lines.append((i, t, t + len(a) / SR)); audio.append(a); t += len(a) / SR
+        lines.append((i, t, t + len(a) / SR, sc.get("sub_margin", 0))); audio.append(a); t += len(a) / SR
         g = 0.25 if k < len(sc["lines"]) - 1 else 0.35
         audio.append(np.zeros(int(g * SR))); t += g
     h = sc.get("hold", 0.0); audio.append(np.zeros(int(h * SR))); t += h
@@ -87,18 +87,18 @@ for sc, a, b in scenes:
     if sc.get("big"): ev.append(f"Dialogue: 0,{ts(a + 0.1)},{ts(b)},Big,,0,0,0,,{sc['big']}")
     for j, txt in enumerate(sc.get("end_text", [])):
         ev.append(f"Dialogue: 0,{ts(a + 0.4 + j * 0.6)},{ts(TOTAL)},End{j+1},,0,0,0,,{txt}")
-for i, a, b in lines:
+for i, a, b, mv in lines:
     words = TEXT[i].split(); chunks, cur = [], []
     for w_ in words:
         cur.append(w_)
-        if len(cur) == 3 or (len(cur) == 2 and len("".join(cur)) > 16) or w_[-1] in "!?…,.":
+        if len(cur) == 3 or (len(cur) >= 2 and len("".join(cur)) > 14) or len(w_) > 11 or w_[-1] in "!?…,.":
             chunks.append(cur); cur = []
     if cur: chunks.append(cur)
     total = sum(len("".join(c)) for c in chunks); x = a
     for c in chunks:
         d = (b - a) * len("".join(c)) / total
         txt = " ".join(("{\\c&H0033D7FF&}" + w_ + "{\\c&HFFFFFF&}") if any(g in w_ for g in GOLD) else w_ for w_ in c)
-        ev.append(f"Dialogue: 0,{ts(x)},{ts(x + d)},Sub,,0,0,0,,{txt}"); x += d
+        ev.append(f"Dialogue: 0,{ts(x)},{ts(x + d)},Sub,,0,0,{mv},,{txt}"); x += d
 ass = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080

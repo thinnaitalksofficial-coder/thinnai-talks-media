@@ -1,6 +1,6 @@
 {
  "voice_job": "/home/claude/thinnai-talks-media/jobs/p11/voice.json",
- "out": "P11_S10E01_valu_murukku_stills_9x16.mp4",
+ "out": "P11_S10E01_valu_murukku_v4_9x16.mp4",
  "hook": "முறுக்கு திருடன்\\Nயாரு?",
  "hook_seconds": 2.8,
  "gold": [
@@ -67,7 +67,8 @@
     "s6"
    ],
    "hold": 0.4,
-   "x0": 0.5
+   "x0": 0.5,
+   "sub_margin": 180
   },
   {
    "id": "s7",
@@ -77,7 +78,8 @@
     "s7"
    ],
    "x0": 0.35,
-   "x1": 0.7
+   "x1": 0.7,
+   "sub_margin": 180
   },
   {
    "id": "s8",
