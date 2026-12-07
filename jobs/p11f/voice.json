@@ -1,0 +1,66 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.4,
+ "voices": {
+  "paati": {
+   "speaker": "aditi_en_stories",
+   "model": "bulbul:v4-flash",
+   "pace": 1.0
+  },
+  "kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  },
+  "malar": {
+   "speaker": "kavya",
+   "pace": 1.05
+  }
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "who": "paati",
+   "text": "அய்யோ! முறுக்கு டப்பாவையே காணோம்! யாரு எடுத்தது?",
+   "mood": "surprised"
+  },
+  {
+   "id": "s3a",
+   "who": "kavin",
+   "text": "மலர்தான் பாட்டி! அவதான் கடைசியா அடுப்படியில இருந்தா!",
+   "mood": "teasing"
+  },
+  {
+   "id": "s3b",
+   "who": "malar",
+   "text": "நான் இல்ல! கவின்தான் டப்பாவையே பார்த்துட்டு இருந்தான்!",
+   "mood": "excited"
+  },
+  {
+   "id": "s5",
+   "who": "paati",
+   "text": "வாலு… மறுபடியும் நீயா?!",
+   "mood": "surprised"
+  },
+  {
+   "id": "s6",
+   "who": "malar",
+   "text": "பாட்டி, பாருங்க! டப்பா மூடினபடியே இருக்கு… குட்டிகளுக்கு அதோட சத்தம்தான் பிடிக்குமாம்!",
+   "mood": "excited"
+  },
+  {
+   "id": "s7",
+   "who": "paati",
+   "text": "சரி சரி… முறுக்கு உங்களுக்கு, மீன் பூனைகளுக்கு!",
+   "mood": "happy"
+  },
+  {
+   "id": "s8",
+   "who": "paati",
+   "text": "உங்க வீட்டு வாலு என்ன குறும்பு பண்ணும்? கமெண்ட்ல சொல்லுங்க!",
+   "mood": "happy"
+  }
+ ]
+}
