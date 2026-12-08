@@ -1,0 +1,16 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.4,
+ "voices": {
+  "rangan": {"speaker": "ratan", "pitch": -0.15, "pace": 0.92},
+  "kamakshi": {"speaker": "ritu", "pitch": -0.1, "pace": 0.92}
+ },
+ "lines": [
+  {"id": "l1", "who": "rangan", "text": "தினமும் நாலு பத்துக்கு இதே வேலைதான் உனக்கு!", "mood": "teasing"},
+  {"id": "l2", "who": "kamakshi", "text": "நீங்க சும்மா இருங்க… வண்டி வருது.", "mood": "shy"},
+  {"id": "l3", "who": "rangan", "text": "நம்ம பையன்… ஒரே ஒரு நிமிஷம்தான்.", "mood": "soft"},
+  {"id": "l4", "who": "kamakshi", "text": "அந்த ஒரு நிமிஷம் போதுங்க.", "mood": "teary smile"}
+ ]
+}
