@@ -8,9 +8,11 @@ const C=document.getElementById('c'),W=innerWidth,H=innerHeight;C.width=W;C.heig
 let P=null,SH=[],L=[],BELLS=[],END=null;const IM={};window.DUR=30;
 const ease=x=>x<0?0:x>1?1:x*x*(3-2*x), lerp=(a,b,k)=>a+(b-a)*k;
 const XF=0.3; // crossfade seconds
-function drawShot(sh,t,alpha){const[t0,t1,n,a,b]=sh;const k=ease((t-t0)/(t1-t0));const im=IM[n];if(!im)return;
- const z=lerp(a.z,b.z,k);const cropH=1080/z,cropW=cropH*W/H;let cx=lerp(a.x,b.x,k),cy=lerp(a.y,b.y,k);
+function drawShot(sh,t,alpha){const[t0,t1,n,a,b,o]=sh;const k=ease((t-t0)/(t1-t0));const im=IM[n];if(!im)return;
+ const pu=(o&&o.punch)?o.punch*Math.exp(-Math.max(0,t-t0)*7):0; // punch-in: starts closer, settles fast
+ const z=lerp(a.z,b.z,k)*(1+pu);const cropH=1080/z,cropW=cropH*W/H;let cx=lerp(a.x,b.x,k),cy=lerp(a.y,b.y,k);
  cx=Math.max(cropW/2,Math.min(1920-cropW/2,cx));cy=Math.max(cropH/2,Math.min(1080-cropH/2,cy));
+ if(o&&o.shake&&t-t0<0.5){const d=o.shake*(1-(t-t0)/0.5);cx+=Math.sin(t*90)*d;cy+=Math.cos(t*77)*d;}
  g.globalAlpha=alpha;g.drawImage(im,cx-cropW/2,cy-cropH/2,cropW,cropH,0,0,W,H);g.globalAlpha=1;}
 function placard(txt,y,a,size){if(a<=0)return;a=Math.min(1,a);g.save();g.globalAlpha=a;
  const lines=txt.split('\n');g.font=`700 ${size}px Tamil`;let mw=Math.max(...lines.map(l=>g.measureText(l).width));
@@ -19,16 +21,16 @@ function placard(txt,y,a,size){if(a<=0)return;a=Math.min(1,a);g.save();g.globalA
  g.fillStyle='rgba(58,22,16,0.88)';g.beginPath();g.roundRect(x,yy,w,h,18);g.fill();g.strokeStyle='#d9a441';g.lineWidth=3;g.beginPath();g.roundRect(x+8,yy+8,w-16,h-16,12);g.stroke();
  g.fillStyle='#fbe9c4';g.textAlign='center';g.textBaseline='top';lines.forEach((l,i)=>g.fillText(l,W/2,yy+22+i*size*1.38));g.restore();}
 window.render=(T)=>{g.setTransform(1,0,0,1,0,0);g.fillStyle='#000';g.fillRect(0,0,W,H);
- for(let i=0;i<SH.length;i++){const s=SH[i];if(T>=s[0]-XF&&T<s[1]+XF){let a=1;if(i>0&&T<s[0]+XF)a=ease((T-(s[0]-XF))/(2*XF));drawShot(s,T,a);}}
+ for(let i=0;i<SH.length;i++){const s=SH[i];const nx=SH[i+1],xo=(nx&&nx[5]&&nx[5].cut)?0:XF;if(T>=s[0]-XF&&T<s[1]+xo){const xf=(s[5]&&s[5].cut)?0:XF;if(xf===0&&T<s[0])continue;let a=1;if(i>0&&xf>0&&T<s[0]+xf)a=ease((T-(s[0]-xf))/(2*xf));drawShot(s,T,a);}}
  // warm vignette
  const v=g.createRadialGradient(W/2,H/2,H*0.35,W/2,H/2,H*0.78);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(40,18,6,0.5)');g.fillStyle=v;g.fillRect(0,0,W,H);
  // spoken Tamil lines (voice-track timings)
- for(const[a,b,txt,sz]of L)placard(txt,H*0.065,Math.min((T-a)/0.25,(b-T)/0.25,1),sz);
- if(END&&T>END.t)placard(END.text,H*0.74,Math.min((T-END.t)/0.3,1),42);
+ for(const[a,b,txt,sz,ty]of L)placard(txt,H*(ty||0.065),Math.min((T-a)/0.25,(b-T)/0.25,1),sz);
+ if(END&&T>END.t)placard(END.text,H*(END.y||0.74),Math.min((T-END.t)/0.3,1),42);
 };
 // plan.json drives everything: images, shots (camera), spoken lines (text timing), bells, end tag
-fetch('plan.json').then(r=>r.json()).then(p=>{P=p;window.DUR=p.dur;SH=p.shots.map(s=>[s.t0,s.t1,s.img,s.from,s.to]);
- L=p.lines.filter(l=>l.text).map(l=>[l.t0,l.t1,l.text,l.size||58]);BELLS=p.bells||[];END=p.end||null;
+fetch('plan.json').then(r=>r.json()).then(p=>{P=p;window.DUR=p.dur;SH=p.shots.map(s=>[s.t0,s.t1,s.img,s.from,s.to,{cut:!!s.cut,punch:s.punch||0,shake:s.shake||0}]);
+ L=p.lines.filter(l=>l.text).map(l=>[l.t0,l.t1,l.text,l.size||58,l.y||0]);BELLS=p.bells||[];END=p.end||null;
  window.EV=(p.bells||[]).map(t=>({t,type:'bell'}));
  const names=[...new Set(p.shots.map(s=>s.img))];
  return Promise.all([...names.map(n=>new Promise(r=>{const i=new Image();i.onload=()=>{IM[n]=i;r();};i.src='img/'+n+'.png';})),document.fonts.load('700 40px Tamil','முறுக்கு')]);
