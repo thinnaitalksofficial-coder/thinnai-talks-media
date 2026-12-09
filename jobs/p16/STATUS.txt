@@ -1,0 +1,2 @@
+E03 v1 episode check 8.00 / 7.50 / 8.25 = 7.92 -> NOT PASSED (9 Dec). Review FIX: lit brass lamp behind Kavin (search.png), sage-like wall portrait (hook.png, search.png) -> regenerate both without lamp flame/portrait; text s2/s3 below 8%; Valu more active (paw at glasses / Paati thanks him); merge search beats; end hold 4 s.
+Images: hook DAHdNUbtUKs (MAHdNX2znEg), search DAHdNRDSCWc (MAHdNS_XGdw), reveal DAHdNbd05Mk (MAHdNdQ6HcU)
