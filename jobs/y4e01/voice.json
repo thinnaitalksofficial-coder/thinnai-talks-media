@@ -1,0 +1,15 @@
+{
+ "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.35,
+ "voices": {
+  "pakkir": {"speaker": "vijay", "pace": 1.05},
+  "murugesan": {"speaker": "anand", "pitch": -0.1, "pace": 1.0},
+  "thamarai": {"speaker": "suhani", "pitch": 0.25, "pace": 1.05}
+ },
+ "lines": [
+  {"id": "l1", "who": "pakkir", "text": "இது என் கோழி!", "mood": "angry"},
+  {"id": "l2", "who": "murugesan", "text": "இல்ல! இது என் கோழி!", "mood": "angry"},
+  {"id": "l3", "who": "thamarai", "text": "சண்டை வேண்டாம் மாமா… கோழியோட காலைப் பாருங்க!", "mood": "confident"},
+  {"id": "l4", "who": "thamarai", "text": "காலுல உப்பு! உப்புக் குவியல் பக்கத்துல இருக்குறது பக்கீர் மாமா வீடுதான்!", "mood": "triumphant"},
+  {"id": "l5", "who": "murugesan", "text": "என் கோழிங்க காலுல சேறுதான் இருக்கு… நீ ஜெயிச்சிட்ட தாமரை!", "mood": "laughing"}
+ ]
+}

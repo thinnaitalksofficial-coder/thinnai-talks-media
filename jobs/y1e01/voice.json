@@ -1,0 +1,14 @@
+{
+ "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.4,
+ "voices": {
+  "sundaram": {"speaker": "gokul", "pitch": -0.1, "pace": 0.95},
+  "rakkamma": {"speaker": "ishita", "pitch": -0.25, "pace": 0.88}
+ },
+ "lines": [
+  {"id": "l1", "who": "sundaram", "text": "ராக்கம்மா பாட்டி! உங்க பையன்கிட்ட இருந்து கடிதம் வந்திருக்கு!", "mood": "cheerful"},
+  {"id": "l2", "who": "rakkamma", "text": "நல்லா இருக்கானாப்பா? படிச்சுச் சொல்லு…", "mood": "worried"},
+  {"id": "l3", "who": "sundaram", "text": "அம்மா… இந்தப் பொங்கலுக்கு நான் வீட்டுக்கு வர்றேன்.", "mood": "reading softly"},
+  {"id": "l4", "who": "rakkamma", "text": "அஞ்சு வருஷம் ஆச்சுப்பா… அஞ்சு வருஷம்!", "mood": "tearful joy"},
+  {"id": "l5", "who": "sundaram", "text": "இந்த வேலையில இதுதான் பாட்டி சந்தோஷம்.", "mood": "warm"}
+ ]
+}
