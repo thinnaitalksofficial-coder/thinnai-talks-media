@@ -1,0 +1,55 @@
+{
+ "verdict": "PASS",
+ "items": [
+  {
+   "check": "size",
+   "ok": true,
+   "value": "1080x1920"
+  },
+  {
+   "check": "length",
+   "ok": true,
+   "value": 19.0
+  },
+  {
+   "check": "audio present",
+   "ok": true,
+   "value": 1
+  },
+  {
+   "check": "audio/video length match",
+   "ok": true,
+   "value": [
+    "19.000000",
+    "19.000000"
+   ]
+  },
+  {
+   "check": "loudness -15..-13 LUFS",
+   "ok": true,
+   "value": -14.4
+  },
+  {
+   "check": "true peak <= -1 dBTP",
+   "ok": true,
+   "value": -1.8
+  },
+  {
+   "check": "no black frames",
+   "ok": true,
+   "value": 0
+  },
+  {
+   "check": "no frozen stretch > 1.5 s (except last 5 s)",
+   "ok": true,
+   "value": []
+  },
+  {
+   "check": "no silence > 1.5 s (except end)",
+   "ok": true,
+   "value": [
+    16.5134
+   ]
+  }
+ ]
+}
