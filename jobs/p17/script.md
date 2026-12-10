@@ -13,3 +13,7 @@ Hook (0 s): tight close-up of Valu shaking his head, brass bell mid-swing, bell 
 | 6 | 14.8–21 | drink.png crop on Valu, content | s6 Paati question + end tag |
 Emotion: puzzled excitement → playful wrong guesses → soft realisation → warm pride → inviting question.
 Safety: plain water only, no human food; Valu wears only his own red collar + brass bell; no lamps, flames, portraits, heights or night; kids at floor level. Main channel, Made for kids = No (parent comment question).
+
+## v2 (10 Dec, after episode check v1 7.73)
+19 s. Cut Kavin's wrong-guess shot (off-model bank still) and s3; empty-bowl reveal now 4.9–5.1 s; hook = 3 hard cuts + 4 bell tings + shake in 0–1.6 s; s4 caption split into two 2-line cards; ending = Valu close-up lapping with bell tings, then kids + Valu wide with Malar's full face.
+Upload settings: title "வாலு ஏன் விடாம மணி அடிக்கிறான்? 🔔 வாலு பூனை | Tamil Cat Comedy #shorts"; description + IG caption end with "(Illustrations, animation & voices made with AI tools)"; YouTube not Made for kids; IG AI label on.

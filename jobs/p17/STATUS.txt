@@ -1,0 +1,1 @@
+v3 PASS 10 Dec: episode check 8.4/7.9/8.2 = 8.17, safety 6/6, review PASS, auto gate PASS. YouTube cNsCJ1MJJJ0 -> public 10 Dec 5 PM; IG 7:29 PM check-in. v1 7.73 (plan_v1.json).
