@@ -1,0 +1,19 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.4,
+ "voices": {
+  "paati": {"speaker": "aditi_en_stories", "model": "bulbul:v4-flash", "pace": 1.0},
+  "kavin": {"speaker": "advait", "pitch": 0.3, "pace": 1.05},
+  "malar": {"speaker": "kavya", "pace": 1.05}
+ },
+ "lines": [
+  {"id": "s1", "who": "kavin", "text": "பாட்டி! வாலு விடாம மணி அடிக்கிறான்!", "mood": "excited"},
+  {"id": "s2", "who": "malar", "text": "டான்ஸ் ஆடுறான்!", "mood": "giggly"},
+  {"id": "s3", "who": "kavin", "text": "இல்ல… பாட்டு பாடுறான்!", "mood": "sure"},
+  {"id": "s4", "who": "paati", "text": "அட… தண்ணிக் கிண்ணம் காலியா இருக்கு! அதான் என்னைக் கூப்பிடுறியா?", "mood": "soft realisation"},
+  {"id": "s5", "who": "malar", "text": "நம்ம வாலு ரொம்ப புத்திசாலி!", "mood": "proud"},
+  {"id": "s6", "who": "paati", "text": "உங்க வீட்டுச் செல்லம் உங்கள எப்படிக் கூப்பிடும்? கமெண்ட்ல சொல்லுங்க!", "mood": "happy"}
+ ]
+}
