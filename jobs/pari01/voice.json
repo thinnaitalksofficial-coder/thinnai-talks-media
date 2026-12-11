@@ -1,0 +1,14 @@
+{
+ "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.4,
+ "voices": {
+  "narrator": {"speaker": "kavitha", "pace": 0.95},
+  "pari": {"speaker": "varun", "pitch": -0.1, "pace": 0.92}
+ },
+ "lines": [
+  {"id": "l1", "who": "narrator", "text": "ஒரு ராஜா… தன் தேரையே ஒரு கொடிக்குக் கொடுத்தாரு! ஏன் தெரியுமா?", "mood": "mysterious"},
+  {"id": "l2", "who": "narrator", "text": "பறம்பு மலை அரசன் பாரி. ஒரு நாள் காட்டு வழியா தேர்ல போயிட்டு இருந்தாரு.", "mood": "storytelling"},
+  {"id": "l3", "who": "pari", "text": "அடடா… இந்த முல்லைக் கொடி, பற்றிக்க ஒண்ணும் இல்லாம காத்துல தவிக்குதே!", "mood": "tender"},
+  {"id": "l4", "who": "narrator", "text": "யோசிக்கவே இல்ல. தேரை அங்கேயே நிறுத்தினாரு. கொடி அதுல படரட்டும்னு விட்டுட்டு, நடந்தே அரண்மனைக்குப் போனாரு!", "mood": "awed"},
+  {"id": "l5", "who": "narrator", "text": "அதனாலதான் இன்னைக்கும் சொல்றோம்… முல்லைக்குத் தேர் கொடுத்த பாரி வள்ளல்!", "mood": "proud"}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.35,
+ "voices": {
+  "narrator": {"speaker": "tarun", "pace": 0.95},
+  "selva": {"speaker": "manan", "pitch": 0.2, "pace": 1.05},
+  "thatha": {"speaker": "sumit", "pitch": -0.2, "pace": 0.9}
+ },
+ "lines": [
+  {"id": "l1", "who": "narrator", "text": "செல்வா அடிச்ச பந்து… நேரா ராஜேந்திரன் தாத்தா வீட்டு ஜன்னல்ல!", "mood": "dramatic"},
+  {"id": "l2", "who": "selva", "text": "ஐயோ… தாத்தா ரொம்பக் கோவக்காரர் ஆச்சே!", "mood": "scared"},
+  {"id": "l3", "who": "narrator", "text": "மறுநாள் சாயங்காலம்… தாத்தா கையில, செல்வாவோட உடைஞ்ச பேட்!", "mood": "curious"},
+  {"id": "l4", "who": "thatha", "text": "பேட் சரியாயிடுச்சு, வாங்கிக்கோ. விளையாடும்போது கொஞ்சம் பார்த்து அடி, கண்ணா.", "mood": "warm"},
+  {"id": "l5", "who": "selva", "text": "சாரி தாத்தா… புது ஜன்னல நானே துடைச்சுத் தர்றேன்!", "mood": "ashamed"},
+  {"id": "l6", "who": "narrator", "text": "இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண, நன்னயஞ் செய்து விடல். நமக்குத் தீமை செய்தவரே வெட்கப்படும்படி, அவருக்கு நன்மை செய்வதுதான் உண்மையான தண்டனை.", "mood": "calm"}
+ ]
+}
