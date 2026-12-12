@@ -1,6 +1,6 @@
 # குறள் கதை — E1 "உடைஞ்ச ஜன்னல்" (The broken window), ~30 s, 9:16
 Series: Thirukkural explained through a today's-life story (Sriram's idea, 11 Dec). Main channel, Made for kids = No (family audience).
-Kural 314 (இன்னா செய்யாமை):
+Kural 314 (அதிகாரம் 32 இன்னா செய்யாமை) — on screen: "குறள் எண் 314" in the opening and on the kural card (Sriram 12 Dec: always show the kural number):
   இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண
   நன்னயஞ் செய்து விடல்.
 Meaning (our words): நமக்குத் தீமை செய்தவரைத் தண்டிக்கும் வழி — அவரே வெட்கப்படும்படி அவருக்கு நன்மை செய்துவிடுவதுதான்.
