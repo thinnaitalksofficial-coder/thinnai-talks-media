@@ -1,50 +1,108 @@
 # Higgsfield generations (rebuilt 12 Dec from show_generations). id | made | aspect | prompt start | url
+# Higgsfield job ids (nano_banana_2_1, free trial unlim), 11 Dec
 # IMAGES
-0e32dba2-198f-4662-9e09-8b4b072dfdc5 | 20261212_030109 | 9:16 | Warm Indian storybook illustration, same old woman as the character reference (silver hair in a bun, mustard-a | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261212_030109_0e32dba2-198f-4662-9e09-8b4b072dfdc5.png
-cdd472ad-6e64-4688-b98e-3f770c89770f | 20261211_203714 | 9:16 | Same illustrated style and same two characters as the reference: the 10-year-old curly-haired boy in green T-s | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_203714_cdd472ad-6e64-4688-b98e-3f770c89770f.png
-c2ca9da6-b484-4a43-9ad5-c3e6f146e91c | 20261211_203713 | 9:16 | Same traditional Tamil leather shadow-puppet (tholpavai) style as the reference: a dark carved wooden puppet s | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_203713_c2ca9da6-b484-4a43-9ad5-c3e6f146e91c.png
-7e7bafb4-0a6f-45c3-9170-96fc13580f53 | 20261211_203713 | 9:16 | Same glowing shadow-puppet screen style as the reference: close-up of one thin, delicate mullai (wild jasmine) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_203713_7e7bafb4-0a6f-45c3-9170-96fc13580f53.png
-2f9cf7e2-ae5b-4e98-8dea-dac31d827684 | 20261211_203709 | 9:16 | Warm Indian storybook illustration: an old palm-leaf manuscript (olai chuvadi) strip lying open on the polishe | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_203709_2f9cf7e2-ae5b-4e98-8dea-dac31d827684.png
-75ba2c69-028f-47f8-b0e7-20750371ac0a | 20261211_192709 | 9:16 | Vertical warm Indian storybook illustration, modern Tamil Nadu town street, evening. Hook frame: a red cricket | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_192709_75ba2c69-028f-47f8-b0e7-20750371ac0a.png
-f498e2a9-9a75-4677-aa68-cbe87110b6b7 | 20261211_184020 | 9:16 | Vertical image in traditional Tamil tholpavai koothu leather shadow-puppet style: flat, translucent, intricate | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_184020_f498e2a9-9a75-4677-aa68-cbe87110b6b7.png
-06008674-242f-490e-91b8-b7f64df0695c | 20261211_184020 | 9:16 | Vertical warm Indian storybook illustration, same modern Tamil town street. A stern-looking Tamil man in his 5 | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_184020_06008674-242f-490e-91b8-b7f64df0695c.png
-9cad09b0-46a4-48bc-808a-49ad48bdb690 | 20261211_184020 | 9:16 | Vertical image in traditional Tamil tholpavai koothu leather shadow-puppet style: flat, translucent, intricate | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_184020_9cad09b0-46a4-48bc-808a-49ad48bdb690.png
-18ea771d-bee9-4ce8-babb-8c553a794b8d | 20261211_181339 | 9:16 | Vertical storybook illustration, same art style, same two characters and same station as the references. Close | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_181339_18ea771d-bee9-4ce8-babb-8c553a794b8d.png
-5cf6b04c-d7e2-4985-aaca-c295111e19a8 | 20261211_153150 | 9:16 | Vertical cover frame, same storybook style, same two characters as the references. In the lower half, the post | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_153150_5cf6b04c-d7e2-4985-aaca-c295111e19a8.png
-33101a3c-f67b-4cf3-ad25-42911d787922 | 20261211_153150 | 9:16 | Vertical cover frame, same storybook style, same girl as the reference. In the lower half, Thamarai holds a ca | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_153150_33101a3c-f67b-4cf3-ad25-42911d787922.png
-b9448869-c88a-47a9-aec2-2cfdb0105cd6 | 20261211_153149 | 9:16 | Vertical cover frame, same storybook style, same woman and station as the references. Kamakshi in the lower ha | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_153149_b9448869-c88a-47a9-aec2-2cfdb0105cd6.png
-1168b0e5-4016-4646-9e09-afadf7cdc6ac | 20261211_135448 | 9:16 | Vertical cute storybook illustration, same art style and same three animals as the reference, moonlit rainfore | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_135448_1168b0e5-4016-4646-9e09-afadf7cdc6ac.png
-09422e00-3e4d-4c3e-b48a-980be8585443 | 20261211_135448 | 9:16 | Vertical cute storybook illustration, same art style and same three animals as the reference, Western Ghats ra | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_135448_09422e00-3e4d-4c3e-b48a-980be8585443.png
-d3a5ba55-1c03-4669-bb66-fef253888093 | 20261211_135447 | 9:16 | Vertical cute storybook illustration, same art style and same animals as the reference, moonlit rainforest. A  | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_135447_d3a5ba55-1c03-4669-bb66-fef253888093.png
-ac80b0c4-f144-473b-bf70-015d47c0c517 | 20261211_135443 | 9:16 | Vertical cute storybook illustration, same art style and same loris as the reference, moonlit rainforest. Kann | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_135443_ac80b0c4-f144-473b-bf70-015d47c0c517.png
-00eccca2-cb6a-44af-bf9c-3e23c681f1ca | 20261211_122641 | 9:16 | Vertical storybook illustration, same art style and same man as the reference (Murugesan). Murugesan laughs an | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_122641_00eccca2-cb6a-44af-bf9c-3e23c681f1ca.png
-59896dba-a80d-4bff-92ea-fb9488480323 | 20261211_122640 | 9:16 | Vertical storybook illustration, same art style and same girl as the reference. Close-up: Thamarai gently hold | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_122640_59896dba-a80d-4bff-92ea-fb9488480323.png
-564d6f76-6658-4e1f-8cce-cf3dbbac9a98 | 20261211_122640 | 9:16 | Vertical storybook illustration, same art style and same man as the reference (Murugesan, round belly, brown c | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_122640_564d6f76-6658-4e1f-8cce-cf3dbbac9a98.png
-0032287f-0d54-4b86-b7fc-3e6ee845b2ee | 20261211_122639 | 9:16 | Vertical storybook illustration, same art style and same characters as the references, sandy village yard. Tha | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_122639_0032287f-0d54-4b86-b7fc-3e6ee845b2ee.png
-d4765f0c-3a28-4ece-a9a2-e863f04a414a | 20261211_105318 | 9:16 | Vertical storybook illustration, same art style and same two men as the reference, in a shared sandy village y | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_105318_d4765f0c-3a28-4ece-a9a2-e863f04a414a.png
-ae636174-8713-42b3-be5e-24d24d9ae424 | 20261211_105317 | 9:16 | Vertical storybook illustration, same art style and same characters as the references, in the sandy village ya | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_105317_ae636174-8713-42b3-be5e-24d24d9ae424.png
-2a2a477b-3a61-4307-a3fe-2d5de7c3e2d5 | 20261211_101109 | 9:16 | Vertical storybook illustration, same art style and same character as the reference. Sundaram the postman seen | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_101109_2a2a477b-3a61-4307-a3fe-2d5de7c3e2d5.png
-7b152ef4-b605-4a02-8b59-0be8088e02e7 | 20261211_092359 | 9:16 | Vertical storybook illustration, same art style and same characters as the references. Rakkamma presses the bl | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_092359_7b152ef4-b605-4a02-8b59-0be8088e02e7.png
-8eb923bd-2a1e-4502-baa5-b2f63db544c0 | 20261211_092358 | 9:16 | Vertical storybook illustration, same art style and same character as the reference. Close-up of Rakkamma at h | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_092358_8eb923bd-2a1e-4502-baa5-b2f63db544c0.png
-b2903e05-e037-4b1b-861f-14bf6a45ad56 | 20261211_092357 | 9:16 | Vertical storybook illustration, same art style and same characters as the references. Close-up of Rakkamma's  | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_092357_b2903e05-e037-4b1b-861f-14bf6a45ad56.png
-8e50504d-b3a5-4642-ae35-b7d4477ba612 | 20261211_075602 | 9:16 | Vertical storybook illustration, same art style and same two characters as the references, 1990s Nilgiris hill | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_075602_8e50504d-b3a5-4642-ae35-b7d4477ba612.png
-cd456976-3f7f-46e6-ac6d-f98c4e03e5ea | 20261211_075602 | 9:16 | Vertical storybook illustration, same art style, same two characters and same station as the references. The t | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_075602_cd456976-3f7f-46e6-ac6d-f98c4e03e5ea.png
-ecabe8b7-41bd-421c-83d7-8172a3f6e0d8 | 20261211_075601 | 9:16 | Vertical storybook illustration, same art style and same two characters as the references. Sundaram and Rakkam | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_075601_ecabe8b7-41bd-421c-83d7-8172a3f6e0d8.png
-efd72e6e-2341-4d58-b961-4e11ce1601cf | 20261211_075601 | 9:16 | Vertical storybook illustration, same art style and station as the reference. Wide view of the empty small pla | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_075601_efd72e6e-2341-4d58-b961-4e11ce1601cf.png
-bc37f266-3304-46d6-aadd-a0b792668725 | 20261211_063802 | 9:16 | Vertical storybook illustration, same art style and station as the references. A blue and cream Indian passeng | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_063802_bc37f266-3304-46d6-aadd-a0b792668725.png
-db48ba19-1299-403c-bb43-0c4736a73256 | 20261211_063801 | 9:16 | Vertical storybook illustration, same art style and same character as the reference. Close-up of Kamakshi on t | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_063801_db48ba19-1299-403c-bb43-0c4736a73256.png
-ce87360d-21a6-4d0f-9dd3-e66d253eb7d4 | 20261211_063800 | 9:16 | Vertical storybook illustration, same art style, same two characters and same station as the references. Kamak | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_063800_ce87360d-21a6-4d0f-9dd3-e66d253eb7d4.png
-09ec9604-5f74-43f6-8c44-fb5cd81eba60 | 20261211_063800 | 9:16 | Vertical warm Indian storybook illustration, golden-hour light. View of the window of a blue and cream Indian  | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_063800_09ec9604-5f74-43f6-8c44-fb5cd81eba60.png
-c1a8df76-e697-4285-ada0-d2ed93901cc8 | 20261211_051802 | 16:9 | Character reference sheet, warm Indian storybook illustration style, soft painterly shading, plain cream backg | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_051802_c1a8df76-e697-4285-ada0-d2ed93901cc8.png
-33a961d9-e272-41bb-b0f2-13777fa85e94 | 20261211_051802 | 16:9 | Character reference sheet, warm Indian storybook illustration style, soft painterly shading, plain cream backg | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_051802_33a961d9-e272-41bb-b0f2-13777fa85e94.png
-abc1642f-dbaf-43c7-b76c-e5b49c6d59b9 | 20261211_051801 | 16:9 | Character reference sheet, cute warm storybook illustration style for a Tamil children's fable, plain cream ba | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_051801_abc1642f-dbaf-43c7-b76c-e5b49c6d59b9.png
-b51ce9e7-f46d-48c5-9033-0c768311c5b2 | 20261211_051801 | 16:9 | Background plate, warm Indian storybook illustration, golden-hour light: a tiny one-platform railway halt in t | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_051801_b51ce9e7-f46d-48c5-9033-0c768311c5b2.png
-effcd98c-cd11-4e96-8319-44ee8972bbec | 20261211_040024 | 16:9 | Character reference sheet, warm Indian storybook illustration style, soft painterly shading, plain cream backg | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_040024_effcd98c-cd11-4e96-8319-44ee8972bbec.png
 # VIDEOS
-ecd19b5c | kural hook: ball through window (magi_2) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261212_035739_ecd19b5c-b2d6-428a-8e5d-0f822df22d1d.mp4
-95080e0f | Thamarai: hen foot salt (magi_2) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261212_030056_95080e0f-072e-4cbc-a9e7-3214eb24f259.mp4
-9d29716a | Y3: Kamakshi waves yellow cloth (magi_2) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261212_030055_9d29716a-4ea9-47b2-a689-629b6fe9e7f5.mp4
+# pending to submit: kural314_shot1 (ball through window hook) — failed on concurrency at 00:12 IST
+# trial unlim images end 2026-12-12T09:30 UTC
+0032287f-0d54-4b86-b7fc-3e6ee845b2ee | 20261211_122639 | 9:16 | Vertical storybook illustration, same art style and same characters as the references, sandy village yard. Tha | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_122639_0032287f-0d54-4b86-b7fc-3e6ee845b2ee.png
+00eccca2-cb6a-44af-bf9c-3e23c681f1ca | 20261211_122641 | 9:16 | Vertical storybook illustration, same art style and same man as the reference (Murugesan). Murugesan laughs an | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_122641_00eccca2-cb6a-44af-bf9c-3e23c681f1ca.png
+06008674-242f-490e-91b8-b7f64df0695c | 20261211_184020 | 9:16 | Vertical warm Indian storybook illustration, same modern Tamil town street. A stern-looking Tamil man in his 5 | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_184020_06008674-242f-490e-91b8-b7f64df0695c.png
+09422e00-3e4d-4c3e-b48a-980be8585443 | 20261211_135448 | 9:16 | Vertical cute storybook illustration, same art style and same three animals as the reference, Western Ghats ra | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_135448_09422e00-3e4d-4c3e-b48a-980be8585443.png
+09ec9604-5f74-43f6-8c44-fb5cd81eba60 | 20261211_063800 | 9:16 | Vertical warm Indian storybook illustration, golden-hour light. View of the window of a blue and cream Indian  | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_063800_09ec9604-5f74-43f6-8c44-fb5cd81eba60.png
+0e32dba2-198f-4662-9e09-8b4b072dfdc5 | 20261212_030109 | 9:16 | Warm Indian storybook illustration, same old woman as the character reference (silver hair in a bun, mustard-a | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261212_030109_0e32dba2-198f-4662-9e09-8b4b072dfdc5.png
+1168b0e5-4016-4646-9e09-afadf7cdc6ac | 20261211_135448 | 9:16 | Vertical cute storybook illustration, same art style and same three animals as the reference, moonlit rainfore | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_135448_1168b0e5-4016-4646-9e09-afadf7cdc6ac.png
 1560607e | Y3: bench lip sync (wan2_7) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_181838_1560607e-f98d-4915-b21d-d813231877c7.mp4
-8b176a06 | Y3: Kamakshi lip sync (wan2_7) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_181837_8b176a06-5ee6-4356-adaa-317907c04281.mp4
-8f458765 | Y1: Rakkamma tears (magi_2) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_113957_8f458765-6a03-41a5-a264-2948bd1a71ad.mp4
+18ea771d-bee9-4ce8-babb-8c553a794b8d | 20261211_181339 | 9:16 | Vertical storybook illustration, same art style, same two characters and same station as the references. Close | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_181339_18ea771d-bee9-4ce8-babb-8c553a794b8d.png
+2a2a477b-3a61-4307-a3fe-2d5de7c3e2d5 | 20261211_101109 | 9:16 | Vertical storybook illustration, same art style and same character as the reference. Sundaram the postman seen | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_101109_2a2a477b-3a61-4307-a3fe-2d5de7c3e2d5.png
+2f9cf7e2-ae5b-4e98-8dea-dac31d827684 | 20261211_203709 | 9:16 | Warm Indian storybook illustration: an old palm-leaf manuscript (olai chuvadi) strip lying open on the polishe | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_203709_2f9cf7e2-ae5b-4e98-8dea-dac31d827684.png
+33101a3c-f67b-4cf3-ad25-42911d787922 | 20261211_153150 | 9:16 | Vertical cover frame, same storybook style, same girl as the reference. In the lower half, Thamarai holds a ca | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_153150_33101a3c-f67b-4cf3-ad25-42911d787922.png
+33a961d9-e272-41bb-b0f2-13777fa85e94 | 20261211_051802 | 16:9 | Character reference sheet, warm Indian storybook illustration style, soft painterly shading, plain cream backg | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_051802_33a961d9-e272-41bb-b0f2-13777fa85e94.png
+564d6f76-6658-4e1f-8cce-cf3dbbac9a98 | 20261211_122640 | 9:16 | Vertical storybook illustration, same art style and same man as the reference (Murugesan, round belly, brown c | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_122640_564d6f76-6658-4e1f-8cce-cf3dbbac9a98.png
+59896dba-a80d-4bff-92ea-fb9488480323 | 20261211_122640 | 9:16 | Vertical storybook illustration, same art style and same girl as the reference. Close-up: Thamarai gently hold | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_122640_59896dba-a80d-4bff-92ea-fb9488480323.png
+5cf6b04c-d7e2-4985-aaca-c295111e19a8 | 20261211_153150 | 9:16 | Vertical cover frame, same storybook style, same two characters as the references. In the lower half, the post | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_153150_5cf6b04c-d7e2-4985-aaca-c295111e19a8.png
 72b87577 | Y3: train passes (magi_2) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_092355_72b87577-bede-42d0-9fb5-effcc56136b5.mp4
+75ba2c69-028f-47f8-b0e7-20750371ac0a | 20261211_192709 | 9:16 | Vertical warm Indian storybook illustration, modern Tamil Nadu town street, evening. Hook frame: a red cricket | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_192709_75ba2c69-028f-47f8-b0e7-20750371ac0a.png
+7b152ef4-b605-4a02-8b59-0be8088e02e7 | 20261211_092359 | 9:16 | Vertical storybook illustration, same art style and same characters as the references. Rakkamma presses the bl | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_092359_7b152ef4-b605-4a02-8b59-0be8088e02e7.png
+7e7bafb4-0a6f-45c3-9170-96fc13580f53 | 20261211_203713 | 9:16 | Same glowing shadow-puppet screen style as the reference: close-up of one thin, delicate mullai (wild jasmine) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_203713_7e7bafb4-0a6f-45c3-9170-96fc13580f53.png
+8b176a06 | Y3: Kamakshi lip sync (wan2_7) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_181837_8b176a06-5ee6-4356-adaa-317907c04281.mp4
+8e50504d-b3a5-4642-ae35-b7d4477ba612 | 20261211_075602 | 9:16 | Vertical storybook illustration, same art style and same two characters as the references, 1990s Nilgiris hill | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_075602_8e50504d-b3a5-4642-ae35-b7d4477ba612.png
+8eb923bd-2a1e-4502-baa5-b2f63db544c0 | 20261211_092358 | 9:16 | Vertical storybook illustration, same art style and same character as the reference. Close-up of Rakkamma at h | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_092358_8eb923bd-2a1e-4502-baa5-b2f63db544c0.png
+8f458765 | Y1: Rakkamma tears (magi_2) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_113957_8f458765-6a03-41a5-a264-2948bd1a71ad.mp4
+95080e0f | Thamarai: hen foot salt (magi_2) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261212_030056_95080e0f-072e-4cbc-a9e7-3214eb24f259.mp4
+9cad09b0-46a4-48bc-808a-49ad48bdb690 | 20261211_184020 | 9:16 | Vertical image in traditional Tamil tholpavai koothu leather shadow-puppet style: flat, translucent, intricate | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_184020_9cad09b0-46a4-48bc-808a-49ad48bdb690.png
+9d29716a | Y3: Kamakshi waves yellow cloth (magi_2) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261212_030055_9d29716a-4ea9-47b2-a689-629b6fe9e7f5.mp4
+abc1642f-dbaf-43c7-b76c-e5b49c6d59b9 | 20261211_051801 | 16:9 | Character reference sheet, cute warm storybook illustration style for a Tamil children's fable, plain cream ba | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_051801_abc1642f-dbaf-43c7-b76c-e5b49c6d59b9.png
+ac80b0c4-f144-473b-bf70-015d47c0c517 | 20261211_135443 | 9:16 | Vertical cute storybook illustration, same art style and same loris as the reference, moonlit rainforest. Kann | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_135443_ac80b0c4-f144-473b-bf70-015d47c0c517.png
+ae636174-8713-42b3-be5e-24d24d9ae424 | 20261211_105317 | 9:16 | Vertical storybook illustration, same art style and same characters as the references, in the sandy village ya | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_105317_ae636174-8713-42b3-be5e-24d24d9ae424.png
+b2903e05-e037-4b1b-861f-14bf6a45ad56 | 20261211_092357 | 9:16 | Vertical storybook illustration, same art style and same characters as the references. Close-up of Rakkamma's  | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_092357_b2903e05-e037-4b1b-861f-14bf6a45ad56.png
+b51ce9e7-f46d-48c5-9033-0c768311c5b2 | 20261211_051801 | 16:9 | Background plate, warm Indian storybook illustration, golden-hour light: a tiny one-platform railway halt in t | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_051801_b51ce9e7-f46d-48c5-9033-0c768311c5b2.png
+b9448869-c88a-47a9-aec2-2cfdb0105cd6 | 20261211_153149 | 9:16 | Vertical cover frame, same storybook style, same woman and station as the references. Kamakshi in the lower ha | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_153149_b9448869-c88a-47a9-aec2-2cfdb0105cd6.png
+bc37f266-3304-46d6-aadd-a0b792668725 | 20261211_063802 | 9:16 | Vertical storybook illustration, same art style and station as the references. A blue and cream Indian passeng | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_063802_bc37f266-3304-46d6-aadd-a0b792668725.png
+c1a8df76-e697-4285-ada0-d2ed93901cc8 | 20261211_051802 | 16:9 | Character reference sheet, warm Indian storybook illustration style, soft painterly shading, plain cream backg | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_051802_c1a8df76-e697-4285-ada0-d2ed93901cc8.png
+c2ca9da6-b484-4a43-9ad5-c3e6f146e91c | 20261211_203713 | 9:16 | Same traditional Tamil leather shadow-puppet (tholpavai) style as the reference: a dark carved wooden puppet s | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_203713_c2ca9da6-b484-4a43-9ad5-c3e6f146e91c.png
+cd456976-3f7f-46e6-ac6d-f98c4e03e5ea | 20261211_075602 | 9:16 | Vertical storybook illustration, same art style, same two characters and same station as the references. The t | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_075602_cd456976-3f7f-46e6-ac6d-f98c4e03e5ea.png
+cdd472ad-6e64-4688-b98e-3f770c89770f | 20261211_203714 | 9:16 | Same illustrated style and same two characters as the reference: the 10-year-old curly-haired boy in green T-s | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_203714_cdd472ad-6e64-4688-b98e-3f770c89770f.png
+ce87360d-21a6-4d0f-9dd3-e66d253eb7d4 | 20261211_063800 | 9:16 | Vertical storybook illustration, same art style, same two characters and same station as the references. Kamak | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_063800_ce87360d-21a6-4d0f-9dd3-e66d253eb7d4.png
+d3a5ba55-1c03-4669-bb66-fef253888093 | 20261211_135447 | 9:16 | Vertical cute storybook illustration, same art style and same animals as the reference, moonlit rainforest. A  | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_135447_d3a5ba55-1c03-4669-bb66-fef253888093.png
+d4765f0c-3a28-4ece-a9a2-e863f04a414a | 20261211_105318 | 9:16 | Vertical storybook illustration, same art style and same two men as the reference, in a shared sandy village y | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_105318_d4765f0c-3a28-4ece-a9a2-e863f04a414a.png
+db48ba19-1299-403c-bb43-0c4736a73256 | 20261211_063801 | 9:16 | Vertical storybook illustration, same art style and same character as the reference. Close-up of Kamakshi on t | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_063801_db48ba19-1299-403c-bb43-0c4736a73256.png
+ecabe8b7-41bd-421c-83d7-8172a3f6e0d8 | 20261211_075601 | 9:16 | Vertical storybook illustration, same art style and same two characters as the references. Sundaram and Rakkam | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_075601_ecabe8b7-41bd-421c-83d7-8172a3f6e0d8.png
+ecd19b5c | kural hook: ball through window (magi_2) | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261212_035739_ecd19b5c-b2d6-428a-8e5d-0f822df22d1d.mp4
+efd72e6e-2341-4d58-b961-4e11ce1601cf | 20261211_075601 | 9:16 | Vertical storybook illustration, same art style and station as the reference. Wide view of the empty small pla | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_075601_efd72e6e-2341-4d58-b961-4e11ce1601cf.png
+effcd98c-cd11-4e96-8319-44ee8972bbec | 20261211_040024 | 16:9 | Character reference sheet, warm Indian storybook illustration style, soft painterly shading, plain cream backg | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_040024_effcd98c-cd11-4e96-8319-44ee8972bbec.png
+f498e2a9-9a75-4677-aa68-cbe87110b6b7 | 20261211_184020 | 9:16 | Vertical image in traditional Tamil tholpavai koothu leather shadow-puppet style: flat, translucent, intricate | https://d8j0ntlcm91z4.cloudfront.net/user_3N9ONgmxraixgDtc0ff54qJf3wx/hf_20261211_184020_f498e2a9-9a75-4677-aa68-cbe87110b6b7.png
+forest_animals_sheet abc1642f-dbaf-43c7-b76c-e5b49c6d59b9
+kamakshi_sheet 45bffa94-7bea-41b0-9a0d-577893ef07cb
+kural314_handback 62dab229-d6f3-4d88-9599-ae9f294d24ad
+kural314_open_motion ecd19b5c-b2d6-428a-8e5d-0f822df22d1d
+kural314_shot1 75ba2c69-028f-47f8-b0e7-20750371ac0a
+kural314_shot2 06008674-242f-490e-91b8-b7f64df0695c
+kural314_shot4_window_wipe cdd472ad-6e64-4688-b98e-3f770c89770f
+kural314_shot5_palmleaf_card 2f9cf7e2-ae5b-4e98-8dea-dac31d827684
+kural314_thinnai_beat e4a6d121-5115-4e49-a73e-79547d272481
+pakkir_murugesan_sheet c1a8df76-e697-4285-ada0-d2ed93901cc8
+pari_puppet_0_screen_lights c2ca9da6-b484-4a43-9ad5-c3e6f146e91c
+pari_puppet_1 f498e2a9-9a75-4677-aa68-cbe87110b6b7
+pari_puppet_2 9cad09b0-46a4-48bc-808a-49ad48bdb690
+pari_puppet_3_vine_closeup 7e7bafb4-0a6f-45c3-9170-96fc13580f53
+rakkamma_sheet effcd98c-cd11-4e96-8319-44ee8972bbec
+rangan_sheet 36fb715e-4afd-44ce-8f55-d562fa2327c7
+station_plate b51ce9e7-f46d-48c5-9033-0c768311c5b2
+sundaram_sheet 33a961d9-e272-41bb-b0f2-13777fa85e94
+thamarai_sheet 831c8aa8-f0e0-4dd3-8127-cd96ff568ac1
+y1_cover 5cf6b04c-d7e2-4985-aaca-c295111e19a8
+y1_shot1 8e50504d-b3a5-4642-ae35-b7d4477ba612
+y1_shot2 8eb923bd-2a1e-4502-baa5-b2f63db544c0
+y1_shot3 ecabe8b7-41bd-421c-83d7-8172a3f6e0d8
+y1_shot4 b2903e05-e037-4b1b-861f-14bf6a45ad56
+y1_shot4_motion_magi2 8f458765-6a03-41a5-a264-2948bd1a71ad
+y1_shot5 7b152ef4-b605-4a02-8b59-0be8088e02e7
+y1_shot6 2a2a477b-3a61-4307-a3fe-2d5de7c3e2d5
+y2_fig_motion 4de8ad61-5d80-486f-a736-fd09c9604a1e
+y2_race_motion 541793be-ed3a-432a-9fe0-b52f3f4ada06
+y2_shot1 09422e00-3e4d-4c3e-b48a-980be8585443
+y2_shot2 d3a5ba55-1c03-4669-bb66-fef253888093
+y2_shot3 ac80b0c4-f144-473b-bf70-015d47c0c517
+y2_shot4 1168b0e5-4016-4646-9e09-afadf7cdc6ac
+y3_cover b9448869-c88a-47a9-aec2-2cfdb0105cd6
+y3_cover_v2 0e32dba2-198f-4662-9e09-8b4b072dfdc5
+y3_lipsync_l2 8b176a06-5ee6-4356-adaa-317907c04281
+y3_lipsync_l4 1560607e-f98d-4915-b21d-d813231877c7
+y3_open_motion_v3 9d29716a-4ea9-47b2-a689-629b6fe9e7f5
+y3_shot1 ce87360d-21a6-4d0f-9dd3-e66d253eb7d4
+y3_shot1_safe 18ea771d-bee9-4ce8-babb-8c553a794b8d
+y3_shot2 db48ba19-1299-403c-bb43-0c4736a73256
+y3_shot3 bc37f266-3304-46d6-aadd-a0b792668725
+y3_shot3_motion_magi2 72b87577-bede-42d0-9fb5-effcc56136b5
+y3_shot4 09ec9604-5f74-43f6-8c44-fb5cd81eba60
+y3_shot5 cd456976-3f7f-46e6-ac6d-f98c4e03e5ea
+y3_shot6 efd72e6e-2341-4d58-b961-4e11ce1601cf
+y4_cover 33101a3c-f67b-4cf3-ad25-42911d787922
+y4_shot1 d4765f0c-3a28-4ece-a9a2-e863f04a414a
+y4_shot2 564d6f76-6658-4e1f-8cce-cf3dbbac9a98
+y4_shot3 ae636174-8713-42b3-be5e-24d24d9ae424
+y4_shot4 fb72a757-1721-4d8f-a2c8-5edc2d15d9b8
+y4_shot4_motion 95080e0f-072e-4cbc-a9e7-3214eb24f259
+y4_shot4_retry 59896dba-a80d-4bff-92ea-fb9488480323
+y4_shot5 00eccca2-cb6a-44af-bf9c-3e23c681f1ca
+y4_shot6 0032287f-0d54-4b86-b7fc-3e6ee845b2ee
