@@ -1,0 +1,1 @@
+Riddle #3 v3 (12 Dec rebuild): clips from releases clips-p04_p05_b-19 (shot51, shot52) and clips-p04_p05_c-20 (shot53, shot56); voice from voice-p05-10; stills jobs/p04_p05_b/shots/shot51.jpg, shot52.jpg -> img/. Build: tools/reel_engine/build_v.py <dir>. Episode check v3: hook 6.3, freshness 6.3, safety 9 = 7.2 (NOT passed).
