@@ -1,0 +1,18 @@
+{
+ "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.3,
+ "voices": {
+  "narrator": {"speaker": "neha", "pace": 1.0},
+  "ponni": {"speaker": "pooja", "pitch": 0.2, "pace": 1.1},
+  "chinna": {"speaker": "rohan", "pitch": 0.3, "pace": 1.2},
+  "kannu": {"speaker": "dev", "pitch": 0.1, "pace": 0.85}
+ },
+ "lines": [
+  {"id": "l1", "who": "narrator", "text": "இருட்டுக் காட்டுல ஒரே ஒரு பழுத்த அத்திப் பழம்! யாருக்குக் கிடைக்கும்?", "mood": "excited"},
+  {"id": "l2", "who": "ponni", "text": "நான்தான் முதல்ல! பறந்தே போறேன்!", "mood": "proud"},
+  {"id": "l3", "who": "chinna", "text": "நான் இன்னும் வேகம்! தள்ளு, தள்ளு!", "mood": "cheeky"},
+  {"id": "l4", "who": "narrator", "text": "டமால்! இருட்டுல ரெண்டு பேரும் மோதிக்கிட்டாங்க!", "mood": "funny"},
+  {"id": "l5", "who": "narrator", "text": "கண்ணு ஓடவே இல்ல. பெரிய கண்ணால நல்லாப் பார்த்தான்… பழம் பக்கத்துக் கிளையிலேயே இருந்துச்சு!", "mood": "warm"},
+  {"id": "l6", "who": "kannu", "text": "வாங்க, மூணு பேரும் பகிர்ந்து சாப்பிடலாம்.", "mood": "gentle"},
+  {"id": "l7", "who": "narrator", "text": "ஓடுறதுக்கு முன்னாடி, கொஞ்சம் பாரு!", "mood": "cheerful"}
+ ]
+}
