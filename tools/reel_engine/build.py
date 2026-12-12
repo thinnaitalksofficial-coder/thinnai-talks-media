@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Thinnai Talks reel engine: plan.json + Canva stills + Sarvam voice lines -> finished vertical Short.
 Usage: build.py <episode_dir> [--lib /path/to/lemo-opuscar]
-episode_dir holds plan.json, img/<name>.png (1920x1080 Canva exports), voice/<line_id>.wav.
+episode_dir holds plan.json, img/<name>.png (1920x1080 Canva exports or 9:16 stills; any size), optional clip frames img/<clip>/0001.jpg.. used by a shot with "seq":{"n","fps","start"}, voice/<line_id>.wav.
 plan.json: {"dur":29.5,"shots":[{"t0","t1","img","from":{"x","y","z"},"to":{...}}],
  "lines":[{"id","t0","t1","text","size"}],"bells":[10.9],"rattle":[14.0,3.0],"end":{"t":25,"text":"..."},"out":"name.mp4"}
 Voice line i starts at its t0; text shows from t0 to t1 (keep t1 >= t0 + speech + 0.3 s)."""

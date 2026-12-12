@@ -1,0 +1,11 @@
+{
+ "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.4,
+ "voices": {"paati": {"speaker": "aditi_en_stories", "model": "bulbul:v4-flash", "pace": 1.0}},
+ "lines": [
+  {"id": "o1", "who": "paati", "text": "வாங்க வாங்க! இன்னிக்கு திண்ணையில ரெண்டு விடுகதை, ரெண்டு வாலு கதை.", "mood": "happy"},
+  {"id": "o2", "who": "paati", "text": "முதல்ல விடுகதை… பதில் வர்றதுக்கு முன்னாடி நீங்களே சொல்லிப் பாருங்க!", "mood": "teasing"},
+  {"id": "m1", "who": "paati", "text": "சரி, இப்போ நம்ம வாலு பூனையோட குறும்பு பாருங்க!", "mood": "excited"},
+  {"id": "e1", "who": "paati", "text": "இந்த நாலுல உங்களுக்கு எது ரொம்பப் பிடிச்சது? விடுகதையா, வாலுவா? கமெண்ட்ல சொல்லுங்க!", "mood": "curious"},
+  {"id": "e2", "who": "paati", "text": "அடுத்த கதைக்கு சப்ஸ்கிரைப் பண்ணுங்க. திண்ணையில சந்திப்போம்!", "mood": "happy"}
+ ]
+}
