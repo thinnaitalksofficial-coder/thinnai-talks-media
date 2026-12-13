@@ -1,0 +1,20 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.4,
+ "voices": {
+  "paati": {"speaker": "aditi_en_stories", "model": "bulbul:v4-flash", "pace": 1.0},
+  "kavin": {"speaker": "advait", "pitch": 0.3, "pace": 1.05},
+  "malar": {"speaker": "kavya", "pace": 1.05}
+ },
+ "lines": [
+  {"id": "s1", "who": "kavin", "text": "பாட்டி! வாலு வாசல்ல நின்னு கத்திக்கிட்டே இருக்கான்!", "mood": "excited"},
+  {"id": "s2", "who": "malar", "text": "வெளிய விளையாடப் போகணுமாம்!", "mood": "teasing"},
+  {"id": "s3", "who": "paati", "text": "இல்ல… வானத்தைப் பாருங்க! மழை வருது! துணியெல்லாம் வெளியே காயுது!", "mood": "surprised"},
+  {"id": "s4", "who": "kavin", "text": "என் ஸ்கூல் யூனிஃபார்ம்! ஓடுங்க!", "mood": "excited"},
+  {"id": "s5", "who": "malar", "text": "ஒரு துணி கூட நனையல! வாலுதான் முதல்ல சொன்னான்!", "mood": "happy"},
+  {"id": "s6", "who": "paati", "text": "நம்ம வீட்டு வானிலை அறிக்கை… நம்ம வாலுதான்!", "mood": "happy"},
+  {"id": "s7", "who": "paati", "text": "உங்க வீட்டுச் செல்லம் மழை வர்றதை முன்னாடியே சொல்லுமா? கமெண்ட்ல சொல்லுங்க!", "mood": "curious"}
+ ]
+}
