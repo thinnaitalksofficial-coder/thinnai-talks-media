@@ -1,0 +1,14 @@
+# P24 — S10 வாலு பூனை E04 "வாலு ஏன் வாசல்ல கத்துறான்?" (Valu's rain warning) — status 13 Dec 2026, for Sat 19 Dec 2026
+- Story: Valu yowls at the doorway; kids think he wants to play; Paati sees storm clouds — washing (Kavin's uniform) is out; all rushed in; thunder + rain; not one cloth wet. End button "வாலுவோட வானிலை அறிக்கை: நாளைக்கும் மழை!" Valu clever, humans wrong; new situation (weather, saves the family) vs E02 blame / E03 water bowl.
+- Tamil spell check: separate agent PASS (round 1 script+voice; round 2 incl. new on-screen end button).
+- Voice: release voice-p24-33 (locked voices, mood per line). Note: the Sarvam workflow input is the folder name under jobs/ ("p24"); "jobs/p24" failed (run 32).
+- Pictures: 6 new Canva AI stills (IMAGES.txt) + 1 discarded (paati.png). No Higgsfield.
+- Build: jobs/p24/build_vk_p24.py = local copy of tools/reel_engine/build_vk.py + options (plan file arg, per-shot shake, grade, rainbox rain mask, lightning flash, 'cap' caption position, birds off, no fade on frame 1). sfx.py makes bell/wind/thunder/rain. plan_vk.json = final (v3); v1/v2 kept.
+- check.py: PASS (22.0 s, 1080x1920, -13.6 LUFS, TP -1.2).
+- Episode check (3 separate sonnet agents, fresh folders each round; JUDGES.md):
+  - v1 24.0 s: 7.8 / 7.9 / 7.9 = 7.87 FAIL (payoff 11.4 s, washed flash, off-model Valu in tug shot, wet ground pre-rain, long static end)
+  - v2 22.0 s: 7.8 / 8.0 / 8.0 = 7.93 FAIL (new paati2 + rainline stills, payoff 10.4 s, opaque hook text)
+  - v3 22.0 s: 8.1 / 8.1 / 7.9 = 8.03 PASS, safety gate 6/6 PASS ×3 (cooler pre-storm grade, push-in on empty line, Kavin caption from 1.2 s, captions off faces, loop ending + end button)
+- Hosted: release post-p24 → https://github.com/thinnaitalksofficial-coder/thinnai-talks-media/releases/download/post-p24/P24_S10E04_valu_mazhai_9x16.mp4 (12,158,952 bytes) + .../post-p24/cover.jpg (1080x1920). Note: the first stage push was an orphan branch (no .github/workflows), so host_video.yml did not fire; fixed by merging main into the stage branch (fast-forward). Stage branches must be cut from main.
+- Known nits judges still mention: "pet senses weather" is a familiar premise (freshness 7.5); 10.5 s flash frame shows the bottom of Valu's face; hook doorway still is sunlit under dark clouds; two text cards together at 19.5–22 s.
+- Upload: title "வாலு ஏன் வாசல்ல கத்துறான்? 🌧️ வாலு பூனை | Tamil Cat Comedy | Tamil Short Story #shorts"; not Made for kids; AI line in description; IG AI label on.

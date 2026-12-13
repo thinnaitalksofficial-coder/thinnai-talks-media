@@ -24,3 +24,7 @@ Upload: title "வாலு ஏன் வாசல்ல கத்துறா�
 - s5 Malar (happy): ஒரு துணி கூட நனையல! வாலுதான் முதல்ல சொன்னான்!
 - s6 Paati (happy): நம்ம வீட்டு வானிலை அறிக்கை… நம்ம வாலுதான்!
 - s7 Paati (curious): உங்க வீட்டுச் செல்லம் மழை வர்றதை முன்னாடியே சொல்லுமா? கமெண்ட்ல சொல்லுங்க!
+
+## v3 on-screen-only end button (no voice)
+- Top card at the end, over Valu sitting dry at the doorway in the rain: வாலுவோட வானிலை அறிக்கை: நாளைக்கும் மழை! (Valu's weather report: rain tomorrow too!)
+- Bottom caption (short form of s7): உங்க செல்லம் மழை வர்றதை முன்னாடியே சொல்லுமா?
