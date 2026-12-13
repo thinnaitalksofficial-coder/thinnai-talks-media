@@ -17,7 +17,7 @@ N = int(round(P['dur'] * FPS))
 
 def ease(k): return k * k * (3 - 2 * k)
 
-def placard(text, size, pos, y=None, alpha=200, wide=0.86):
+def placard(text, size, pos, y=None, alpha=200, wide=0.86, bg=(32, 20, 12), fg=(255, 246, 228)):
     f = ImageFont.truetype(FONT, size, layout_engine=ImageFont.Layout.RAQM)
     lines = text.split('\n'); maxw = int(W * wide)
     while True:
@@ -29,16 +29,16 @@ def placard(text, size, pos, y=None, alpha=200, wide=0.86):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     y0 = int(H * y) if y is not None else {'top': int(H * 0.08), 'mid': int(H * 0.40), 'low': int(H * 0.70), 'end': int(H * 0.80)}[pos]
     x0 = (W - bw) // 2
-    d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], 28, fill=(32, 20, 12, alpha), outline=(232, 190, 110, 230), width=3)
+    d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], 28, fill=(*bg, alpha), outline=(232, 190, 110, 230), width=3)
     for i, l in enumerate(lines):
         b = f.getbbox(l); x = (W - (b[2] - b[0])) // 2 - b[0]
         y = y0 + 20 + i * lh + (lh - size) // 2 - b[1] // 2
         d.text((x + 2, y + 3), l, font=f, fill=(0, 0, 0, 160))
-        d.text((x, y), l, font=f, fill=(255, 246, 228, 255))
+        d.text((x, y), l, font=f, fill=(*fg, 255))
     a = np.array(im); rgb = cv2.cvtColor(a[:, :, :3], cv2.COLOR_RGB2BGR); al = a[:, :, 3:4].astype(np.float32) / 255
     return rgb, al
 
-texts = [(t['t0'], t['t1'], *placard(t['text'], t.get('size', 60), t.get('pos', 'low'), t.get('y'), t.get('alpha', 200), t.get('wide', 0.86))) for t in P.get('texts', [])]
+texts = [(t['t0'], t['t1'], *placard(t['text'], t.get('size', 60), t.get('pos', 'low'), t.get('y'), t.get('alpha', 200), t.get('wide', 0.86), tuple(t.get('bg', (32, 20, 12))), tuple(t.get('fg', (255, 246, 228))))) for t in P.get('texts', [])]
 imgs, caps = {}, {}
 for s in P['shots']:
     if 'img' in s and s['img'] not in imgs:
@@ -83,6 +83,8 @@ for n in range(N):
     if RAIN is not None:  # optional moving rain streaks ("rain": strength 0..1 in plan)
         off = int(t * 1400) % H; lay = np.roll(RAIN, off, axis=0)
         fr = fr * (1 - lay) + 235 * lay
+    for ft in P.get('flash', []):
+        if ft <= t < ft + 0.35: k = 1 - (t - ft) / 0.35; fr = fr * (1 - 0.85 * k) + 255 * 0.85 * k
     for t0, t1, rgb, al in texts:
         if t0 <= t < t1:
             o = min(1, (t - t0) / 0.2, (t1 - t) / 0.2); a = al * o
@@ -102,6 +104,19 @@ for s in P['shots']:
         try: a = wav(f"{ep}/img/{s['clip']}", s.get('ss', 0), s['t1'] - s['t0']); n = len(a); fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.25 * SR)); put(a * fade * s['vol'], s['t0'])
         except Exception as e: print('no clip audio', e)
 tt = np.arange(len(mix)) / SR; rng = np.random.default_rng(3)
+def sfx(kind):
+    g = np.random.default_rng(11)
+    if kind == 'tear':  # silk rip: crackly band noise, 0.55 s
+        n = int(0.55 * SR); x = g.normal(0, 1, n); x = np.convolve(x, np.ones(6) / 6, 'same') - np.convolve(x, np.ones(60) / 60, 'same')
+        crack = (g.random(n) < 0.04) * g.normal(0, 3, n); env = np.minimum(1, np.arange(n) / (0.02 * SR)) * np.exp(-np.arange(n) / (0.35 * SR)) * (0.6 + 0.4 * np.sin(np.arange(n) / SR * 2 * np.pi * 23))
+        return (x + crack) * env * 0.35
+    if kind == 'gasp':  # breathy inhale, 0.45 s
+        n = int(0.45 * SR); x = g.normal(0, 1, n); x = np.convolve(x, np.ones(8) / 8, 'same') - np.convolve(x, np.ones(40) / 40, 'same')
+        env = np.sin(np.pi * np.minimum(1, np.arange(n) / n)) ** 1.5; return x * env * 0.5
+    if kind == 'shutter':  # camera click-clack
+        n = int(0.12 * SR); x = g.normal(0, 1, n) * np.exp(-np.arange(n) / (0.006 * SR)); y = np.zeros(int(0.2 * SR)); y[:n] += x; y[int(0.07 * SR):int(0.07 * SR) + n] += 0.7 * x; return y * 0.5
+    return np.zeros(1)
+for e in P.get('sfx', []): put(sfx(e['type']) * e.get('vol', 1.0), e['t'])
 mix += P.get('amb', 0.004) * rng.normal(0, 1, len(mix)) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.2 * tt))  # soft air/breeze bed
 for k in range(int(P['dur'] / 2.3)):  # gentle bird chirps
     t0 = rng.uniform(0, P['dur'] - 1); n = int(0.12 * SR); x = np.arange(n) / SR
