@@ -64,6 +64,13 @@ vig = np.fromfunction(lambda y, x: 1 - 0.28 * (((x - W / 2) / (W / 2)) ** 2 + ((
 enc = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', f'{ep}/video_v.mp4'], stdin=subprocess.PIPE)
 XF = P.get('xf', 0.3)
+RAIN = None
+if P.get('rain'):
+    _r = np.zeros((H, W), np.float32); _g = np.random.default_rng(7)
+    for _ in range(420):
+        x, y, L = int(_g.uniform(0, W)), int(_g.uniform(0, H)), int(_g.uniform(25, 70))
+        cv2.line(_r, (x, y), (x - L // 6, y + L), float(_g.uniform(0.25, 0.6)), 2, cv2.LINE_AA)
+    RAIN = (cv2.GaussianBlur(_r, (3, 3), 0) * float(P['rain']))[:, :, None]
 for n in range(N):
     t = n / FPS
     cur = [s for s in P['shots'] if s['t0'] <= t < s['t1']] or [P['shots'][-1]]
@@ -72,6 +79,9 @@ for n in range(N):
     if i > 0 and not s.get('cut') and t - s['t0'] < XF:
         prev = P['shots'][i - 1]; fr = cv2.addWeighted(shot_frame(prev, min(t, prev['t1'] - 1 / FPS)), 1 - (t - s['t0']) / XF, fr, (t - s['t0']) / XF, 0)
     fr = (fr.astype(np.float32) * vig)
+    if RAIN is not None:  # optional moving rain streaks ("rain": strength 0..1 in plan)
+        off = int(t * 1400) % H; lay = np.roll(RAIN, off, axis=0)
+        fr = fr * (1 - lay) + 235 * lay
     for t0, t1, rgb, al in texts:
         if t0 <= t < t1:
             o = min(1, (t - t0) / 0.2, (t1 - t) / 0.2); a = al * o
