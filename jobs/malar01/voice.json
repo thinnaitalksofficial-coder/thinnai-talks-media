@@ -1,0 +1,66 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.4,
+ "voices": {
+  "paati": {
+   "speaker": "aditi_en_stories",
+   "model": "bulbul:v4-flash",
+   "pace": 1.0
+  },
+  "kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  },
+  "malar": {
+   "speaker": "kavya",
+   "pace": 1.05
+  }
+ },
+ "lines": [
+  {
+   "id": "m1",
+   "who": "kavin",
+   "text": "மலர்! சுவத்துல மறுபடியும் கொம்புப் பேய்!",
+   "mood": "surprised"
+  },
+  {
+   "id": "m2",
+   "who": "malar",
+   "text": "பயப்படாத! துப்பறியும் மலர் வந்தாச்சு!",
+   "mood": "excited"
+  },
+  {
+   "id": "m3",
+   "who": "malar",
+   "text": "இந்தப் பேய், எதிர் வீட்டுல ஸ்டார் லைட் போட்டதும்தான் வருது…",
+   "mood": "curious"
+  },
+  {
+   "id": "m4",
+   "who": "malar",
+   "text": "இதோ உன் பேய்! ஜன்னல்ல சாத்தி வச்ச பாட்டியோட துடைப்பம்!",
+   "mood": "happy"
+  },
+  {
+   "id": "m5",
+   "who": "kavin",
+   "text": "நான் பயப்படவே இல்ல… சும்மா டெஸ்ட் பண்ணேன்!",
+   "mood": "teasing"
+  },
+  {
+   "id": "m6",
+   "who": "malar",
+   "text": "அப்போ ஏன் என் போர்வைக்குள்ள ஒளிஞ்ச?",
+   "mood": "teasing"
+  },
+  {
+   "id": "m7",
+   "who": "paati",
+   "text": "சபாஷ்! நம்ம வீட்டுத் துப்பறியும் மலர்!",
+   "mood": "happy"
+  }
+ ]
+}
