@@ -1,0 +1,14 @@
+{
+ "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.4,
+ "voices": {
+  "sundaram": {"speaker": "gokul", "pitch": -0.1, "pace": 0.95},
+  "kandasamy": {"speaker": "mani", "pitch": -0.25, "pace": 0.9}
+ },
+ "lines": [
+  {"id": "l1", "who": "kandasamy", "text": "அந்தக் கடிதத்தை வாங்க மாட்டேன்! திருப்பிக் கொண்டு போ!", "mood": "excited"},
+  {"id": "l2", "who": "sundaram", "text": "கந்தசாமி ஐயா… இருபது வருஷம் கழிச்சு உங்க தம்பி எழுதியிருக்கார்.", "mood": "calm"},
+  {"id": "l3", "who": "sundaram", "text": "அண்ணா… தப்பு என்னோடதுதான். என்னை மன்னிச்சிடு.", "mood": "sad"},
+  {"id": "l4", "who": "kandasamy", "text": "சுந்தரம்… உன் பேனாவைக் குடு. நானும் பதில் எழுதணும்.", "mood": "sad"},
+  {"id": "l5", "who": "sundaram", "text": "இந்தக் கடிதத்தை நானே கொண்டு போய்க் கொடுக்கிறேன் ஐயா!", "mood": "happy"}
+ ]
+}

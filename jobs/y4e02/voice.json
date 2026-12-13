@@ -1,0 +1,18 @@
+{
+ "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.35,
+ "voices": {
+  "thamarai": {"speaker": "suhani", "pitch": 0.25, "pace": 1.05},
+  "kathir": {"speaker": "kabir", "pace": 1.05},
+  "ramu": {"speaker": "sumit", "pitch": -0.15, "pace": 1.0},
+  "valli": {"speaker": "roopa", "pitch": -0.2, "pace": 0.92}
+ },
+ "lines": [
+  {"id": "l1", "who": "kathir", "text": "இந்தக் குடை என்னோடது!", "mood": "excited"},
+  {"id": "l2", "who": "ramu", "text": "இல்லப்பா! இது என்னோட கருப்புக் குடை!", "mood": "excited"},
+  {"id": "l3", "who": "thamarai", "text": "சண்டை வேண்டாம் மாமா… குடையைத் திறந்து பாருங்க!", "mood": "curious"},
+  {"id": "l4", "who": "thamarai", "text": "மல்லிகைப் பூ! இது உங்க ரெண்டு பேரோடதும் இல்ல… பூக்கார வள்ளி பாட்டியோடது!", "mood": "surprised"},
+  {"id": "l5", "who": "valli", "text": "என் குடை! வெயில்ல தேடிக்கிட்டே இருந்தேன் கண்ணு!", "mood": "happy"},
+  {"id": "l6", "who": "ramu", "text": "அடடா… என் குடை என் தோள்லயே தொங்குது!", "mood": "surprised"},
+  {"id": "l7", "who": "thamarai", "text": "உங்க வீட்ல எது அடிக்கடி காணாமப் போகும்?", "mood": "teasing"}
+ ]
+}
