@@ -1,0 +1,17 @@
+{
+ "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.35,
+ "voices": {
+  "narrator": {"speaker": "tarun", "pace": 0.95},
+  "divya": {"speaker": "shreya", "pace": 1.05},
+  "valli": {"speaker": "ritu", "pitch": -0.1, "pace": 0.95}
+ },
+ "lines": [
+  {"id": "l1", "who": "narrator", "text": "முகூர்த்தத்துக்கு இன்னும் அஞ்சே நிமிஷம்… பொண்ணோட பட்டுப் புடவை கிழிஞ்சிடுச்சு!", "mood": "excited"},
+  {"id": "l2", "who": "divya", "text": "ஐயோ… இப்போ நான் எப்படி மேடைக்குப் போவேன்?", "mood": "sad"},
+  {"id": "l3", "who": "narrator", "text": "அப்போ, மண்டபம் கூட்டுற வள்ளி அக்கா முன்னாடி வந்தாங்க.", "mood": "curious"},
+  {"id": "l4", "who": "valli", "text": "பயப்படாத கண்ணு. ரெண்டே நிமிஷம்.", "mood": "calm"},
+  {"id": "l5", "who": "narrator", "text": "சுருக்குப் பையில ஒரு ஊசி, கொஞ்சம் நூல்… கிழிசலே தெரியல!", "mood": "surprised"},
+  {"id": "l6", "who": "divya", "text": "அக்கா, வாங்க! முதல் போட்டோ உங்களோடதான்!", "mood": "happy"},
+  {"id": "l7", "who": "narrator", "text": "காலத்தி னாற்செய்த நன்றி சிறிதெனினும், ஞாலத்தின் மாணப் பெரிது. சரியான நேரத்துல செஞ்ச சின்ன உதவி கூட, இந்த உலகத்தை விடப் பெரியது.", "mood": "calm"}
+ ]
+}
