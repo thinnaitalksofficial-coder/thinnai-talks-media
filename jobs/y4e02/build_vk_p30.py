@@ -16,7 +16,7 @@ N = int(round(P['dur'] * FPS))
 
 def ease(k): return k * k * (3 - 2 * k)
 
-def placard(text, size, pos):
+def placard(text, size, pos, bold=0):
     f = ImageFont.truetype(FONT, size, layout_engine=ImageFont.Layout.RAQM)
     lines = text.split('\n'); maxw = int(W * 0.86)
     while True:
@@ -33,11 +33,11 @@ def placard(text, size, pos):
         b = f.getbbox(l); x = (W - (b[2] - b[0])) // 2 - b[0]
         y = y0 + 20 + i * lh + (lh - size) // 2 - b[1] // 2
         d.text((x + 2, y + 3), l, font=f, fill=(0, 0, 0, 160))
-        d.text((x, y), l, font=f, fill=(255, 246, 228, 255))
+        d.text((x, y), l, font=f, fill=(255, 246, 228, 255), stroke_width=bold, stroke_fill=(255, 246, 228, 255))
     a = np.array(im); rgb = cv2.cvtColor(a[:, :, :3], cv2.COLOR_RGB2BGR); al = a[:, :, 3:4].astype(np.float32) / 255
     return rgb, al
 
-texts = [(t['t0'], t['t1'], *placard(t['text'], t.get('size', 60), t.get('pos', 'low'))) for t in P.get('texts', [])]
+texts = [(t['t0'], t['t1'], *placard(t['text'], t.get('size', 60), t.get('pos', 'low'), t.get('bold', 0))) for t in P.get('texts', [])]
 imgs, caps = {}, {}
 for s in P['shots']:
     if 'img' in s and s['img'] not in imgs:
@@ -111,7 +111,7 @@ for n in range(N):
         fr = fr * (1 - lay) + 235 * lay
     for t0, t1, rgb, al in texts:
         if t0 <= t < t1:
-            o = min(1, (t - t0) / 0.2 if t0 > 0 else 1, (t1 - t) / 0.2 if t1 < P['dur'] else 1); a = al * o
+            o = min(1, (t - t0) / 0.2 if (t0 > 0 and not P.get('no_fade_in')) else 1, (t1 - t) / 0.2 if t1 < P['dur'] else 1); a = al * o
             fr = fr * (1 - a) + rgb * a
     enc.stdin.write(np.clip(fr, 0, 255).astype(np.uint8).tobytes())
 enc.stdin.close(); enc.wait()
