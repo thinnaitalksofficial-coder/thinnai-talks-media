@@ -1,5 +1,5 @@
-# y4e02 — status 13 Dec 2026 (scripts_a weekly run)
-- script.md + voice.json written (scene table, picture needs, image reuse notes inside script.md).
-- Tamil spell check: PENDING — this run had no tool to spawn a separate checker agent. Check folder prepared: /home/claude/work/scripts_a/spellcheck/y4e02 (script.md, voice.json, SPELL_BRIEF.md).
-- Voice (Sarvam): NOT dispatched yet — waits for spell-check PASS. Then: push voice.json, dispatch sarvam_voice.yml with batch=y4e02, check timings.json (total 20–30 s, payoff line starting by ~10 s, no clipped lines).
-- Pictures/build: not started (later run; Canva AI, see script.md).
+# y4e02 — status 14 Dec 2026 (daily run)
+- Script + spell check PASS + voice release voice-y4e02-36 (weekly run 13 Dec; 7 lines, 20.8 s).
+- Pictures: 5 Canva AI images (IMAGES.txt), Thamarai look from E01 reference.
+- Build: build_vk_p30.py (p24 builder + falling-jasmine particle overlay "petals"; run with TT_FONT pointing to tools/reel_engine/fonts/NotoSansTamil.ttf) + plan_vk.json; sfx whoosh/pop/ting generated in code. Output P30_Y4E02_malligai_kudai_9x16.mp4, 23.0 s. check.py PASS (check.json).
+- Next: separate 3-judge episode check (CHECK_BRIEF.md), then host (stage/p30) + OK-to-post card. Planned post: Sun 20 Dec 5 PM.
