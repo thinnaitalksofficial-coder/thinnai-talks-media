@@ -1,18 +1,59 @@
 {
- "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.3,
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.3,
  "voices": {
-  "narrator": {"speaker": "neha", "pace": 1.0},
-  "ponni": {"speaker": "pooja", "pitch": 0.2, "pace": 1.1},
-  "chinna": {"speaker": "rohan", "pitch": 0.3, "pace": 1.2},
-  "kannu": {"speaker": "dev", "pitch": 0.1, "pace": 0.85}
+  "narrator": {
+   "speaker": "neha",
+   "pace": 1.0
+  },
+  "ponni": {
+   "speaker": "pooja",
+   "pitch": 0.2,
+   "pace": 1.1
+  },
+  "chinna": {
+   "speaker": "rohan",
+   "pitch": 0.3,
+   "pace": 1.2
+  },
+  "kannu": {
+   "speaker": "dev",
+   "pitch": 0.1,
+   "pace": 0.95
+  }
  },
  "lines": [
-  {"id": "l1", "who": "narrator", "text": "சின்னா புதைச்சு வெச்ச கொட்டைங்க காணோம்! திருடன் யாரு?", "mood": "surprised"},
-  {"id": "l2", "who": "ponni", "text": "கண்ணுதான் எடுத்திருப்பான்!", "mood": "teasing"},
-  {"id": "l3", "who": "kannu", "text": "நான் கொட்டை சாப்பிடவே மாட்டேன்… இங்க பாருங்க!", "mood": "calm"},
-  {"id": "l4", "who": "narrator", "text": "புதைச்ச இடத்துல… ஒரு குட்டிச் செடி முளைச்சிருந்துச்சு!", "mood": "surprised"},
-  {"id": "l5", "who": "chinna", "text": "நான் மறந்த கொட்டை, செடியா முளைச்சிடுச்சா!", "mood": "happy"},
-  {"id": "l6", "who": "ponni", "text": "மன்னிச்சிடு கண்ணு. பார்க்காமலே பழி போட்டுட்டேன்.", "mood": "sad"},
-  {"id": "l7", "who": "narrator", "text": "பழி போடுறதுக்கு முன்னாடி, உண்மையைப் பாரு! நீங்க யாரையாவது தப்பா நினைச்சிருக்கீங்களா?", "mood": "calm"}
+  {
+   "id": "l1",
+   "who": "chinna",
+   "text": "என் கொட்டை காணோம்!",
+   "mood": "surprised"
+  },
+  {
+   "id": "l2",
+   "who": "ponni",
+   "text": "எப்பவும் முறைச்சுப் பார்க்கிற அந்தப் பெரிய கண்ணுதான் திருடன்!",
+   "mood": "teasing"
+  },
+  {
+   "id": "l3",
+   "who": "kannu",
+   "text": "இந்தக் கண்ணாலதான் ராத்திரி ஒண்ணு பார்த்தேன்…",
+   "mood": "calm"
+  },
+  {
+   "id": "l5",
+   "who": "chinna",
+   "text": "ஐயோ! புதைச்சதும் நானே, மறந்ததும் நானே!",
+   "mood": "happy"
+  },
+  {
+   "id": "l7",
+   "who": "chinna",
+   "text": "நீங்களும் மறந்துட்டு யார் மேலயாவது பழி போட்டிருக்கீங்களா?",
+   "mood": "happy"
+  }
  ]
 }
