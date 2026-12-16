@@ -19,3 +19,13 @@ GATE 1 (14 Dec, 3 judges on script): 8.3 / 8.5 / 8.9 = 8.57 PASS. Must-do before
 - Continuity notes: s5 gives Rangan a wristwatch (not in E01); s1 shirt reads whiter than cream; s2 is a 2x crop of s1 (softer).
 - Planned AI motion (after gate step 2, OpenArt Kling 3.0 std 5 s ~113 credits each = ~339): s3 stiff cloth wave + headlight, s4 son's wave inside cab, s5b wipe under glasses. NOT made.
 - Next: separate continuity/episode check on sheet.jpg + animatic, then paid clips.
+
+## 16 Dec — gate 2 fix round (free tools only)
+- Gate 2: hook/pacing 7.4 FAIL, freshness 8.2, safety/craft 8.0, continuity FAIL -> fixes applied:
+  1. s5 regenerated with bare wrists (DAHd3Nk0dIk). s1 not regenerated.
+  2. Opening: new s0 hand+cloth close (0-1.2 s) -> s1 wide (1.2-2.6) -> Rangan punch (2.6-3.6); shot 2 now its own sharp Kamakshi picture s2.
+  3. No low subtitle before 1.5 s.
+  4. s3 headlight glow grows across 6.6-9.4 s and pulses on each horn (build_vk_y3e02.py = p30 builder + "glow").
+- Voice unchanged (voice-y3e02-41). Big horn text moved below faces.
+- Animatic v2: /home/claude/work/y3e02/Y3_E02_animatic_9x16.mp4, 23.6 s, check.py PASS (v1 kept as _v1; plan_vk_v1.json).
+- Remaining continuity notes: a thin wrist band is still on Rangan in s1 (hand on hip) and s3 (raised arm).

@@ -1,0 +1,354 @@
+{
+ "dur": 23.6,
+ "xf": 0.0,
+ "out": "Y3_E02_animatic_9x16.mp4",
+ "amb": 0.004,
+ "birds": true,
+ "no_fade_in": true,
+ "voice_release": "voice-y3e02-41 (run 49720476428)",
+ "motion_clips_planned": [
+  {
+   "shot": "s3 (6.6-9.4)",
+   "img": "s3.png",
+   "prompt": "Rangan stiffly waves the yellow cloth overhead, embarrassed; far headlight grows and glows; Kamakshi watches from the bench. Camera still.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 113
+  },
+  {
+   "shot": "s4 (9.4-13.3)",
+   "img": "s4.png",
+   "prompt": "Driver stays seated inside the cab and waves through the window with a warm smile; light flickers past. Body stays inside.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 113
+  },
+  {
+   "shot": "s5b (15.0-17.4)",
+   "img": "s5.png",
+   "prompt": "Rangan dabs under his glasses with the yellow cloth corner, tries to look serious; Kamakshi smiles up at him.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 113
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.8,
+   "img": "s1.png",
+   "from": [
+    0.4,
+    0.44,
+    1.3
+   ],
+   "to": [
+    0.37,
+    0.42,
+    1.5
+   ],
+   "cut": true,
+   "note": "hook: Rangan eyes the cloth"
+  },
+  {
+   "t0": 1.8,
+   "t1": 3.6,
+   "img": "s1.png",
+   "from": [
+    0.55,
+    0.55,
+    1.0
+   ],
+   "to": [
+    0.55,
+    0.53,
+    1.08
+   ],
+   "cut": true,
+   "note": "wide: both, behind yellow line"
+  },
+  {
+   "t0": 3.6,
+   "t1": 6.6,
+   "img": "s1.png",
+   "from": [
+    0.78,
+    0.58,
+    1.9
+   ],
+   "to": [
+    0.8,
+    0.55,
+    2.2
+   ],
+   "cut": true,
+   "note": "shot 2 (3.0 s): punch-in on Kamakshi, hand on shoulder (crop of s1)"
+  },
+  {
+   "t0": 6.6,
+   "t1": 7.5,
+   "img": "s3.png",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.48,
+    1.1
+   ],
+   "cut": true,
+   "note": "shot 3 wide; MOTION CLIP planned"
+  },
+  {
+   "t0": 7.5,
+   "t1": 8.4,
+   "img": "s3.png",
+   "from": [
+    0.52,
+    0.42,
+    1.9
+   ],
+   "to": [
+    0.52,
+    0.41,
+    2.1
+   ],
+   "shake": 5,
+   "cut": true,
+   "note": "shot 3 punch on stiff wave; MOTION CLIP planned"
+  },
+  {
+   "t0": 8.4,
+   "t1": 9.4,
+   "img": "s3.png",
+   "from": [
+    0.3,
+    0.43,
+    2.4
+   ],
+   "to": [
+    0.3,
+    0.43,
+    2.9
+   ],
+   "shake": 4,
+   "cut": true,
+   "note": "shot 3 far headlight; MOTION CLIP planned"
+  },
+  {
+   "t0": 9.4,
+   "t1": 13.3,
+   "img": "s4.png",
+   "from": [
+    0.55,
+    0.45,
+    1.15
+   ],
+   "to": [
+    0.55,
+    0.42,
+    1.38
+   ],
+   "cut": true,
+   "note": "shot 4 son waves inside cab; MOTION CLIP planned"
+  },
+  {
+   "t0": 13.3,
+   "t1": 15.0,
+   "img": "s5.png",
+   "from": [
+    0.68,
+    0.55,
+    1.55
+   ],
+   "to": [
+    0.7,
+    0.54,
+    1.7
+   ],
+   "cut": true,
+   "note": "shot 5a Kamakshi teasing"
+  },
+  {
+   "t0": 15.0,
+   "t1": 17.4,
+   "img": "s5.png",
+   "from": [
+    0.4,
+    0.53,
+    1.6
+   ],
+   "to": [
+    0.4,
+    0.51,
+    1.85
+   ],
+   "cut": true,
+   "note": "shot 5b wipe under glasses; MOTION CLIP planned"
+  },
+  {
+   "t0": 17.4,
+   "t1": 21.4,
+   "img": "s6.png",
+   "from": [
+    0.55,
+    0.58,
+    1.4
+   ],
+   "to": [
+    0.55,
+    0.6,
+    1.05
+   ],
+   "cut": true,
+   "note": "shot 6 (4.0 s): cloth into pocket, head on shoulder"
+  },
+  {
+   "t0": 21.4,
+   "t1": 23.6,
+   "img": "s7.png",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.46,
+    1.08
+   ],
+   "cut": true,
+   "note": "closing wide REUSE y3_shot6"
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.6,
+   "text": "கிண்டல் பண்ணினவர் கையில…\nஇன்னைக்கு மஞ்சள் துணி!",
+   "pos": "top",
+   "size": 78,
+   "bold": 2
+  },
+  {
+   "t0": 0.15,
+   "t1": 3.6,
+   "text": "நானா? இந்த மஞ்சள் துணியை\nஆட்டணுமா? ஊரே சிரிக்கும்!",
+   "pos": "low",
+   "size": 54
+  },
+  {
+   "t0": 3.7,
+   "t1": 6.55,
+   "text": "தோள்பட்டை வலிக்குதுங்க…\nஅவன் தேடுவான்.",
+   "pos": "low",
+   "size": 54
+  },
+  {
+   "t0": 6.8,
+   "t1": 9.4,
+   "text": "பாம்! பாம்! பாம்!",
+   "pos": "mid",
+   "size": 110,
+   "bold": 3
+  },
+  {
+   "t0": 9.4,
+   "t1": 13.3,
+   "text": "ரெண்டு ஹார்ன் அம்மாவுக்கு…\nமூணு அப்பாவுக்கு!",
+   "pos": "top",
+   "size": 72,
+   "bold": 2
+  },
+  {
+   "t0": 9.5,
+   "t1": 13.25,
+   "text": "எப்பவும் ரெண்டு ஹார்ன் அம்மாவுக்கு…\nஇன்னைக்கு மூணு!\nஅது உங்களுக்குங்க!",
+   "pos": "low",
+   "size": 54
+  },
+  {
+   "t0": 13.4,
+   "t1": 15.0,
+   "text": "என்னங்க… கண்ணுல தூசியா?",
+   "pos": "low",
+   "size": 54
+  },
+  {
+   "t0": 15.1,
+   "t1": 17.4,
+   "text": "ஆமா… நாலு பத்து வண்டித் தூசி.",
+   "pos": "low",
+   "size": 54
+  },
+  {
+   "t0": 17.5,
+   "t1": 19.0,
+   "text": "நாளைக்கும்… நானே காட்டறேன்.",
+   "pos": "low",
+   "size": 54
+  },
+  {
+   "t0": 19.1,
+   "t1": 23.6,
+   "text": "உங்க வீட்ல யாரு பாசத்தை\nவெளிய காட்டவே மாட்டாங்க?",
+   "pos": "end",
+   "size": 60
+  }
+ ],
+ "voice": [
+  {
+   "id": "l1",
+   "t": 0.15
+  },
+  {
+   "id": "rumble",
+   "t": 4.0,
+   "vol": 0.6
+  },
+  {
+   "id": "l2",
+   "t": 3.25
+  },
+  {
+   "id": "horn",
+   "t": 6.85,
+   "vol": 0.8
+  },
+  {
+   "id": "horn",
+   "t": 7.55,
+   "vol": 0.85
+  },
+  {
+   "id": "horn",
+   "t": 8.25,
+   "vol": 0.9
+  },
+  {
+   "id": "l3",
+   "t": 9.45
+  },
+  {
+   "id": "l4",
+   "t": 13.4
+  },
+  {
+   "id": "l5",
+   "t": 15.05
+  },
+  {
+   "id": "l6",
+   "t": 17.5
+  },
+  {
+   "id": "ting",
+   "t": 19.05,
+   "vol": 0.5
+  },
+  {
+   "id": "pad",
+   "t": 18.4,
+   "vol": 1.0
+  }
+ ]
+}

@@ -5,8 +5,12 @@ Full size = Phone Wallpaper design -> PNG 1080x1920 export.
 s1.png  NEW  design DAHd3KAezkc  media MAHd3L5FTaw  hook: Rangan stands holding the yellow cloth at arm's length, Kamakshi on bench, hand on shoulder (also cropped for shot 2)
 s3.png  NEW  design DAHd3N04zb0  media MAHd3H1Sijs  Rangan beside the bench waving the cloth stiffly; tiny far headlight on empty track
 s4.png  NEW  design DAHd3I4dt3s  media MAHd3DLUyu4  son seated INSIDE the cab, waving through the window (no platform, no numbers)
-s5.png  NEW  design DAHd3JKl2Tk  media MAHd3Kl_ua0  Rangan dabs under his glasses with the cloth, Kamakshi teasing beside him on the bench
+s5_v1.png (v1 only, had a wristwatch) design DAHd3JKl2Tk  media MAHd3Kl_ua0  Rangan dabs under his glasses with the cloth, Kamakshi teasing beside him on the bench
 s6.png  NEW  design DAHd3DMPOiU  media MAHd3KQsg14  cloth tucked into his shirt pocket, her head on his shoulder
 s7.png  REUSE Higgsfield y3_shot6 efd72e6e-2341-4d58-b961-4e11ce1601cf (empty platform, neem leaves; no readable text) - closing wide
 Shot 2 = punch-in crop of s1 (no separate picture). Not used: y3_shot4 (leaning out + "WAP-7 30251"), y3_shot3 train-with-couple clip, y3_shot5 (CHETTINAD HALT sign).
 Sound: horn x3, rumble, ting, pad made in code (no AI music).
+Fix round (16 Dec, gate 2), refs MAHd3L5FTaw (s1) + MAHd3H1Sijs (s3):
+s0.png  NEW  design DAHd3IF9YUo  media MAHd3DYZvDg  hook close: Rangan's hand holds the cloth at arm's length, suspicious frown
+s2.png  NEW  design DAHd3KP-5YM  media MAHd3MrEKxs  Kamakshi close on the bench, hand on shoulder (replaces the soft s1 crop)
+s5.png  NEW  design DAHd3Nk0dIk  media MAHd3PNV1jU  wipe under glasses, bare wrists, bench on the right as in s3
