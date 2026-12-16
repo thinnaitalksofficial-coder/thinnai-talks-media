@@ -10,3 +10,10 @@ GATE 1 re-checks (daily run 15 Dec, 3 separate light judges; spell check PASS ea
 - v2 (answer ~9.5 s): 7.8 / 8.0 / 7.8 = 7.87. v3 (clap jolt, 1.5 s countdown): 7.4 / 7.8 / 8.1 = 7.77 (clue gave the answer away).
 - v4 (vague clue, queen misdirect, matched CTA): hook 8.0, freshness 7.0. v5 (gag before the spoken answer, Paati's joke as the closing punchline): freshness 7.4.
 STOPPED: freshness judge rates "32 guards = tongue" as the most guessable riddle for Tamil viewers. Voice NOT remade. Needs Sriram: swap riddle #4 for a rarer original riddle from the Riddle bank rule, or keep this one and accept ~7.7.
+
+## 16 Dec 2026 — riddle swapped to கோலம் (original, Riddle bank), GATE 1 PASS
+- Old tongue riddle kept as git history (script v5 / old voice.json lines). New: script_v6.md (kolam, freshness 7.7 FAIL: "வாசல்ல" in line 1, milkman guess didn't fit) → script_v7.md.
+- GATE 1 v7: hook 8.6 / freshness 8.2 / safety-craft 8.2 = **8.33 PASS**; spell check PASS. Final small fixes applied (s1 pauses, s2 "பனி!", s3 ≤ 2.8 s, s6a/s6b twist, s7 names the guess).
+- script.md + voice.json now = v7 final (copies of script_v7.md / voice_v7.json).
+- PICTURE CONDITIONS (safety judge, before any build): shot51 has a lit brass lamp at the right edge → crop to Paati only in every zoom/pan, or regenerate; shot52 → crop out the kolam fragment at the left; shot53 = indoor kitchen with a stove → NOT usable; shots 2 and 4 must be NEW stills on the thinnai (Kavin in shot 4). No lamp/flame, no written words in the kolam.
+- Voice: dispatched for batch p07 (see release tag below).
