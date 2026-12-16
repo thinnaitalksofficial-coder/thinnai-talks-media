@@ -11,3 +11,7 @@ GATE 1 re-checks (daily run 15 Dec, 3 separate light judges; spell check PASS ea
 - v3 (new twist: Ponni blames Kannu's big eyes, the same night eyes make him the witness): 8.3 / 7.4 / 8.2 = 7.97.
 - v4/v5 (silent night flash + sapling carry the reveal, wordless wing-shade apology, ~17 s): freshness judge 7.6 / 7.6. Hook and safety/craft judges pass (8.3, 8.2).
 STOPPED: freshness stays at 7.6 ("squirrel forgets its nut" reads as a stock fable beat). Voice NOT remade (old voice-y2e02-35 no longer matches). Needs Sriram: keep the series lesson with a different trouble (not nuts), or give Mon 21 to another series.
+
+GATE 1 PASS (16 Dec 2026): v6 new trouble — Ponni's sealed hornbill nest ("who locked Ponni in?"), no nuts. Hook 8.1 / freshness 8.3 / safety-craft 8.2 = 8.20, safety gate PASS, spell check PASS. Judges' small fixes applied (shot 6 ~2 s one-line fact, shot 3 paw beat + "இரு… கேட்டுப் பாப்போம்", l1 shocked question only, 3 s end hold, matching end question, s4 medium frame; prompts say "no ground, no depth below"), ~22 s.
+- script.md + voice.json now = v6 (script_v6.md / voice_v6.json kept; v1–v5 in git history).
+- Voice: sarvam_voice.yml dispatched with batch=y2e02 after this commit. Pictures: not started (6 new Canva stills, 3 key motion shots listed in script.md).

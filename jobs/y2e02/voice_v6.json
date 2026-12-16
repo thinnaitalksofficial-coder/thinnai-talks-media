@@ -1,0 +1,71 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.3,
+ "voices": {
+  "narrator": {
+   "speaker": "neha",
+   "pace": 1.0
+  },
+  "ponni": {
+   "speaker": "pooja",
+   "pitch": 0.2,
+   "pace": 1.1
+  },
+  "chinna": {
+   "speaker": "rohan",
+   "pitch": 0.3,
+   "pace": 1.2
+  },
+  "kannu": {
+   "speaker": "dev",
+   "pitch": 0.1,
+   "pace": 0.95
+  }
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "chinna",
+   "text": "ஐயோ! பொன்னி வீட்டை யாரு பூசி மூடினது?",
+   "mood": "surprised"
+  },
+  {
+   "id": "l2",
+   "who": "chinna",
+   "text": "கவலைப்படாதே, நான் உடைச்சுத் திறக்கிறேன்!",
+   "mood": "excited"
+  },
+  {
+   "id": "l3",
+   "who": "kannu",
+   "text": "இரு… கேட்டுப் பாப்போம்.",
+   "mood": "calm"
+  },
+  {
+   "id": "l4",
+   "who": "ponni",
+   "text": "நானேதான் பூசினேன்! உள்ள என் முட்டை இருக்கு!",
+   "mood": "happy"
+  },
+  {
+   "id": "l5",
+   "who": "chinna",
+   "text": "அடடா… நான் உடைக்கப் போனேனே!",
+   "mood": "funny"
+  },
+  {
+   "id": "l6",
+   "who": "narrator",
+   "text": "இருவாச்சி அம்மா தானே மண் பூசிக்கிறா!",
+   "mood": "warm"
+  },
+  {
+   "id": "l7",
+   "who": "chinna",
+   "text": "உங்க வீட்ல கேட்காம உதவி பண்ணி கெடுத்தது யாரு?",
+   "mood": "happy"
+  }
+ ]
+}
