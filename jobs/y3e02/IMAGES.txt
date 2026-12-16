@@ -1,0 +1,12 @@
+Y3 E02 pictures (16 Dec 2026). Local copies: /home/claude/work/y3e02/img/ (not in git).
+Canva AI generate-image (9:16) with look refs imported to Canva from Higgsfield E01 stills:
+  MAHd3ARekD8 = y3_shot5 cd456976 (couple on bench), MAHd3PilWlU = y3_shot1_safe 18ea771d, MAHd3P35dnM = y3_shot4 09ec9604 (cab).
+Full size = Phone Wallpaper design -> PNG 1080x1920 export.
+s1.png  NEW  design DAHd3KAezkc  media MAHd3L5FTaw  hook: Rangan stands holding the yellow cloth at arm's length, Kamakshi on bench, hand on shoulder (also cropped for shot 2)
+s3.png  NEW  design DAHd3N04zb0  media MAHd3H1Sijs  Rangan beside the bench waving the cloth stiffly; tiny far headlight on empty track
+s4.png  NEW  design DAHd3I4dt3s  media MAHd3DLUyu4  son seated INSIDE the cab, waving through the window (no platform, no numbers)
+s5.png  NEW  design DAHd3JKl2Tk  media MAHd3Kl_ua0  Rangan dabs under his glasses with the cloth, Kamakshi teasing beside him on the bench
+s6.png  NEW  design DAHd3DMPOiU  media MAHd3KQsg14  cloth tucked into his shirt pocket, her head on his shoulder
+s7.png  REUSE Higgsfield y3_shot6 efd72e6e-2341-4d58-b961-4e11ce1601cf (empty platform, neem leaves; no readable text) - closing wide
+Shot 2 = punch-in crop of s1 (no separate picture). Not used: y3_shot4 (leaning out + "WAP-7 30251"), y3_shot3 train-with-couple clip, y3_shot5 (CHETTINAD HALT sign).
+Sound: horn x3, rumble, ting, pad made in code (no AI music).

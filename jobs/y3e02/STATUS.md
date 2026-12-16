@@ -11,3 +11,11 @@ GATE 1 (14 Dec, 3 judges on script): 8.3 / 8.5 / 8.9 = 8.57 PASS. Must-do before
 - l3 was "மூணு தடவை அடிச்சான்! அது உங்களுக்குங்க!" → now "எப்பவும் ரெண்டு ஹார்ன் அம்மாவுக்கு… இன்னைக்கு மூணு! அது உங்களுக்குங்க!" (fix 1: 2 horns = usual signal); top text s4 "ரெண்டு ஹார்ன் அம்மாவுக்கு… மூணு அப்பாவுக்கு!"
 - Shot 4: son waves from INSIDE the cab window (fix 2). Shot 6 ≤ 4 s with the pocket + head-on-shoulder beat (fix 3). No reuse of the train-with-couple clip; loco number/sign cropped (fix 4).
 - l1, l4, l5, l6 unchanged.
+
+## 16 Dec — voice, pictures, free animatic (gate step 2 input)
+- Voice: release voice-y3e02-41 (run 49720476428), 6 lines, 18.78 s total; all line ends silent (no clipping).
+- Pictures: 5 new Canva AI (s1,s3,s4,s5,s6) + 1 reuse (y3_shot6 closing wide); see IMAGES.txt. All viewed: no readable text; couple only beside the bench behind the yellow line; train only as a far headlight; son inside the cab.
+- Animatic: plan_vk.json built with jobs/y4e02/build_vk_p30.py (TT_FONT=tools/reel_engine/fonts/NotoSansTamil.ttf) -> /home/claude/work/y3e02/Y3_E02_animatic_9x16.mp4, 23.6 s, check.py PASS (check.json). Shot 2 = 3.0 s, shot 6 = 4.0 s.
+- Continuity notes: s5 gives Rangan a wristwatch (not in E01); s1 shirt reads whiter than cream; s2 is a 2x crop of s1 (softer).
+- Planned AI motion (after gate step 2, OpenArt Kling 3.0 std 5 s ~113 credits each = ~339): s3 stiff cloth wave + headlight, s4 son's wave inside cab, s5b wipe under glasses. NOT made.
+- Next: separate continuity/episode check on sheet.jpg + animatic, then paid clips.
