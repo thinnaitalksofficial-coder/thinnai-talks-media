@@ -7,12 +7,12 @@ Emotional turn (new vs E01): role swap — the one who mocked the ritual does it
 | # | Time | Picture | Voice / on-screen text / sound |
 |---|---|---|---|
 | 1 | 0–3.6 | HOOK: Rangan standing in front of the bench holding the yellow cloth at arm's length like it's strange; Kamakshi seated, hand on her shoulder, smiling | TOP: "கிண்டல் பண்ணினவர் கையில… இன்னைக்கு மஞ்சள் துணி!" · l1 Rangan (teasing) |
-| 2 | 3.6–8.0 | Close: Kamakshi on the bench, hand on aching shoulder, pleading soft smile | l2 Kamakshi (sad) · far train rumble rising |
+| 2 | ≤3 s | Close: Kamakshi on the bench, hand on aching shoulder, pleading soft smile | l2 Kamakshi (sad) "தோள்பட்டை வலிக்குதுங்க… அவன் தேடுவான்." · far train rumble rising |
 | 3 | 8.0–10.0 | Rangan (beside the bench, behind the line) waving the cloth stiffly, embarrassed; far headlight | SFX horn ×3 "பாம்! பாம்! பாம்!" (big text) |
-| 4 | 10.0–13.4 | Cab-window close: son leaning out, waving with a wide smile (only the cab, no platform people) | TOP: "மூணு ஹார்ன்… அப்பாவுக்கு!" · l3 Kamakshi (surprised) |
+| 4 | ~4 s | Cab-window close: son seated INSIDE the cab, waving through the window with a wide smile (not leaning out; only the cab, no platform people) | TOP: "ரெண்டு ஹார்ன் அம்மாவுக்கு… மூணு அப்பாவுக்கு!" · l3 Kamakshi (surprised) "எப்பவும் ரெண்டு ஹார்ன் அம்மாவுக்கு… இன்னைக்கு மூணு! அது உங்களுக்குங்க!" |
 | 5 | 13.4–17.6 | Close: Rangan lowering the cloth, wiping under his glasses with its corner; Kamakshi peeking up at him, teasing | l4 Kamakshi (teasing) · l5 Rangan (calm) |
-| 6 | 17.6–24.0 | Both on the bench, golden light; Rangan carefully folds the cloth into his shirt pocket, Kamakshi leans on his shoulder | l6 Rangan (happy) · TOP: "உங்க வீட்ல யாரு பாசத்தை வெளிய காட்டவே மாட்டாங்க? 👇" · soft music, birds |
-(Times planned from text; set exact cuts from timings.json. Payoff = three horns at ~8–10 s.)
+| 6 | ≤4 s | Both on the bench, golden light; new beat: Rangan tucks the folded cloth into his shirt pocket, Kamakshi rests her head on his shoulder | l6 Rangan (happy) · TOP: "உங்க வீட்ல யாரு பாசத்தை வெளிய காட்டவே மாட்டாங்க? 👇" · soft music, birds |
+(15 Dec gate-1 fixes applied 16 Dec: l2 shortened, l3 carries the 2-horn signal, s4 inside cab, s2 ≤3 s, s6 ≤4 s. Times planned from text; set exact cuts from timings.json. Payoff = three horns at ~8–10 s.)
 
 ## Pictures each shot needs (9:16 full, same Higgsfield storybook look as Y3 E01)
 | Shot | Need | Source |
