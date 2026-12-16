@@ -17,3 +17,4 @@ STOPPED: freshness judge rates "32 guards = tongue" as the most guessable riddle
 - script.md + voice.json now = v7 final (copies of script_v7.md / voice_v7.json).
 - PICTURE CONDITIONS (safety judge, before any build): shot51 has a lit brass lamp at the right edge → crop to Paati only in every zoom/pan, or regenerate; shot52 → crop out the kolam fragment at the left; shot53 = indoor kitchen with a stove → NOT usable; shots 2 and 4 must be NEW stills on the thinnai (Kavin in shot 4). No lamp/flame, no written words in the kolam.
 - Voice: dispatched for batch p07 (see release tag below).
+- Voice round 1: voice-p07-43 — s1 5.18 s, s3 3.07 s, s7 3.4 s too long; s5 "கோலம்!" cut off at the end. REJECTED. Round 2 text: commas instead of "…" in s1/s3, s5 "கோலம்தான்!", s7 "உங்க குட்டீஸ் என்ன சொன்னாங்க? பனியா, வேற ஏதாவதா?" (same on screen).

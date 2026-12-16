@@ -14,9 +14,9 @@ Gate 1 (16 Dec): v6 hook 8.4 / freshness 7.7 / safety 8.0 FAIL → v7 hook 8.6 /
 | 2 | 3.8–5.0 | Malar STANDS UP on the thinnai, hand raised, proud grin; optional last 0.5 s: dry close-up of a dew drop on a leaf (no puddle, no wet floor) | s2 "பனி!" · pop · SUB "பனி!" |
 | 3 | 5.0–7.6 | REUSE shot52 (Paati teasing smile), crop out the kolam fragment at the left, slow punch-in | s3 · TOP "வாசல்ல பிறப்பேன்… புள்ளிதான் என் விதை!" |
 | 4 | 7.6–9.0 | NEW: Kavin and Malar on the thinnai thinking hard, eyes wide; punch-in | NO voice · tick x3 (1.4 s) · TOP "யோசிங்க!" |
-| 5 | 9.0–10.4 | REVEAL: Kavin shouts and points DOWN; camera tilts down from the kids to a big bright dot kolam in front of the thinnai (KEY MOTION 2: tilt over one tall still) | s5 "கோலம்!" at ~9.1 · TOP "பதில்: கோலம்! ✨" · ting |
+| 5 | 9.0–10.4 | REVEAL: Kavin shouts and points DOWN; camera tilts down from the kids to a big bright dot kolam in front of the thinnai (KEY MOTION 2: tilt over one tall still) | s5 "கோலம்தான்!" at ~9.1 · TOP "பதில்: கோலம்! ✨" · ting |
 | 6 | 10.4–14.9 | 3-cut STILL sequence, ~1.5 s each, small zoom on each: (a) top-down full kolam; (b) Malar on flat ground beside the kolam edge, tiptoe pose, arms out like a tightrope walker; (c) Paati laughing on the thinnai, hand on chest (KEY MOTION 3 optional: Paati laugh clip) | s6a over 6a–6b, s6b over 6c · SUB |
-| 7 | 14.9–18.0 | Kavin waving to camera on the thinnai, kolam edge at the bottom | s7 · TOP "உங்க வீட்டுக் குட்டீஸ் என்ன சொன்னாங்க? பனியா, வேற ஏதாவதா? 👇" (stays to the end) |
+| 7 | 14.9–18.0 | Kavin waving to camera on the thinnai, kolam edge at the bottom | s7 · TOP "உங்க குட்டீஸ் என்ன சொன்னாங்க? பனியா, வேற ஏதாவதா? 👇" (stays to the end) |
 | 8 | 18.0–19.8 | Paati leaning back in with her warm grin (same framing as shot 1b → loop), ≤ 2 s | soft laugh ambience, CTA text stays on |
 
 Target total ≈ 19.8 s (≤ 22 s). Wrong guess ~3.9 s. Answer spoken ~9.1 s (≤ 9.5 s). Final times come from the voice timings.json.
@@ -52,10 +52,12 @@ Kolam look (lock for shots 5–7): white rice-flour dot kolam (புள்ள�
 - Culture: kolam shown respectfully as everyday art; no religious symbols.
 
 ## Spoken lines (= voice.json / voice_v7.json)
-- s1 பாட்டி: தினமும் காலையில பிறப்பேன்… கால் பட்டா அழிஞ்சிடுவேன்… நான் யாரு?
+- s1 பாட்டி: தினமும் காலையில பிறப்பேன், கால் பட்டா அழிஞ்சிடுவேன், நான் யாரு?
 - s2 மலர்: பனி!
-- s3 பாட்டி: வாசல்ல பிறப்பேன்… புள்ளிதான் என் விதை!
-- s5 கவின்: கோலம்!
+- s3 பாட்டி: வாசல்ல பிறப்பேன், புள்ளிதான் என் விதை!
+- s5 கவின்: கோலம்தான்!
 - s6a மலர்: இனிமே பனியைக் கூட மிதிக்க மாட்டேன்!
 - s6b பாட்டி: அப்போ நாளைக்குக் கோலம் நீயே போடு!
-- s7 கவின்: உங்க வீட்டுக் குட்டீஸ் என்ன சொன்னாங்க? பனியா, வேற ஏதாவதா?
+- s7 கவின்: உங்க குட்டீஸ் என்ன சொன்னாங்க? பனியா, வேற ஏதாவதா?
+
+Voice round 1 (voice-p07-43): s1 5.18 s and s3 3.07 s too long (answer would land ~10.8 s, total ~22.6 s), s7 3.4 s, and "கோலம்!" was cut off at the end by the TTS. Round 2 text: "…" pauses → commas in s1/s3 (pauses are added in the edit instead), s5 = "கோலம்தான்!" (final ம் no longer last), s7 drops "வீட்டுக்" (spoken = on screen).
