@@ -1,0 +1,19 @@
+p07 pictures (17 Dec 2026, daily run). Local copies: /home/claude/work/p07/img/ (not in git).
+Canva AI generate-image (PORTRAIT_9_16), look refs imported to Canva from the repo (raw GitHub URLs):
+  MAHd9GN8zz4 = jobs/p04_p05_b/shots/shot46.jpg (Paati + Kavin + Malar; has a lamp at the right edge, prompts said no lamp; none appeared)
+  MAHd9Djrcg4 = jobs/p04_p05_b/shots/shot52.jpg (Paati + Kavin)
+  (Lamp-free crops could not be sent: Canva byte upload and GitHub release creation are both blocked in this session.)
+Full size = Phone Wallpaper design -> PNG 1080x1920 export.
+p_myst.png       design DAHd9DiAxGY  media MAHd9JdEruE  shots 1a/1b/8: Paati chest-up, finger raised, mysterious grin; no ground, no lamp (REPLACES shot51)
+malar_up.png     design DAHd9EFKvdw  media MAHd9AC4VD4  shot 2: Malar stands on the thinnai, hand raised, Paati smiling beside her (NEW, replaces shot53)
+p_tease.png      design DAHd9B6ha_Q  media MAHd9J0Mzmg  shot 3: Paati teasing, finger on cheek (REPLACES shot52 crop; no kolam in frame)
+kids_think.png   design DAHd9JI08bk  media MAHd9FOSo-w  shot 4: Kavin + Malar thinking hard on the thinnai (NEW)
+reveal.png       design DAHd9EF3UM0  media MAHd9PlJHbY  shot 5: kids on the thinnai steps, Kavin points down; big dotted kolam below (tilt-down)
+kolam_top.png    design DAHd9J_cwz0  media MAHd9FBBqY0  shot 6a: top-down dotted kolam, geometric, no letters
+malar_tiptoe.png design DAHd9BCHqUU  media MAHd9K9h6X0  shot 6b: Malar tiptoe, arms out, flat dry yard beside the kolam edge
+p_laugh.png      design DAHd9EM4opA  media MAHd9HZ6AzE  shot 6c: Paati laughing, hand on chest
+kavin_wave.png   design DAHd9OTDDVs  media MAHd9Jt1wqE  shot 7: Kavin waves to camera on the steps, kolam edge at the bottom
+Not used: shot51 (lamp), shot52 (kolam fragment, looks down at a bundle), shot53 (kitchen + stove).
+Checked by eye: no lamp/flame/stove, no words or letters, no watermark/brand, no water or road; same clothes in every shot.
+Minor: reveal.png kolam has a few loose white squiggles between motifs (abstract, not letters). Shot 1a clap is sound + zoom/shake only (Paati is not clapping in the still).
+Sound: clap, pop, tick x3, ting, pad made in code (no AI music).

@@ -20,3 +20,13 @@ STOPPED: freshness judge rates "32 guards = tongue" as the most guessable riddle
 - Voice round 1: voice-p07-43 — s1 5.18 s, s3 3.07 s, s7 3.4 s too long; s5 "கோலம்!" cut off at the end. REJECTED. Round 2 text: commas instead of "…" in s1/s3, s5 "கோலம்தான்!", s7 "உங்க குட்டீஸ் என்ன சொன்னாங்க? பனியா, வேற ஏதாவதா?" (same on screen).
 - Voice round 2: **voice-p07-44 ACCEPTED** (run 44). Clip lengths: s1 4.84, s2 0.51, s3 2.85, s5 0.93 ("கோலம்தான்!" ends cleanly), s6a 2.90, s6b 2.14, s7 2.38 (all ≤ 3 s except s1). Back-to-back voice.wav = 18.35 s.
 - Edit timeline for the build (place lines by hand, not voice.wav as-is): s1 0.10–4.94 · s2 5.00–5.51 · s3 5.60–8.45 · ticks 8.45–9.35 (0.9 s, 3 ticks) · s5 9.35 (speech "கோலம்தான்" heard ~9.45 s) · s6a 10.4–13.1 (TRIM s6a at 2.70 s: 40 ms click artifact at its very end) · s6b 13.2–15.35 · s7 15.5–17.9 · end hold to ~19.6. Total ≈ 19.6 s (≤ 22). Ticks shortened from 1.4 s to 0.9 s to keep the answer ≤ 9.5 s.
+
+## 17 Dec — pictures + free animatic
+- 9 new Canva AI stills (9:16, 1080x1920), list in jobs/p07/IMAGES.txt. shot51/52/53 all replaced by new stills (no lamp, no kolam spoiler, no stove). Shots 2 and 4 new on the thinnai (Kavin in shot 4).
+- Build: jobs/p07/build_vk_p07.py (copy of y3e02 engine) + jobs/p07/plan_vk.json. Output /home/claude/work/p07/P07_kolam_animatic_9x16.mp4 (not in git), 19.58 s.
+- Voice voice-p07-44 placed by hand per the edit timeline: s1 0.10 · s2 5.00 · s3 5.60 · ticks 8.45/8.75/9.05 · s5 9.35 (speech onset +0.12 → "கோலம்தான்" heard 9.47 s) · s6a 10.40 (trimmed to 2.70 s, 80 ms fade) · s6b 13.20 · s7 15.50 · end hold to 19.6.
+- Texts: riddle big at top from frame 1 (4 lines, 72 px), clue 2 top, "யோசிங்க!" over ticks, "பதில்: கோலம்!" at 9.4, s6a/s6b subs, CTA top 15.5–end. Emoji dropped (font has none).
+- check.py --short: PASS (1080x1920, 19.58 s, -13.9 LUFS, TP -1.4).
+- Review: /home/claude/work/p07/p07_contact_sheet.jpg (one frame per shot), /home/claude/work/p07/p07_first3s.jpg.
+- Motion clips planned (NOT made, ask Sriram): 1a Paati clap, 5 tilt-down reveal, 6c Paati laugh — OpenArt Kling 3.0 std 5 s, 113 credits each = 339.
+- Next: gate 2 review of the animatic.
