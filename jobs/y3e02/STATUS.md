@@ -39,3 +39,10 @@ GATE 1 (14 Dec, 3 judges on script): 8.3 / 8.5 / 8.9 = 8.57 PASS. Must-do before
 - plan_vk.json = final (clips at 6.6–8.4 [wide + crop punch], 9.4–13.3, 15.0–17.4); plan_vk_v2_animatic.json = passed animatic. Builder fix: clip cache keyed by clip+ss+crop so one clip can be used twice.
 - Final: /home/claude/work/y3e02/Y3_E02_final_9x16.mp4 (not in git, not hosted), 23.58 s, check.py PASS (1080x1920, -13.0 LUFS, TP -1.3). review_sheet_final.jpg, first3s_final.jpg.
 - Next: separate 3-agent episode check (main run), then host + OK-to-post card.
+
+## 19 Dec — EPISODE CHECK on the final cut (3 clips, 339 OpenArt credits): NOT PASSED — stopped, asking Sriram
+- Hook/pacing 7.3: payoff (what 3 horns mean) lands ~13 s; 0–3.6 s slow; "பாம்!" card on screen ~5 s; s3 close crop + s5 still→clip framing jumps.
+- Freshness 7.0: reads as E01 with roles swapped (same couple, train, cloth, son in cab); "wipes tears, blames dust" is a stock beat; horn code explained in dialogue, not felt.
+- Safety/craft 7.4 + safety gate FAIL (strict): at 6.5–9.5 s Rangan stands with the yellow line at his feet / track about a body length away; thin wrist band at 9–10 s (and on Kamakshi at 20.5 s); Rangan's face/shirt tone drift; caption opacity dips.
+- Mean 7.23 out of 10 (pass 8.0). Rule: max 1 paid re-check and no re-cuts without a script change, so this run stopped.
+- Proposed script v3 (needs Sriram's choice): plant "ரெண்டு ஹார்ன் எனக்கு மட்டும்" in shot 2, third horn = first time ever; drop the tears/dust beat (Rangan silently waves higher, or Kamakshi's line); one horn card synced to the horns; reveal by ~8 s; re-crop 7–9 s off the yellow line (bench beside him); paint out wrist bands. Reuses the 3 clips (c4 cab wave, c3 wave) — new voice for 2–3 lines.

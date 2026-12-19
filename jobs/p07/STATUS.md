@@ -30,3 +30,8 @@ STOPPED: freshness judge rates "32 guards = tongue" as the most guessable riddle
 - Review: /home/claude/work/p07/p07_contact_sheet.jpg (one frame per shot), /home/claude/work/p07/p07_first3s.jpg.
 - Motion clips planned (NOT made, ask Sriram): 1a Paati clap, 5 tilt-down reveal, 6c Paati laugh — OpenArt Kling 3.0 std 5 s, 113 credits each = 339.
 - Next: gate 2 review of the animatic.
+
+## 19 Dec — animatic rebuilt (daily run) + GATE 2 (3 separate judges): NOT PASSED (fix pictures + 1 line)
+- Hook 7.9 · freshness 7.3 · safety/craft 7.4 (safety PASS, continuity FAIL minor). Mean 7.53; two judges under 7.5.
+- Freshness: clue 2 "வாசல்ல… புள்ளி" gives kolam away in ~2 s; thinking beat only 0.9 s; Malar's closing line does not follow from the reveal; 6a kolam is a colourful rangoli with faint dots.
+- Fixes (free): clue 2 → drop "வாசல்ல" (keep only புள்ளி) or the misleading clue "எல்லாரும் தாண்டிப் போவாங்க…"; hold thinking ≥ 2 s; Malar line "அய்யோ! நான் தினமும் மிதிக்கிறேனே!" + tiptoe; white-powder dotted kolam with visible dots for 6a (no loose curls that read as letters); flash ≤ 35% and 2 frames; Paati lower in shot 1 (caption off forehead) + split the 4 s s1 hold with a second picture; Malar's bindi in malar_up + malar_tiptoe; CTA "உங்க குட்டீஸ் எவ்ளோ சீக்கிரம் சொன்னாங்க?". New voice for s3/s6b/s7 lines (spell check first). Then gate 2 again, then clips (1a clap, 5 tilt-down, 6c laugh, ~339 credits).

@@ -24,3 +24,7 @@ GATE 1 PASS (16 Dec 2026): v6 new trouble — Ponni's sealed hornbill nest ("who
 - Review files: /home/claude/work/y2e02/y2e02_contact_sheet.jpg, y2e02_first3s.jpg, GATE2_BRIEF.md.
 - Planned OpenArt clips (after gate 2 passes, one batch): shot 2 clawing, shot 4 beak out of the slit, shot 7 fig handover — Kling 3.0 std 5 s x3 ≈ 339 credits (in plan_vk.json). NOT made.
 - Next: gate 2 (3 judges + continuity) on the animatic.
+
+## 19 Dec — GATE 2 on the free animatic (3 separate judges): NOT PASSED (fix script lines + pictures)
+- Hook 7.7 · freshness 7.7 · safety/craft 7.6 (continuity FAIL; safety: clawing/breaking the wall is copyable). Mean 7.67.
+- Fixes: (1) Chinna only pats/knocks on the wall, no clawing or digging (l2 → e.g. "பொன்னி! நான் திறந்து விடுறேன்!" while patting); Kannu knocks politely and asks (gives Kannu his own move, shows "ask" as an action). (2) Regenerate s3, s5, s7 so Chinna matches s1/s2 (maroon, slender, same eyes). (3) l6 → "இருவாச்சி அம்மா முட்டைக்காக மாசக்கணக்கா உள்ளேயே இருப்பா — அப்பா பழம் ஊட்டுவார்!" over a NEW wide picture (male hornbill passing a fig through the slit), not the reused s4 crop. (4) Comment question → "நீங்க கேட்காம உதவி பண்ணி சொதப்பினது என்ன?" (2 lines, top text off the hollow). (5) Shot 1 → 1.2 s, shot 5 → 1.3 s, shot 6 → 2 s (~19 s total); flash ≤ 40%, 2 frames; captions off the beak. New voice for l2, l6, l7 (spell check first). Then gate 2 again, then clips (pat/knock, beak out, fig handover ~339 credits).
