@@ -1,0 +1,14 @@
+Y2 E02 pictures (19 Dec 2026, daily run). Local copies: /home/claude/work/y2e02/img/ (not in git).
+Look refs imported to Canva from E01 Higgsfield stills (cloudfront URLs in jobs/cast/higgsfield_jobs.txt):
+  MAHeJOc6gQk = y2_shot4 1168b0e5 (trio on branch with figs) — main ref for all
+  MAHeJB72ASs = y2_shot1 09422e00 (not used as ref: has a waterfall)
+Canva AI generate-image (PORTRAIT_9_16) -> Phone Wallpaper design -> PNG 1080x1920 export.
+s1.png  design DAHeJKpUFSo  media MAHeJBir-qY  sealed mud hollow + slit, Chinna's shocked face beside it (shot 1)
+s2.png  design DAHeJKF6mNU  media MAHeJOsis1s  Chinna clinging to the trunk, clawing the mud wall (shot 2)
+s3.png  design DAHeJIgHuow  media MAHeJO2N2uc  Kannu's hand on Chinna's paw, Kannu's eye to the slit (shot 3)
+s4.png  design DAHeJDQLRNI  media MAHeJGV7DUk  medium: whole mud wall, Ponni's beak through the slit, golden glow inside (shots 4 tight, 6 wide)
+s5.png  design DAHeJCIkSgw  media MAHeJOKhIw0  Chinna sheepish, paws up, mud-walled hollow behind (shot 5; v1 DAHeJK6qC_E / MAHeJEW8Cjw had an OPEN hole -> regenerated)
+s6.png  design DAHeJO5NzRw  media MAHeJOASSyM  Chinna lifts a fig to the slit, Ponni's beak takes it, Kannu beside (shot 7)
+s7.png  design DAHeJCX1-xM  media MAHeJNEKtQc  Kannu + Chinna on the branch, Chinna winks, Ponni's beak in the slit above (shots 8-9)
+Checked by eye: same three animals and colours in every shot, morning pink-gold light, purple Kurinji flowers; no ground/drop, no water, no fire, no people, no letters, no watermark.
+Minor: s5 has no mud fleck on the nose; s2 has no flying flecks (motion clip will add them).

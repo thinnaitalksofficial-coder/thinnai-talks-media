@@ -1,0 +1,393 @@
+{
+ "dur": 22.5,
+ "xf": 0.0,
+ "out": "Y2_E02_animatic_9x16.mp4",
+ "amb": 0.004,
+ "birds": true,
+ "no_fade_in": true,
+ "voice_release": "voice-y2e02-42 (lines placed by hand)",
+ "twist_heard_s": 6.45,
+ "motion_clips_planned": [
+  {
+   "shot": "2 (2.45-4.65)",
+   "img": "s2.png",
+   "prompt": "Cute storybook squirrel clings to a mossy tree trunk and scratches fast at a mud-walled tree hollow with both front paws, small dry mud flecks fly off, bushy tail flicks. Camera still. No ground below, no text.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 113
+  },
+  {
+   "shot": "4 (6.35-9.3)",
+   "img": "s4.png",
+   "prompt": "A hornbill's big yellow beak slowly pushes out through the narrow slit in a mud-walled tree hollow, the bird's friendly eye blinks behind it, soft golden glow inside. Slow push-in. No text.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 113
+  },
+  {
+   "shot": "7 (14.9-17.2)",
+   "img": "s6.png",
+   "prompt": "A squirrel gently lifts a ripe purple fig up to the slit of a mud-walled tree hollow; the hornbill's yellow beak takes the fig carefully; a slender loris beside them smiles and blinks. Camera still. No text.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 113
+  }
+ ],
+ "motion_clips_total_credits": 339,
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 0.8,
+   "img": "s1.png",
+   "from": [
+    0.55,
+    0.42,
+    1.15
+   ],
+   "to": [
+    0.55,
+    0.42,
+    1.2
+   ],
+   "cut": true,
+   "note": "1 hook: sealed hollow + Chinna shocked"
+  },
+  {
+   "t0": 0.8,
+   "t1": 2.45,
+   "img": "s1.png",
+   "from": [
+    0.6,
+    0.42,
+    1.5
+   ],
+   "to": [
+    0.6,
+    0.42,
+    1.62
+   ],
+   "cut": true,
+   "shake": 3,
+   "note": "1 punch-in at 0.8 s"
+  },
+  {
+   "t0": 2.45,
+   "t1": 3.55,
+   "img": "s2.png",
+   "from": [
+    0.55,
+    0.38,
+    1.25
+   ],
+   "to": [
+    0.6,
+    0.36,
+    1.4
+   ],
+   "cut": true,
+   "shake": 5,
+   "note": "2a Chinna clawing (KEY MOTION 1 planned)"
+  },
+  {
+   "t0": 3.55,
+   "t1": 4.65,
+   "img": "s2.png",
+   "from": [
+    0.72,
+    0.32,
+    1.8
+   ],
+   "to": [
+    0.72,
+    0.32,
+    2.0
+   ],
+   "cut": true,
+   "shake": 6,
+   "note": "2b paws on the mud wall, close"
+  },
+  {
+   "t0": 4.65,
+   "t1": 6.35,
+   "img": "s3.png",
+   "from": [
+    0.55,
+    0.62,
+    1.4
+   ],
+   "to": [
+    0.62,
+    0.38,
+    1.55
+   ],
+   "cut": true,
+   "note": "3 Kannu lifts the paw away, eye to the slit (paws -> eye)"
+  },
+  {
+   "t0": 6.35,
+   "t1": 9.3,
+   "img": "s4.png",
+   "from": [
+    0.47,
+    0.5,
+    1.6
+   ],
+   "to": [
+    0.47,
+    0.5,
+    2.1
+   ],
+   "cut": true,
+   "flash": 6.37,
+   "note": "4 TWIST tight on slit: Ponni's beak pokes out (KEY MOTION 2 planned)"
+  },
+  {
+   "t0": 9.3,
+   "t1": 11.4,
+   "img": "s5.png",
+   "from": [
+    0.56,
+    0.48,
+    1.2
+   ],
+   "to": [
+    0.56,
+    0.44,
+    1.35
+   ],
+   "cut": true,
+   "note": "5 Chinna sheepish, mud on nose"
+  },
+  {
+   "t0": 11.4,
+   "t1": 13.1,
+   "img": "s4.png",
+   "from": [
+    0.5,
+    0.45,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "cut": true,
+   "note": "6a wide: whole sealed wall + beak + flowers (fact)"
+  },
+  {
+   "t0": 13.1,
+   "t1": 14.9,
+   "img": "s4.png",
+   "from": [
+    0.47,
+    0.42,
+    1.3
+   ],
+   "to": [
+    0.47,
+    0.48,
+    1.45
+   ],
+   "cut": true,
+   "note": "6b slow push to the beak and glow"
+  },
+  {
+   "t0": 14.9,
+   "t1": 17.2,
+   "img": "s6.png",
+   "from": [
+    0.6,
+    0.4,
+    1.2
+   ],
+   "to": [
+    0.68,
+    0.34,
+    1.4
+   ],
+   "cut": true,
+   "note": "7 fig passed through the slit (KEY MOTION 3 planned)"
+  },
+  {
+   "t0": 17.2,
+   "t1": 19.6,
+   "img": "s7.png",
+   "from": [
+    0.5,
+    0.47,
+    1.05
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "cut": true,
+   "note": "8 Chinna winks to camera"
+  },
+  {
+   "t0": 19.6,
+   "t1": 22.5,
+   "img": "s7.png",
+   "from": [
+    0.5,
+    0.45,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.4,
+    1.3
+   ],
+   "cut": true,
+   "note": "9 end hold, slow push-in on the trio"
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 4.65,
+   "text": "பொன்னியை உள்ள\nபூட்டினது யாரு?",
+   "pos": "top",
+   "size": 84,
+   "bold": 3
+  },
+  {
+   "t0": 0.1,
+   "t1": 2.45,
+   "text": "ஐயோ! பொன்னி வீட்டை\nயாரு பூசி மூடினது?",
+   "pos": "end",
+   "size": 54
+  },
+  {
+   "t0": 2.5,
+   "t1": 4.65,
+   "text": "கவலைப்படாதே,\nநான் உடைச்சுத் திறக்கிறேன்!",
+   "pos": "end",
+   "size": 54
+  },
+  {
+   "t0": 4.75,
+   "t1": 6.35,
+   "text": "இரு… கேட்டுப் பாப்போம்.",
+   "pos": "end",
+   "size": 56
+  },
+  {
+   "t0": 6.4,
+   "t1": 9.3,
+   "text": "நானேதான் பூசினேன்!\nஉள்ள என் முட்டை இருக்கு!",
+   "pos": "end",
+   "size": 56
+  },
+  {
+   "t0": 9.4,
+   "t1": 11.4,
+   "text": "அடடா… நான்\nஉடைக்கப் போனேனே!",
+   "pos": "end",
+   "size": 56
+  },
+  {
+   "t0": 11.5,
+   "t1": 14.9,
+   "text": "இருவாச்சி அம்மா\nதானே மண் பூசிக்கிறா!",
+   "pos": "top",
+   "size": 70,
+   "bold": 2
+  },
+  {
+   "t0": 15.0,
+   "t1": 17.2,
+   "text": "கேட்டுட்டு உதவு!",
+   "pos": "top",
+   "size": 84,
+   "bold": 3
+  },
+  {
+   "t0": 17.3,
+   "t1": 22.5,
+   "text": "உங்க வீட்ல கேட்காம\nஉதவி பண்ணி\nகெடுத்தது யாரு?",
+   "pos": "top",
+   "size": 68,
+   "bold": 2
+  }
+ ],
+ "voice": [
+  {
+   "id": "gasp",
+   "t": 0.0,
+   "vol": 0.7
+  },
+  {
+   "id": "l1",
+   "t": 0.1
+  },
+  {
+   "id": "drum",
+   "t": 2.45,
+   "vol": 0.6
+  },
+  {
+   "id": "scratch",
+   "t": 2.5,
+   "vol": 0.8
+  },
+  {
+   "id": "l2",
+   "t": 2.5
+  },
+  {
+   "id": "hush",
+   "t": 4.65,
+   "vol": 0.6
+  },
+  {
+   "id": "l3",
+   "t": 4.75
+  },
+  {
+   "id": "pop",
+   "t": 6.35,
+   "vol": 0.7
+  },
+  {
+   "id": "chime",
+   "t": 6.4,
+   "vol": 0.6
+  },
+  {
+   "id": "l4",
+   "t": 6.4
+  },
+  {
+   "id": "boing",
+   "t": 9.3,
+   "vol": 0.6
+  },
+  {
+   "id": "l5",
+   "t": 9.4
+  },
+  {
+   "id": "birds",
+   "t": 11.4,
+   "vol": 0.7
+  },
+  {
+   "id": "l6",
+   "t": 11.5
+  },
+  {
+   "id": "chime",
+   "t": 15.0,
+   "vol": 0.5
+  },
+  {
+   "id": "flute",
+   "t": 14.5,
+   "vol": 0.8
+  },
+  {
+   "id": "l7",
+   "t": 17.3
+  }
+ ]
+}

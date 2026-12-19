@@ -15,3 +15,12 @@ STOPPED: freshness stays at 7.6 ("squirrel forgets its nut" reads as a stock fab
 GATE 1 PASS (16 Dec 2026): v6 new trouble — Ponni's sealed hornbill nest ("who locked Ponni in?"), no nuts. Hook 8.1 / freshness 8.3 / safety-craft 8.2 = 8.20, safety gate PASS, spell check PASS. Judges' small fixes applied (shot 6 ~2 s one-line fact, shot 3 paw beat + "இரு… கேட்டுப் பாப்போம்", l1 shocked question only, 3 s end hold, matching end question, s4 medium frame; prompts say "no ground, no depth below"), ~22 s.
 - script.md + voice.json now = v6 (script_v6.md / voice_v6.json kept; v1–v5 in git history).
 - Voice: sarvam_voice.yml dispatched with batch=y2e02 after this commit. Pictures: not started (6 new Canva stills, 3 key motion shots listed in script.md).
+
+## 19 Dec 2026 — pictures + free animatic (daily run fork)
+- Voice voice-y2e02-42 placed by hand: l1 0.1 · l2 2.5 · l3 4.75 · l4 6.4 (twist heard ~6.45 s) · l5 9.4 · l6 11.5 · l7 17.3 · end hold to 22.5 s.
+- 7 Canva AI stills (IMAGES.txt) with the E01 trio still as look ref; s5 regenerated once (open hole -> mud wall).
+- Build: jobs/y2e02/build_vk_y2e02.py (copy of the p07 engine) + plan_vk.json; sound from jobs/y2e02/sfx.py (code-made, no AI music). Output /home/claude/work/y2e02/Y2_E02_animatic_9x16.mp4 (not in git), 22.5 s.
+- check.py --short PASS (1080x1920, 22.5 s, -14.5 LUFS, TP -1.3) -> check_animatic.json.
+- Review files: /home/claude/work/y2e02/y2e02_contact_sheet.jpg, y2e02_first3s.jpg, GATE2_BRIEF.md.
+- Planned OpenArt clips (after gate 2 passes, one batch): shot 2 clawing, shot 4 beak out of the slit, shot 7 fig handover — Kling 3.0 std 5 s x3 ≈ 339 credits (in plan_vk.json). NOT made.
+- Next: gate 2 (3 judges + continuity) on the animatic.
