@@ -1,7 +1,7 @@
 {
  "dur": 23.6,
  "xf": 0.0,
- "out": "Y3_E02_animatic_9x16.mp4",
+ "out": "Y3_E02_final_9x16.mp4",
  "amb": 0.004,
  "birds": true,
  "no_fade_in": true,
@@ -102,75 +102,26 @@
   {
    "t0": 6.6,
    "t1": 7.5,
-   "img": "s3.png",
-   "from": [
-    0.5,
-    0.5,
-    1.0
-   ],
-   "to": [
-    0.5,
-    0.48,
-    1.1
-   ],
+   "clip": "c3.mp4",
+   "ss": 0.3,
+   "vol": 0.0,
    "cut": true,
-   "note": "shot 3 wide; MOTION CLIP planned",
-   "glow": {
-    "xy": [
-     0.296,
-     0.424
-    ],
-    "r": [
-     22,
-     38
-    ],
-    "a": [
-     0.35,
-     0.5
-    ],
-    "pulses": [
-     6.85,
-     7.55,
-     8.25
-    ]
-   }
+   "note": "shot 3 wide: OpenArt clip, stiff overhead wave + far headlight"
   },
   {
    "t0": 7.5,
    "t1": 8.4,
-   "img": "s3.png",
-   "from": [
-    0.52,
-    0.42,
-    1.9
+   "clip": "c3.mp4",
+   "ss": 1.3,
+   "vol": 0.0,
+   "crop": [
+    0.22,
+    0.12,
+    0.55,
+    0.55
    ],
-   "to": [
-    0.52,
-    0.41,
-    2.1
-   ],
-   "shake": 5,
    "cut": true,
-   "note": "shot 3 punch on stiff wave; MOTION CLIP planned",
-   "glow": {
-    "xy": [
-     0.296,
-     0.424
-    ],
-    "r": [
-     40,
-     65
-    ],
-    "a": [
-     0.5,
-     0.7
-    ],
-    "pulses": [
-     6.85,
-     7.55,
-     8.25
-    ]
-   }
+   "note": "shot 3 punch on the stiff wave (clip crop)"
   },
   {
    "t0": 8.4,
@@ -212,19 +163,11 @@
   {
    "t0": 9.4,
    "t1": 13.3,
-   "img": "s4.png",
-   "from": [
-    0.55,
-    0.45,
-    1.15
-   ],
-   "to": [
-    0.55,
-    0.42,
-    1.38
-   ],
+   "clip": "c4.mp4",
+   "ss": 0.4,
+   "vol": 0.0,
    "cut": true,
-   "note": "shot 4 son waves inside cab; MOTION CLIP planned"
+   "note": "shot 4: OpenArt clip, son waves from inside the cab"
   },
   {
    "t0": 13.3,
@@ -246,19 +189,11 @@
   {
    "t0": 15.0,
    "t1": 17.4,
-   "img": "s5.png",
-   "from": [
-    0.48,
-    0.5,
-    1.7
-   ],
-   "to": [
-    0.48,
-    0.48,
-    1.95
-   ],
+   "clip": "c5.mp4",
+   "ss": 0.3,
+   "vol": 0.0,
    "cut": true,
-   "note": "shot 5b wipe under glasses; MOTION CLIP planned"
+   "note": "shot 5b: OpenArt clip, dab under the glasses, Kamakshi laughs"
   },
   {
    "t0": 17.4,
@@ -424,6 +359,26 @@
    "id": "pad",
    "t": 18.4,
    "vol": 1.0
+  }
+ ],
+ "motion_clips_made": [
+  {
+   "shot": "s3",
+   "file": "c3.mp4",
+   "openart_history": "svyM2BkHFK3EfCSaJt31",
+   "credits": 113
+  },
+  {
+   "shot": "s4",
+   "file": "c4.mp4",
+   "openart_history": "5xBOWdKLh0sFclJhCszs",
+   "credits": 113
+  },
+  {
+   "shot": "s5b",
+   "file": "c5.mp4",
+   "openart_history": "RRvW7yDkZ6jFHqnj9TVO",
+   "credits": 113
   }
  ]
 }

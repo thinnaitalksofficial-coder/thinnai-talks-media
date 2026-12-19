@@ -43,10 +43,11 @@ for s in P['shots']:
     if 'img' in s and s['img'] not in imgs:
         im = cv2.imread(f"{ep}/img/{s['img']}"); sc = (W * 2.2) / im.shape[1]
         imgs[s['img']] = cv2.resize(im, None, fx=sc, fy=sc, interpolation=cv2.INTER_AREA)
-    if 'clip' in s and s['clip'] not in caps:
+    ck = (s.get('clip'), s.get('ss', 0), str(s.get('crop')))  # key by clip+ss+crop so one clip can be used twice
+    if 'clip' in s and ck not in caps:
         r = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(s.get('ss', 0)), '-i', f"{ep}/img/{s['clip']}", '-t', str(s['t1'] - s['t0'] + 0.5),
                             '-vf', (f"crop=iw*{s['crop'][2]}:ih*{s['crop'][3]}:iw*{s['crop'][0]}:ih*{s['crop'][1]}," if 'crop' in s else '')+f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'], capture_output=True, check=True).stdout
-        caps[s['clip']] = np.frombuffer(r, np.uint8).reshape(-1, H, W, 3)
+        caps[ck] = np.frombuffer(r, np.uint8).reshape(-1, H, W, 3)
 
 XF = P.get('xf', 0.3)
 _pg = np.random.default_rng(21)
@@ -60,7 +61,7 @@ if P.get('rain') or P.get('rain_strength'):
     RAIN = (cv2.GaussianBlur(_r, (3, 3), 0) * float(P.get('rain') or P.get('rain_strength')))[:, :, None]
 def shot_frame(s, t):
     if 'clip' in s:
-        fr = caps[s['clip']]; return fr[min(len(fr) - 1, int((t - s['t0']) * FPS))]
+        fr = caps[(s['clip'], s.get('ss', 0), str(s.get('crop')))]; return fr[min(len(fr) - 1, int((t - s['t0']) * FPS))]
     im = imgs[s['img']]; ih, iw = im.shape[:2]
     k = ease(min(1, max(0, (t - s['t0']) / (s['t1'] - s['t0']))))
     a, b = s['from'], s['to']; cx, cy, z = [a[i] + (b[i] - a[i]) * k for i in range(3)]

@@ -29,3 +29,13 @@ GATE 1 (14 Dec, 3 judges on script): 8.3 / 8.5 / 8.9 = 8.57 PASS. Must-do before
 - Voice unchanged (voice-y3e02-41). Big horn text moved below faces.
 - Animatic v2: /home/claude/work/y3e02/Y3_E02_animatic_9x16.mp4, 23.6 s, check.py PASS (v1 kept as _v1; plan_vk_v1.json).
 - Remaining continuity notes: a thin wrist band is still on Rangan in s1 (hand on hip) and s3 (raised arm).
+
+## 19 Dec — paid clips (gate step 3) + final build (daily run fork)
+- Animatic v2 rebuilt in a fresh container: 7 Canva stills re-exported (PNG 1080x1920), s7 from the Higgsfield CDN URL in jobs/cast/higgsfield_jobs.txt, voice voice-y3e02-41, sounds from new sfx_y3e02.py (horn, rumble, ting, pad in code). check.py PASS.
+- OpenArt Kling 3.0 image2video, std, 5 s, no sound, one batch of 3 (Personal Project / folder "Thinnai Talks"), 113 credits each = 339 credits. Start frames passed as the Canva export URLs (OpenArt upload host storage.googleapis.com is blocked from this container). Downloads from cdn.openart.ai worked.
+  - c3.mp4 (history svyM2BkHFK3EfCSaJt31): stiff overhead wave, far headlight brightens; couple stay by the bench, train never comes near.
+  - c4.mp4 (5xBOWdKLh0sFclJhCszs): son waves from inside the cab, never leans out.
+  - c5.mp4 (RRvW7yDkZ6jFHqnj9TVO): Rangan dabs under his glasses, Kamakshi laughs; bare wrists.
+- plan_vk.json = final (clips at 6.6–8.4 [wide + crop punch], 9.4–13.3, 15.0–17.4); plan_vk_v2_animatic.json = passed animatic. Builder fix: clip cache keyed by clip+ss+crop so one clip can be used twice.
+- Final: /home/claude/work/y3e02/Y3_E02_final_9x16.mp4 (not in git, not hosted), 23.58 s, check.py PASS (1080x1920, -13.0 LUFS, TP -1.3). review_sheet_final.jpg, first3s_final.jpg.
+- Next: separate 3-agent episode check (main run), then host + OK-to-post card.
