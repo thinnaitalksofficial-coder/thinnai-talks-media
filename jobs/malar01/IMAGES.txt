@@ -1,0 +1,13 @@
+malar01 pictures (20 Dec 2026, weekly run). Local: /home/claude/work/malar01/img/ (not in git).
+Canva AI generate-image (PORTRAIT_9_16); look refs = cast sheets MAHcr5U3umg Paati, MAHcr99wLQk Kavin, MAHcr-TOXBw Malar,
+plus s6 (MAHeRDKbNuc) as room/style ref for every later shot. Full size = Phone Wallpaper design -> PNG 1080x1920 export.
+Order: shot 6 first (3 faces checked: Paati silver bun / mustard saree maroon border / bindi / jhumkas; Kavin sky-blue + khaki; Malar braids pink ribbons, pink top, royal-blue gold-border skirt, bindi) -> 2,3,4,5 -> 1 (with s4 broom as ref so the shadow = same fan of spikes).
+s6.png  media MAHeRDKbNuc design DAHeRO4A0nY  shot 6 + end card: Kavin rabbit hand-shadow on wall, Malar giggling, Paati laughing in the doorway
+s2.png  media MAHeRN5oslI design DAHeRIrabSg  shot 2: Malar in the doorway, hands on waist
+s3.png  media MAHeRCVA2xM design DAHeRI4BSy8  shot 3: over-shoulder Malar at window bars, white paper star lantern (electric glow) on the veranda across the lane
+s4.png  media MAHeRFFRShc design DAHeRIQ0u54  shot 4 + 4b: Malar holds up Paati's broom (fan of thin sticks), wall plain
+s5.png  media MAHeREx79iM design DAHeRNbhMc0  shots 5a/5b (two crops): Kavin arms crossed, Malar points + blanket
+s1.png  media MAHeRAqCPDo design DAHeRKIA0jM  shot 1: big fan-of-spikes shadow on the wall (same silhouette as s4 broom), Kavin hugging pillow, pointing
+Checked by eye: no lamp/flame/fire/candle, no text or letters, no brand/watermark, empty lane (no vehicles). Star = paper lantern glow, no flame. Same clothes/faces in all 6.
+Minor: Kavin's shirt slightly more saturated in s5/s6 than the sheet; s1 window shows at left (broom not visible).
+Sound: sfx_malar01.py (dum, pop, ting, boing, pad; code-made, no AI music).
