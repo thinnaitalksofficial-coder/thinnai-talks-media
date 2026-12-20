@@ -1,0 +1,15 @@
+y1e02 pictures (20 Dec 2026 weekly run). Local full-size copies: /home/claude/work/y1e02/img/ (not in git; pre-blur originals in img/orig/).
+Canva AI generate-image; full size via Phone Wallpaper design -> PNG 1080x1920 export.
+Look refs in Canva: MAHeRNs3b1o = sundaram_sheet (Higgsfield 33a961d9, imported from its cloudfront URL)
+                    MAHeRPWqKF8 = kandasamy_sheet (NEW, 16:9, made FIRST; design DAHeRP3Q-Zc; small copy kandasamy_sheet_small.jpg)
+                    Kandasamy lock: 75, thin, white hair, white stubble, bushy white brows, THICK BLACK-FRAMED glasses, white half-sleeve shirt,
+                    white veshti, cream woollen shawl with grey stripe near the fringe, brown sandals, dark wooden walking stick.
+                    Sundaram lock: khaki uniform + cap, grey hair, thick grey moustache, brown leather shoulder bag, black bicycle.
+s1.png  design DAHeRB597V8  media MAHeRK9LffM  refs both sheets: Kandasamy at half-shut green door, palm raised (5 fingers), Sundaram at gate with pale-blue letter, bicycle PARKED on stand
+s2.png  design DAHeRPFAVx0  media MAHeRL-_2Gg  ref sundaram: chest-up, putting on reading glasses, letter in hand (writing blurred in code)
+s3.png  design DAHeRP5QgH8  media MAHeRDLFCUQ  refs both: over Sundaram's shoulder reading the letter, Kandasamy in the door gap (writing blurred in code)
+s4.png  design DAHeRFd9Ayw  media MAHeRPACb4k  ref kandasamy: chest-up, door open, hand on frame, faint tears behind glasses
+s5.png  design DAHeRGsM1S8  media MAHeRH082v4  refs both: on the verandah step, Kandasamy writes (faint strokes, unreadable), Sundaram smiles
+s6.png  design DAHeRPhvYeQ  media MAHeRLxOG10  ref sundaram: posts the reply into a plain red pillar box (no emblem), bicycle PARKED on kickstand, empty path, no vehicles
+Checked by eye: moustache on Sundaram in every shot; same glasses/shawl/veshti/stick on Kandasamy; no readable writing, no postal logos, no stamps,
+no real names, no watermark; no road traffic. Letter writing in s2/s3 softened with a feathered blur on the paper only (code).
