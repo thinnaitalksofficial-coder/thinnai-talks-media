@@ -1,0 +1,16 @@
+{
+ "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.35,
+ "voices": {
+  "thamarai": {"speaker": "suhani", "pitch": 0.25, "pace": 1.05},
+  "rasathi": {"speaker": "kavitha", "pitch": -0.1, "pace": 1.05},
+  "lakshmi": {"speaker": "ritu", "pitch": 0.05, "pace": 1.05}
+ },
+ "lines": [
+  {"id": "l1", "who": "rasathi", "text": "இந்தக் கொலுசு என் வாசல்ல கிடந்துச்சு… என்னோடதுதான்!", "mood": "excited"},
+  {"id": "l2", "who": "lakshmi", "text": "இல்லக்கா! நேத்து என் காலுல இருந்து விழுந்தது!", "mood": "excited"},
+  {"id": "l3", "who": "thamarai", "text": "சண்டை வேண்டாம் அக்கா… ரெண்டு பேரும் ஒரு காலை ஆட்டுங்க!", "mood": "curious"},
+  {"id": "l4", "who": "thamarai", "text": "கேட்டீங்களா? இதுலயும் அதே குட்டி மணிச் சத்தம்… இது லட்சுமி அக்காவோடது!", "mood": "surprised"},
+  {"id": "l5", "who": "rasathi", "text": "அடடா… இந்தப் பொண்ணு காதாலயே தீர்ப்பு சொல்லிட்டா!", "mood": "happy"},
+  {"id": "l6", "who": "thamarai", "text": "உங்க வீட்ல யாரோட கொலுசுச் சத்தம் உங்களுக்குத் தெரியும்?", "mood": "teasing"}
+ ]
+}
