@@ -1,0 +1,66 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.3,
+ "voices": {
+  "paati": {
+   "speaker": "aditi_en_stories",
+   "model": "bulbul:v4-flash",
+   "pace": 1.0
+  },
+  "kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  },
+  "malar": {
+   "speaker": "kavya",
+   "pace": 1.05
+  }
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "who": "paati",
+   "text": "ரெண்டு பேரும் ஒண்ணாதான் போவோம், ஆனா வீட்டுக்குள்ள மட்டும் வர மாட்டோம்! நாங்க யார்?",
+   "mood": "mystery"
+  },
+  {
+   "id": "s2",
+   "who": "malar",
+   "text": "பாட்டியும் தாத்தாவும்!",
+   "mood": "excited"
+  },
+  {
+   "id": "s3",
+   "who": "paati",
+   "text": "உன் கால்தான் எங்க வண்டி!",
+   "mood": "teasing"
+  },
+  {
+   "id": "s4",
+   "who": "kavin",
+   "text": "செருப்பு!",
+   "mood": "excited"
+  },
+  {
+   "id": "s5",
+   "who": "paati",
+   "text": "சரி! ஆனா உங்க செருப்பு ஜோடி மாறிக் கிடக்கே!",
+   "mood": "teasing"
+  },
+  {
+   "id": "s6",
+   "who": "malar",
+   "text": "புது வருஷம், புது ஜோடி!",
+   "mood": "happy"
+  },
+  {
+   "id": "s7",
+   "who": "kavin",
+   "text": "உங்க வீட்டுல யாரு முதல்ல சொன்னாங்க? கமெண்ட்ல சொல்லுங்க!",
+   "mood": "excited"
+  }
+ ]
+}
