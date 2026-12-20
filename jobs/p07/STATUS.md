@@ -35,3 +35,13 @@ STOPPED: freshness judge rates "32 guards = tongue" as the most guessable riddle
 - Hook 7.9 · freshness 7.3 · safety/craft 7.4 (safety PASS, continuity FAIL minor). Mean 7.53; two judges under 7.5.
 - Freshness: clue 2 "வாசல்ல… புள்ளி" gives kolam away in ~2 s; thinking beat only 0.9 s; Malar's closing line does not follow from the reveal; 6a kolam is a colourful rangoli with faint dots.
 - Fixes (free): clue 2 → drop "வாசல்ல" (keep only புள்ளி) or the misleading clue "எல்லாரும் தாண்டிப் போவாங்க…"; hold thinking ≥ 2 s; Malar line "அய்யோ! நான் தினமும் மிதிக்கிறேனே!" + tiptoe; white-powder dotted kolam with visible dots for 6a (no loose curls that read as letters); flash ≤ 35% and 2 frames; Paati lower in shot 1 (caption off forehead) + split the 4 s s1 hold with a second picture; Malar's bindi in malar_up + malar_tiptoe; CTA "உங்க குட்டீஸ் எவ்ளோ சீக்கிரம் சொன்னாங்க?". New voice for s3/s6b/s7 lines (spell check first). Then gate 2 again, then clips (1a clap, 5 tilt-down, 6c laugh, ~339 credits).
+
+## 20 Dec — fix round (daily run fork), v8 animatic
+- Lines (separate spell checker PASS): s3 "எல்லாரும் என்னைத் தாண்டிப் போவாங்க, புள்ளிதான் என் விதை!", s6a "ஐயோ! நான் தினமும் மிதிக்கிறேனே!", s7 "உங்க குட்டீஸ் எவ்ளோ சீக்கிரம் சொன்னாங்க?". voice.json = v8 (voice_v8.json). Only these 3 were voiced: sub-batch jobs/p07fix20 → release **voice-p07fix20-46** (s3 3.69 s, s6a 2.00 s, s7 2.16 s; clean silent tails, no clipping). s1/s2/s5/s6b reused from voice-p07-44. s3 played at atempo 1.08 (3.41 s). No STT check available in this container (listened by waveform only).
+- Pictures: 7 new/edited Canva stills (IMAGES.txt "20 Dec"): Paati lower in shot 1 + new whisper still at 2.9 s, Malar bindi (malar_up, malar_tiptoe), white dotted kolam in reveal / close-up / tiptoe / CTA.
+- Build: plan_vk.json = v8 (v7 kept as plan_vk_v7_animatic.json); engine now takes flash_amp/flash_dur (35%, 2 frames); sfx from sfx_p07.py. Output /home/claude/work/p07/P07_kolam_animatic_v8_9x16.mp4, 20.25 s (dur set to a whole number of frames so audio/video lengths match).
+- Thinking beat 2.0 s (9.0–11.0); answer "கோலம்தான்" heard ~11.1 s (later than 10.5: the new clue 2 is longer).
+- check.py --short PASS (1080x1920, 20.25 s, -13.7 LUFS, TP -1.4) → check_animatic_v8.json.
+- Review: /home/claude/work/p07/p07_v8_contact_sheet.jpg, /home/claude/work/p07/p07_v8_first3s.jpg, GATE2_BRIEF.md (v7 brief kept as GATE2_BRIEF_v7.md).
+- Motion clips still only planned (1a clap, 5 tilt-down, 6c laugh ≈ 339 credits). 0 credits spent.
+- Next: gate 2 (3 separate judges + continuity) on the v8 animatic.

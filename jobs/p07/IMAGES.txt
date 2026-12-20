@@ -17,3 +17,15 @@ Not used: shot51 (lamp), shot52 (kolam fragment, looks down at a bundle), shot53
 Checked by eye: no lamp/flame/stove, no words or letters, no watermark/brand, no water or road; same clothes in every shot.
 Minor: reveal.png kolam has a few loose white squiggles between motifs (abstract, not letters). Shot 1a clap is sound + zoom/shake only (Paati is not clapping in the still).
 Sound: clap, pop, tick x3, ting, pad made in code (no AI music).
+
+20 Dec fix round (v8). Canva AI generate-image with the 17 Dec stills as refs; full size via Phone Wallpaper design -> PNG 1080x1920. Local: /home/claude/work/p07/img/
+p_myst2.png      design DAHePKLdi10  media MAHePG29AFc  shots 1a/1b/8: Paati lower in frame, plain wall above for the caption
+p_secret.png     design DAHePJOAMLE  media MAHePJ1ZZH0  shot 1c (NEW): Paati whispers, Kavin + Malar lean in from behind
+malar_up.png     design DAHePAr3SIs  media MAHePD5PV6A  shot 2: same as 17 Dec + Malar's red bindi
+kolam_top.png    design DAHePFMMe88  media MAHePEamv4E  shot 6a: white rice-powder dotted kolam, clear dots
+malar_tiptoe.png design DAHePFl_nYA  media MAHePBhhbsw  shot 6b (NEW pose): Malar tiptoe, shocked, bindi, white kolam edge at her feet
+reveal.png       design DAHePE5sWCo  media MAHePExO5sU  shot 5: kids on the steps + white dotted kolam below (was a coloured rangoli)
+kavin_wave.png   design DAHePL-e9ss  media MAHePPCBwYg  shot 7: Kavin waves, white kolam edge at bottom
+Unchanged (re-exported): p_tease (DAHd9B6ha_Q), kids_think (DAHd9JI08bk), p_laugh (DAHd9EM4opA). p_myst (DAHd9DiAxGY) no longer used.
+Checked by eye: no lamp/flame/stove, no words or letters, no watermark/brand, no water or road; same clothes in every shot; bindi on Malar in both her shots.
+Sound: jobs/p07/sfx_p07.py (clap, pop, tick, ting, pad; code-made, no AI music).
