@@ -1,0 +1,47 @@
+# S10 Valu E05 "சாக்ஸ் எங்கே போகுது?" (Valu's sock bed), ~21.5 s, 9:16 — Stock P31, live Thu 24 Dec 2026
+
+> **PREMISE NOTE for E06 (taken, do not reuse):** E05 = LAUGH twist. Kavin's socks vanish one by one every day; the family blames each other; a bell "ting" from under the wooden cot gives it away — Valu has been stealing ONLY Kavin's socks and sleeps on a heap of them as his secret bed. Valu is the cheeky culprit (first time he is actually guilty). Paati: "வாலு… மறுபடியும் நீயா?!". Button: Kavin tugs one sock back, Valu pins it with his paw. Set: the hall with the wooden cot (indoor, daytime). Props used: socks, cot, bedsheet. E06 (heart) should avoid: socks/clothes theft, under-the-cot reveal, "Valu is the culprit".
+
+Series so far (each episode changes trouble, situation, outcome): E01 kittens + closed tin · E02 kolam footprints (Valu blamed, innocent) · E03 bell → empty water bowl (his own need, heart) · E04 yowls at the door → rain coming, saves the washing (laugh/heart) · P16 rejected (glasses on Paati's head = stock gag).
+
+Trouble: every day one of Kavin's socks goes missing (a mystery thief). Wrong guesses: Malar says Kavin loses them himself.
+Clue: a soft bell "ting… ting" from under the wooden cot (Valu's signature sound) — Paati hears it.
+Twist (LAUGH, ~7.6 s): Paati lifts the bedsheet edge — under the cot, Valu lies curled like a king on a heap of Kavin's socks (only Kavin's, all colours). He has made a sock bed. Paati: "வாலு… மறுபடியும் நீயா?!"
+Button: Kavin tries to pull one sock back — Valu calmly pins it down with his paw (ting). Malar: his socks' smell is Valu's favourite. Comment question for parents: who is the sock thief in your house?
+Why it is new: first episode where Valu is truly guilty (E02 he was innocent); new set (hall, under the cot), new object (socks), new outcome (a funny hoard, not a need/warning/blame). Not food, not footprints, not water, not weather, not a lost thing on someone's head.
+
+Hook (0–2 s): frame 1 = Kavin hopping on one foot, one sock on, holding up one lonely striped sock, mouth open in shock; hard cut at 1.2 s to a low floor shot: a single sock sliding away across the red-oxide floor into the dark gap under the cot (no paw seen). Top text from frame 1: "தினமும் ஒரு சாக்ஸ் மாயம்! யார் எடுக்குறா?" (the question does not say who or why).
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–1.2 | NEW hook.png: Kavin hopping on one foot, one sock on, holding up one striped sock, shocked; hall, wooden cot behind | s1 Kavin (surprised) from 0.1 · top text | still + punch-in + shake |
+| 2 | 1.2–2.8 | NEW slide.png: low floor shot, one striped sock half under the cot's dark gap, bedsheet edge hanging | soft swish | **CLIP A**: the sock slides away into the dark under the cot (pulled by something unseen) |
+| 3 | 2.8–4.4 | NEW kids.png: Malar, hands on waist, teasing Kavin | s2 Malar (teasing) | still push-in |
+| 4 | 4.4–7.6 | NEW paati.png: Paati, finger raised "shh", head turned to the cot; kids freeze behind | bell ting 4.4 + 4.9 · s3 Paati (mystery) | still push-in |
+| 5 | 7.6–9.6 | NEW reveal.png: Paati lifts the bedsheet edge; under the cot Valu curled on a big heap of colourful socks, red collar + brass bell, looking up innocently | ting · s4 Paati (surprised, laughing) = catchphrase | **CLIP B**: Valu lifts his head, blinks slowly, bell swings |
+| 6 | 9.6–11.4 | NEW tug.png: Kavin on his knees pulling one sock from the heap | s5 Kavin (excited) | still |
+| 7 | 11.4–12.6 | tug.png close | ting · kids laugh | **CLIP C**: Valu presses his paw down on the sock, Kavin can't pull it |
+| 8 | 12.6–15.4 | NEW laugh.png: Malar laughing, pointing at Kavin; Kavin pouting; Valu smug on the heap | s6 Malar (teasing) | still |
+| 9 | 15.4–19.2 | laugh.png wide with Paati laughing | s7 Paati (curious) = comment question | still pull-out |
+| 10 | 19.2–21.5 | reveal.png crop on Valu (loop back to the cot) | big yawn, ting · end card | **CLIP D**: Valu yawns wide and stretches one paw on the socks |
+
+Emotion: surprised panic → teasing blame → hushed mystery (bell) → big laugh reveal → tug-of-war comedy → warm cheeky question.
+Safety: Valu eats nothing, does not chew or wear the socks (he lies on them and puts a paw on one); he wears only his own red collar + brass bell. No lamps, flames, stove, water, heights or vehicles; kids on the floor of the hall; Paati only lifts the bedsheet edge. No real brands; socks are plain/striped with no logos. Main channel, Made for kids = No (parent comment question).
+Upload: title "தினமும் ஒரு சாக்ஸ் மாயம்! 🧦 வாலு பூனை | Tamil Cat Comedy | Tamil Short Story #shorts"; description + IG caption end with "(Illustrations, animation & voices made with AI tools)"; YouTube not Made for kids; IG AI label on.
+
+## Lines (voice.json)
+- s1 Kavin (surprised): பாட்டி! என் சாக்ஸ் மறுபடியும் ஒண்ணு காணோம்!
+- s2 Malar (teasing): நீயே எங்கயாவது போட்டிருப்ப!
+- s3 Paati (mystery): ஷ்… அந்த மணிச்சத்தம்… கட்டிலுக்கு அடியில இருந்து!
+- s4 Paati (surprised): வாலு… மறுபடியும் நீயா?!
+- s5 Kavin (excited): குடு வாலு! அது என் சாக்ஸ்!
+- s6 Malar (teasing): உன் சாக்ஸ் வாசனை வாலுக்கு ரொம்பப் பிடிச்சிருக்கு!
+- s7 Paati (curious): உங்க வீட்டுல சாக்ஸ் திருடன் யாரு? கமெண்ட்ல சொல்லுங்க!
+
+## On-screen text only (no voice)
+- Hook top card (0–2.8 s): தினமும் ஒரு சாக்ஸ் மாயம்!\nயார் எடுக்குறா?
+- End card (19.2–21.5 s): வாலுவோட புது மெத்தை… சாக்ஸ் மெத்தை!
+- Captions of s2–s7 as spoken.
+
+## Motion plan (only after gate 2; OpenArt Kling 3.0 std 4 s ≈ 100 credits each)
+A slide (hook) · B Valu wakes on the heap (twist) · C paw pins the sock (button) · D yawn + stretch (loop end). 4 clips ≈ 400 credits.
