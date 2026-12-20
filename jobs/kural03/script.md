@@ -1,0 +1,23 @@
+# குறள் கதை — E3 "பல் தேய்க்கிற நோயாளி" (The patient who was brushing his teeth), ~23 s, 9:16
+Series: Thirukkural explained through a today's-life story (anthology: new cast and new place every episode). Main channel, Made for kids = No (family audience). Prod no. P33, planned post Mon 28 Dec 2026, 5 PM IST.
+Kural 423 (அதிகாரம் 43 அறிவுடைமை) — on screen: "குறள் எண் 423" in the opening (0–3.5 s) and on the kural card:
+  எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள்
+  மெய்ப்பொருள் காண்ப தறிவு.
+Meaning (our words): யார் எதைச் சொன்னாலும், அதை அப்படியே நம்பாமல், அதன் உண்மையைக் கண்டறிவதுதான் அறிவு.
+Cast (new): Kamalam paati, 66 (lavender cotton saree, silver hair in a low bun, gold-rimmed glasses on a black cord, small gold earrings, an ordinary smartphone with a plain dark cover) · Vetri, 20, her grandson, college student (messy hair just out of bed, white round-neck vest, blue checked shorts, toothbrush in his mouth with white foam) · the caller (voice only, never shown).
+Place (new): Kamalam's small Coimbatore flat at 7 AM — a wooden swing (ஊஞ்சல்) on chains in the hall, morning sun through green window grills, a steel filter-coffee tumbler and davara on a small stool, a bedroom door with a faded curtain. Safety: no stove, lamp or flame in frame; nothing dangerous to copy.
+Changes vs E01/E02 (kural02 failed: "humble helper honoured" felt familiar, payoff ~15 s): no helper-is-honoured beat; the hero is the wise grandmother herself; the story opens on a DILEMMA (pay or not) in second 1; the payoff (the "hospitalised" grandson walks out of his room brushing his teeth) lands at ~6 s, the punch line by ~9 s; a modern, everyday danger (phone money scam) every family knows; comedy instead of tears.
+Surprise: the caller says her grandson is in hospital and needs ₹30,000 now — she doesn't pay or panic, she calls out "Vetri!" and he walks out of the next room with a toothbrush in his mouth.
+
+| # | Time (approx; final from timings.json) | Picture (what the shot needs) | Voice / text / sound |
+|---|---|---|---|
+| 1 | 0–3.5 | **k1 NEW (KEY MOTION)**: Kamalam paati on the wooden swing, phone pressed to her ear, eyes wide in shock, free hand on her chest; coffee tumbler on the stool beside her; morning sun through the window grill. Move: fast push-in on her face + small shake, swing stops | Top text (frame 1): "பேரனுக்கு ஆபத்து… பணம் அனுப்புவாங்களா பாட்டி?" + chip "குறள் எண் 423" · phone-call crackle + tense pulse · l1 caller (phone-filtered) |
+| 2 | 3.5–5.5 | **k2 NEW**: Paati close-up, lowering the phone from her ear, eyes narrowing behind her glasses, head turning toward the bedroom door. Move: slow push-in | l2 paati (calls out) |
+| 3 | 5.5–7.5 | **k3 NEW (KEY MOTION, twist)**: Vetri pushing the bedroom curtain aside, sleepy, messy hair, toothbrush in his mouth with white foam, puzzled. Move: curtain swings aside, he steps into the doorway; "டிங்!" sting | l3 Vetri (mumbling through the toothbrush) |
+| 4 | 7.5–11 | **k4 NEW (KEY MOTION)**: two-shot: paati holding the phone up to her mouth with a cheeky grin, her other hand pointing back at Vetri in the doorway; Vetri frozen, foam on his lip. Move: paati speaks, Vetri's eyebrows go up; call-cut "டூட் டூட்" beep at the end | l4 paati (to the caller) · call-cut beep · Vetri laugh foley |
+| 5 | 11–23 | **k5 NEW**: paati and Vetri side by side on the swing laughing, his toothbrush now in his hand, coffee tumbler in hers; the phone face-down on the stool. Kural card over it (same gold card style as E02), one text block at a time | l5 narrator: kural + meaning · kural card text: "குறள் எண் 423" + the two kural lines + meaning · End text CTA: "உங்களுக்கும் இப்படி ஒரு போன் வந்திருக்கா? 👇" · soft music |
+
+Key motion shots (2–4): k1, k3, k4 (k3 is the twist; k1 is the hook).
+New images needed: 5 (k1–k5), all NEW — new cast and new place, nothing reusable from kural01/kural02. Canva AI, warm Indian storybook style matching E01/E02, 1080x1920. Make a Kamalam + Vetri reference sheet first and use it in every shot (same lavender saree, glasses cord, vest, checked shorts).
+Rules: phone screen never readable (no numbers, no app names, no payment-app logos — blur or dark screen); no real bank names said or shown; the caller is never shown; no hospital images.
+Source: Thirukkural 423 (Tiruvalluvar, public domain); kural text to be confirmed by a separate checker against the standard text.
