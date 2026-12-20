@@ -46,3 +46,9 @@ GATE 1 (14 Dec, 3 judges on script): 8.3 / 8.5 / 8.9 = 8.57 PASS. Must-do before
 - Safety/craft 7.4 + safety gate FAIL (strict): at 6.5–9.5 s Rangan stands with the yellow line at his feet / track about a body length away; thin wrist band at 9–10 s (and on Kamakshi at 20.5 s); Rangan's face/shirt tone drift; caption opacity dips.
 - Mean 7.23 out of 10 (pass 8.0). Rule: max 1 paid re-check and no re-cuts without a script change, so this run stopped.
 - Proposed script v3 (needs Sriram's choice): plant "ரெண்டு ஹார்ன் எனக்கு மட்டும்" in shot 2, third horn = first time ever; drop the tears/dust beat (Rangan silently waves higher, or Kamakshi's line); one horn card synced to the horns; reveal by ~8 s; re-crop 7–9 s off the yellow line (bench beside him); paint out wrist bands. Reuses the 3 clips (c4 cab wave, c3 wave) — new voice for 2–3 lines.
+
+## 20 Dec — script v3 (Approve path of Sriram's card), weekly-run agent
+- script.md = v3 (old = script_v2.md). voice.json = only the 3 new Kamakshi lines m2 (plant: "நீங்களே ஆட்டுங்க… ஆனா ரெண்டு ஹார்ன் எனக்கு மட்டும்!"), m3 ("மூணா?! எனக்கு இதுவரைக்கும் ரெண்டுதான்!"), m4 ("சரி சரி… நாளைக்கு துணியை என்கிட்ட குடுங்க."); l1 + l6 reused from voice-y3e02-41 (old file = voice_v2.json). Tears/dust beat and c5 dropped. ~21.5 s, third horn 7.85 s, reveal 8.1 s.
+- Assets rebuilt in /home/claude/work/y3e02/img: Canva re-exports s0–s6, s7 from Higgsfield CDN, clips c3/c4/c5 from cdn.openart.ai (0 new credits).
+- Safety fixes (free): c3f.mp4 = c3 with Rangan's wrist band painted out frame by frame (fix_band.py, ROI 250,380,440,545, K 14, minrun 6; checked every 5th frame); s1f.png (his band) and s6f.png (Kamakshi's dark band) inpainted. All person shots cropped to the bench/shelter side, no yellow line or track at anyone's feet; headlight shot = sky/horizon crop of c3.
+- Waiting: separate spell check + gate 1 (GATE1_V3_BRIEF.md). Voice not dispatched yet.
