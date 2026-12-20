@@ -1,0 +1,66 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.3,
+ "voices": {
+  "paati": {
+   "speaker": "aditi_en_stories",
+   "model": "bulbul:v4-flash",
+   "pace": 1.0
+  },
+  "kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  },
+  "malar": {
+   "speaker": "kavya",
+   "pace": 1.05
+  }
+ },
+ "lines": [
+  {
+   "id": "m1",
+   "who": "kavin",
+   "text": "மலர்! புது வருஷ காலையிலயே ஜன்னல்ல யாரோ டொக் டொக்!",
+   "mood": "surprised"
+  },
+  {
+   "id": "m2",
+   "who": "kavin",
+   "text": "சாண்டா தாத்தா லேட்டா வந்திருக்காரோ?",
+   "mood": "excited"
+  },
+  {
+   "id": "m3",
+   "who": "malar",
+   "text": "சாண்டாவுக்கு இறகு இருக்குமா? இதோ க்ளூ, பச்சை இறகு!",
+   "mood": "curious"
+  },
+  {
+   "id": "m4",
+   "who": "malar",
+   "text": "ஒரு கிளி! கண்ணாடியில தன்னையே பார்த்து சண்டை போடுது!",
+   "mood": "happy"
+  },
+  {
+   "id": "m5",
+   "who": "kavin",
+   "text": "பாவம், கண்ணாடி முன்னாடி என்னை மாதிரியே!",
+   "mood": "teasing"
+  },
+  {
+   "id": "m6",
+   "who": "paati",
+   "text": "சபாஷ் மலர்! புது வருஷத்தோட முதல் கேஸ்!",
+   "mood": "happy"
+  },
+  {
+   "id": "m7",
+   "who": "malar",
+   "text": "உங்க வீட்டு ஜன்னல்ல எந்தப் பறவை வருது? கமெண்ட்ல சொல்லுங்க!",
+   "mood": "excited"
+  }
+ ]
+}

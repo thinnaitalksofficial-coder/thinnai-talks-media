@@ -1,0 +1,53 @@
+# மலர் துப்பறியும் கதை #2 — "ஜன்னல்ல டொக் டொக்!" (Stock P08, Fri 1 Jan 2027, New Year day), ~22.5 s, 9:16 full
+Title: புது வருஷ காலையில ஜன்னல்ல டொக் டொக்! | Malar Detective | Tamil Kids Story #shorts
+One line: On New Year morning something keeps knocking "டொக் டொக்" on the bedroom window glass; Kavin is sure it is Santa, late; Malar finds a bright GREEN FEATHER on the window sill (seen in the very first frame) and works it out: a parrot is pecking at its own reflection, thinking it is another parrot.
+Culprit = an animal (a rose-ringed parakeet), no adult accused. One big clue shown twice: the green feather on the sill (shot 1 in the corner, then Malar's close-up in shot 4). Solved inside the Short (~9.5 s).
+Different from E01 (jobs/malar01: night, horned shadow on the wall = Paati's broom; a TIMING/light clue): E02 is MORNING, a SOUND mystery, a PHYSICAL clue (feather), and a live animal culprit; the window this time is the "suspect's" door, not the light source.
+Cast: Malar 9 (characters/malar-master-profile.md: two braids, magenta ribbons, pink blouse #F34F9A, peacock-blue pavadai #1769AA, gold borders, bindi, studs, bangles, anklets, barefoot) · Kavin (assets/characters/Kavin.png) · Paati (assets/characters/Paati.png). Voices locked (channel_voices.json).
+
+## Hook + emotion plan
+- 0.0 s: sound first — "டொக் டொக்" on glass + Kavin jumps back from the curtained window clutching a pillow (**KEY MOTION 1**). Frame shows a pale-green curtain over a glass window with bars; on the sill, small but clear, ONE bright green feather (clue, first showing). A bird-shaped blur taps behind the curtain (not readable as a parrot).
+- Arc: jumpy surprise (0–3.6) → silly certainty (Santa, 3.8–5.6) → detective focus (5.8–9.2) → reveal joy (9.4) → laugh (Kavin's mirror joke) → pride (Paati) → invite.
+
+| # | Time | Picture | Voice / on-screen text / sound |
+|---|---|---|---|
+| 1 | 0–3.6 | HOOK: morning bedroom, curtain drawn over the glass window; tap-shadow moves behind the curtain; Kavin jumps back with a pillow (**KEY MOTION 1 clip: jump-back + curtain twitch**); green feather on the sill at lower right | tok-tok 0.0 / 0.4 / 2.2 · m1 Kavin (surprised) from 0.3 · TOP "புது வருஷ காலையில… ஜன்னல்ல யாரு டொக் டொக்?" |
+| 2 | 3.6–5.6 | Kavin, eyes shining, finger up: "it's Santa!" (Christmas paper star still hanging by the window from E01 — no flame, no words) | m2 Kavin (excited) · jingle sting |
+| 3 | 5.6–7.6 | Malar at the doorway, hands on waist, detective grin, then crouching to the sill | m3 Malar (curious) part 1 · pop |
+| 4 | 7.6–9.3 | CLUE (second showing): close-up — Malar's fingers lift the green feather into the light | m3 part 2 "…இதோ க்ளூ, பச்சை இறகு!" · ting · TOP "க்ளூ: பச்சை இறகு!" |
+| 5 | 9.3–12.8 | REVEAL: Malar pulls the curtain aside (**KEY MOTION 2 clip: curtain swish**) → outside the closed glass, a green parrot on the outer ledge pecks at its own reflection (**KEY MOTION 3 clip: parrot pecks the glass, head-bob**) | swish 9.3 · tok-tok · m4 Malar (happy) · TOP "டொக் டொக் = கிளி!" |
+| 6 | 12.8–15.2 | Kavin looking at his own reflection in the glass next to the parrot, sheepish grin | m5 Kavin (teasing) · kids giggle |
+| 7 | 15.2–18.0 | Paati in the doorway laughing, hand raised in a "shabash"; Malar takes a bow with the feather | m6 Paati (happy) |
+| 8 | 18.0–21.4 | Malar to camera holding up the feather; the parrot flies off to the neem tree outside (Malar has drawn the curtain half closed so it stops seeing itself) | m7 Malar (excited) · TOP "உங்க வீட்டு ஜன்னல்ல எந்தப் பறவை டொக் டொக் பண்ணுது? 👇" |
+| 9 | 21.4–22.5 | Loop: curtain + feather on the sill (frame 1 without Kavin) | one soft tok-tok |
+(Times planned from text; set exact cuts from timings.json. Answer heard ~9.5 s.)
+
+## Key motion shots (marked; 3)
+1. Shot 1 — Kavin jumps back, curtain twitches (hook).
+2. Shot 5a — Malar swishes the curtain open.
+3. Shot 5b — the parrot pecks its reflection (head-bob).
+
+## Pictures each shot needs (9:16, warm Indian storybook illustration matching E01; MORNING light this time)
+| Shot | Need | Source |
+|---|---|---|
+| 1 / 9 | Bedroom window with bars + glass + pale-green curtain, morning light; tap-shadow; Kavin with pillow; green feather on the sill | NEW (Canva) — refs Kavin.png + E01 room (jobs/malar01 pictures if made; same lime-washed wall) |
+| 2 | Kavin finger up, excited, paper star near the window | NEW (Canva) |
+| 3 | Malar in the doorway, detective grin | REUSE E01 shot 2 still if made (doorway, same clothes; relight to morning) else NEW |
+| 4 | Close-up: Malar's fingers holding a bright green feather | NEW (Canva) |
+| 5 | Curtain open; green parakeet on the OUTER ledge facing the glass, its reflection visible | NEW (Canva) — tall still, used for 2 clips |
+| 6 | Kavin and his reflection in the glass beside the parrot | NEW (Canva) |
+| 7 | Paati laughing in the doorway, Malar bowing | NEW (Canva), ref Paati.png |
+| 8 | Malar holding the feather to camera, parrot flying to a tree outside | NEW (Canva) |
+New images: 7–8; reuse character sheets and E01 room/clothes as references.
+
+## Safety / rules
+Main channel, Made for kids = No. The window stays CLOSED (barred glass); nobody leans out or climbs; the parrot is unharmed and flies away free (no cage, no catching, no pet). No cat in this series' frames. Santa is Kavin's playful guess, not an accusation of a real adult. No lamps or flames (the paper star is unlit in daylight), no readable text or brands. Picking up a fallen feather is fine (indoors, from the sill).
+
+## Lines (= voice.json)
+- m1 Kavin (surprised): மலர்! புது வருஷ காலையிலயே ஜன்னல்ல யாரோ டொக் டொக்!
+- m2 Kavin (excited): சாண்டா தாத்தா லேட்டா வந்திருக்காரோ?
+- m3 Malar (curious): சாண்டாவுக்கு இறகு இருக்குமா? இதோ க்ளூ, பச்சை இறகு!
+- m4 Malar (happy): ஒரு கிளி! கண்ணாடியில தன்னையே பார்த்து சண்டை போடுது!
+- m5 Kavin (teasing): பாவம், கண்ணாடி முன்னாடி என்னை மாதிரியே!
+- m6 Paati (happy): சபாஷ் மலர்! புது வருஷத்தோட முதல் கேஸ்!
+- m7 Malar (excited): உங்க வீட்டு ஜன்னல்ல எந்தப் பறவை வருது? கமெண்ட்ல சொல்லுங்க!
