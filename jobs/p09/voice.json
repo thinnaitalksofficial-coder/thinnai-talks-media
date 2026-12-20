@@ -1,0 +1,66 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.3,
+ "voices": {
+  "paati": {
+   "speaker": "aditi_en_stories",
+   "model": "bulbul:v4-flash",
+   "pace": 1.0
+  },
+  "kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  },
+  "malar": {
+   "speaker": "kavya",
+   "pace": 1.05
+  }
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "who": "paati",
+   "text": "வட்டமா இருப்பேன், உடம்பெல்லாம் ஓட்டை! நான் யார்?",
+   "mood": "mystery"
+  },
+  {
+   "id": "s2",
+   "who": "malar",
+   "text": "நிலா! வட்டம், ஓட்டை எல்லாம் இருக்கு!",
+   "mood": "excited"
+  },
+  {
+   "id": "s3",
+   "who": "paati",
+   "text": "சூடான கல்லுல, சுர்ர்ர்னு சத்தம் போட்டுப் பிறப்பேன்!",
+   "mood": "teasing"
+  },
+  {
+   "id": "s4",
+   "who": "kavin",
+   "text": "தோசை!",
+   "mood": "excited"
+  },
+  {
+   "id": "s5",
+   "who": "malar",
+   "text": "இப்போ பாருங்க, பிறை நிலா!",
+   "mood": "happy"
+  },
+  {
+   "id": "s6",
+   "who": "paati",
+   "text": "நிலாவைச் சாப்பிட்ட முதல் ஆள் நீதான்!",
+   "mood": "happy"
+  },
+  {
+   "id": "s7",
+   "who": "kavin",
+   "text": "உங்க குட்டீஸ் என்ன சொன்னாங்க? நிலாவா, தோசையா?",
+   "mood": "excited"
+  }
+ ]
+}
