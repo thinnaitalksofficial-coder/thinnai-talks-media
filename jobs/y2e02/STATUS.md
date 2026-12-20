@@ -37,3 +37,9 @@ GATE 1 PASS (16 Dec 2026): v6 new trouble — Ponni's sealed hornbill nest ("who
 - Animatic /home/claude/work/y2e02/Y2_E02_animatic_v2_9x16.mp4, 21.6 s; twist heard ~6.0 s. check.py --short PASS (-14.3 LUFS, TP -1.1) → check_animatic_v2.json.
 - Review: y2e02_v2_contact_sheet.jpg, y2e02_v2_first3s.jpg, GATE2_BRIEF.md. 0 OpenArt credits.
 - Next: gate 2 (3 judges + continuity). If it passes: 3 clips (pat/knock s2, beak s4, father fig s8) = 339 credits.
+
+## 20 Dec — GATE 2 on animatic v2 (3 separate light-model judges): NOT PASSED (7.43, under 7.5 → fix script/pictures, no clips)
+- Hook 7.0: shot 1 static with two captions saying the same thing; 1.2–5.85 s calm (patting 2.8 s + Kannu's slow line), twist ~6 s; 6.5 s fact block over two near-still pictures. Fix: drop the bottom hook caption; shot 2 ≈1.5 s, l3 at ~3.2 s, beak by ~4.5 s; fact ≈4 s at normal speed, cut hard on the fig pass; move one paid clip to shot 1 (gasp / paw to mouth) instead of s8.
+- Freshness 7.4: "misunderstanding revealed" reads stock; sheepish beat 4.6 s too long; "கேட்டுட்டு உதவு!" banner preachy; end question invites one-liners. Fix: cut the banner (Kannu's knock carries the lesson), sheepish ≈1.2 s, give "மாசக்கணக்கா" a beat or a Chinna "நிஜமாவா?" reaction + a moon-phase flick for "months"; end question that parents argue over.
+- Safety PASS (note: crop the 17–21.6 s branch shots so no sky/drop shows). Continuity FAIL: s7 (18.3–21.6 s) Chinna pale tan/stubby, s6 red-brown → regenerate locked to s1. Craft 7.9: caption crossfade ghost at ~15 s (hard cut), s5 soft.
+- 0 OpenArt credits. MON 21 HAS NO PASSED VIDEO.

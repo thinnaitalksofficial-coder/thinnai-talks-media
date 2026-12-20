@@ -45,3 +45,9 @@ STOPPED: freshness judge rates "32 guards = tongue" as the most guessable riddle
 - Review: /home/claude/work/p07/p07_v8_contact_sheet.jpg, /home/claude/work/p07/p07_v8_first3s.jpg, GATE2_BRIEF.md (v7 brief kept as GATE2_BRIEF_v7.md).
 - Motion clips still only planned (1a clap, 5 tilt-down, 6c laugh ≈ 339 credits). 0 credits spent.
 - Next: gate 2 (3 separate judges + continuity) on the v8 animatic.
+
+## 20 Dec — GATE 2 on animatic v8 (3 separate light-model judges): mean 7.73, continuity FAIL → picture fix, then clips
+- Hook 8.1 PASS (needs clip 1a clap + punch-in ~1.5 s; louder ticks/rising sound 9–11 s; no kolam visible before 11.0 s; trim 12.2 s close-up ~0.3 s).
+- Freshness 7.4: புள்ளி still easy for adults; Malar's பனி needs a 0.3 s pause + glance at the ground; CTA suggestion "உங்க குட்டீஸ் என்ன சொன்னாங்க, எவ்ளோ சீக்கிரம்?" (new voice + spell check if used).
+- Safety PASS. Continuity FAIL: kolam differs in 11.06 s reveal / 13.4 s tiptoe / 17.5 s CTA vs the 11.5–12.2 s top-down → regenerate from the top-down kolam as reference, reveal kolam larger; Kavin's shirt cobalt (not sky-blue) at 10.0/11/17.5 s and CTA face too young; Malar's top colour drifts at 10.0 s, bindi faint. Craft 7.7.
+- Next: regenerate those 4 stills + timing tweaks (free) → continuity re-check → 3 clips (1a clap, 5 tilt-down reveal, 6c laugh ≈339 credits) → final build → episode check.
