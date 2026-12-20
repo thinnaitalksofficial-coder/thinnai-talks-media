@@ -71,3 +71,11 @@ STOPPED: freshness judge rates "32 guards = tongue" as the most guessable riddle
 - Cut in (only fitting the clips): 1a 0.0–1.5 = c1a 0.2–1.7 s (replaces the zoom-shake + 1b push; clap sound moved to 0.62 s where the hands meet); 5 11.26–12.0 = c5 1.0–1.74 s; 6c 14.15–16.35 = c6c 0.5–2.7 s. "பதில்: கோலம்!" sits mid-frame over the reveal clip (not over the kids' faces), top over the close-up. Whisper still (2.9–5.2 s) saturation × 0.8 (new 'sat' option in build_vk_p07.py). Voice unchanged.
 - Final /home/claude/work/p07/P07_kolam_final_v10_9x16.mp4, 20.25 s, answer heard ~11.38 s. check.py --short PASS (-13.9 LUFS, TP -1.3) → check_final_v10.json. Review: p07_v10_contact_sheet.jpg, p07_v10_first3s.jpg, p07_v10_reveal.jpg. plan_vk.json = v10 final (v9 kept as plan_vk_v9_animatic.json).
 - Next: separate 3-agent episode check (max 1 paid re-check), then host + OK-to-post card. Not hosted.
+
+## 20 Dec — EPISODE CHECK on final v10 (3 separate light-model judges): 7.4 / 7.6 / 8.3 = 7.77 — NOT PASSED. STOPPED, asking Sriram.
+- Hook 7.4: real motion only 0–1.5 s, then punch-in on a still; 5.5–11.2 s mostly stills (answer ~11.3 s); top caption box small/brown; end question weaker than the old "பனியா, வேற ஏதாவதா?"; slow final hold 18–20 s. Expected hold 55–62%.
+- Freshness 7.6: clue 1 easy for Tamil parents; பனி only half fits "கால் பட்டா"; same Paati–kids riddle shape as #1–#3; payoff lines rushed.
+- Safety PASS (51 frames). Craft 8.3 PASS: clap clip hands slightly smeared 0.8–1.2 s; Kavin shirt more saturated 2.8–4.8 s; caption over Paati's forehead ~4–5 s and 8–10 s; -13.9 LUFS.
+- Credits: 300 (3 × Kling 3.0 std 4 s; 5 s now costs 125). Balance 10,909.
+- Rule: no re-cut or extra clips without a script change; 1 paid re-check left. Possible script change for that re-check: CTA back to voice-p07-44 s7 "உங்க குட்டீஸ் என்ன சொன்னாங்க? பனியா, வேற ஏதாவதா?", shorter clue-2 stretch so the answer lands ~10 s, caption off the forehead, shorter end hold.
+- Final cut uploaded to the dashboard for Sriram to watch: /_blob/3c921d75edf4f126df3703bdaf1e3719 (not hosted on GitHub, not posted).
