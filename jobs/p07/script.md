@@ -68,3 +68,8 @@ Voice round 1 (voice-p07-43): s1 5.18 s and s3 3.07 s too long (answer would lan
 - s7 கவின்: உங்க குட்டீஸ் எவ்ளோ சீக்கிரம் சொன்னாங்க?  (same text on screen)
 - s1, s2, s5, s6b unchanged (voice-p07-44). Spell check PASS (separate checker, 20 Dec).
 - Thinking beat ≥ 2 s; answer heard ~10.5 s.
+
+## v11 (20 Dec, episode re-check, script change only, 0 credits)
+- s7 கவின்: உங்க குட்டீஸ் என்ன சொன்னாங்க? பனியா, வேற ஏதாவதா?  (back to the v7 line, audio from voice-p07-44; same text on screen)
+- s3 played at atempo 1.12 (3.30 s) from 5.66 s; thinking beat 8.95–10.19 s; "கோலம்தான்" heard ~10.30 s. End 1.5 s after the CTA line (19.42 s).
+- Other lines unchanged (s1/s2/s5/s6b voice-p07-44, s3/s6a voice-p07fix20-46).

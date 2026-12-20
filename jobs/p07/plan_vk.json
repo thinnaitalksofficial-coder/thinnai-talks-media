@@ -1,12 +1,12 @@
 {
- "dur": 20.25,
+ "dur": 19.416667,
  "xf": 0.0,
- "out": "P07_kolam_final_v10_9x16.mp4",
+ "out": "P07_kolam_v11_9x16.mp4",
  "amb": 0.004,
  "birds": true,
  "no_fade_in": true,
- "voice_release": "voice-p07-44 (s1,s2,s5,s6b) + voice-p07fix20-46 (s3 atempo 1.08, s6a, s7)",
- "answer_heard_s": 11.38,
+ "voice_release": "voice-p07-44 (s1,s2,s5,s6b,s7) + voice-p07fix20-46 (s3 atempo 1.12, s6a)",
+ "answer_heard_s": 10.3,
  "motion_clips_planned": [
   {
    "shot": "1a (0.0-0.8)",
@@ -39,7 +39,7 @@
    "ss": 0.2,
    "vol": 0.0,
    "cut": true,
-   "note": "1a OpenArt Kling 3.0 clip (K1rhqdpqHzKNY35TqmJT) 0.2–1.7 s: Paati claps (hands meet ~0.62 s), hands held"
+   "note": "1a OpenArt Kling clip K1rhqdpqHzKNY35TqmJT 0.2-1.7 s: Paati claps"
   },
   {
    "t0": 1.5,
@@ -47,16 +47,16 @@
    "img": "p_myst2.png",
    "from": [
     0.42,
-    0.48,
-    1.45
+    0.5,
+    1.4
    ],
    "to": [
     0.41,
-    0.47,
-    1.6
+    0.49,
+    1.55
    ],
    "cut": true,
-   "note": "1c v9 punch-in on Paati at 1.5 s (cut to tighter face)"
+   "note": "1c punch-in, face below the caption"
   },
   {
    "t0": 2.9,
@@ -64,21 +64,21 @@
    "img": "p_secret.png",
    "from": [
     0.5,
-    0.62,
+    0.4,
     1.05
    ],
    "to": [
     0.5,
-    0.6,
-    1.2
+    0.4,
+    1.15
    ],
    "cut": true,
-   "note": "1d whisper still; 0.3 s pause after s1 before பனி",
-   "sat": 0.8
+   "sat": 0.8,
+   "note": "1d whisper still, top-anchored so the face sits under the caption; sat 0.8 (Kavin shirt)"
   },
   {
    "t0": 5.2,
-   "t1": 5.8,
+   "t1": 5.66,
    "img": "malar_up.png",
    "from": [
     0.6,
@@ -91,12 +91,12 @@
     1.3
    ],
    "cut": true,
-   "note": "2 Malar (bindi): பனி!",
-   "shake": 3
+   "shake": 3,
+   "note": "2 Malar: பனி!"
   },
   {
-   "t0": 5.8,
-   "t1": 9.26,
+   "t0": 5.66,
+   "t1": 8.95,
    "img": "p_tease.png",
    "from": [
     0.5,
@@ -106,14 +106,14 @@
    "to": [
     0.45,
     0.33,
-    1.3
+    1.25
    ],
    "cut": true,
-   "note": "3 clue 2"
+   "note": "3 clue 2 (caption below her face)"
   },
   {
-   "t0": 9.26,
-   "t1": 11.26,
+   "t0": 8.95,
+   "t1": 10.19,
    "img": "kids_think.png",
    "from": [
     0.5,
@@ -123,24 +123,24 @@
    "to": [
     0.5,
     0.42,
-    1.35
+    1.3
    ],
    "cut": true,
-   "note": "4 thinking 2.0 s, louder ticks + riser; no kolam"
+   "note": "4 thinking 1.24 s, 3 ticks + riser; no kolam"
   },
   {
-   "t0": 11.26,
-   "t1": 12.0,
-   "cut": true,
-   "note": "5 OpenArt clip (bhIJrkP7ZRibCu7WTdhq) 1.0–1.74 s: tilt-down, kids grin, large white kolam",
-   "flash": 11.31,
+   "t0": 10.19,
+   "t1": 10.93,
    "clip": "c5.mp4",
    "ss": 1.0,
-   "vol": 0.0
+   "vol": 0.0,
+   "cut": true,
+   "flash": 10.24,
+   "note": "5 OpenArt clip bhIJrkP7ZRibCu7WTdhq 1.0-1.74 s: tilt-down reveal"
   },
   {
-   "t0": 12.0,
-   "t1": 12.55,
+   "t0": 10.93,
+   "t1": 11.48,
    "img": "kolam_top.png",
    "from": [
     0.5,
@@ -153,11 +153,11 @@
     1.12
    ],
    "cut": true,
-   "note": "6a close-up (trimmed 0.3 s)"
+   "note": "6a close-up"
   },
   {
-   "t0": 12.55,
-   "t1": 14.15,
+   "t0": 11.48,
+   "t1": 13.4,
    "img": "malar_tiptoe.png",
    "from": [
     0.5,
@@ -170,20 +170,20 @@
     1.12
    ],
    "cut": true,
-   "note": "6b Malar tiptoe, same kolam at her feet"
+   "note": "6b Malar tiptoe"
   },
   {
-   "t0": 14.15,
-   "t1": 16.35,
-   "cut": true,
-   "note": "6c OpenArt clip (ysBom1PUW1xtlaiM10Kh) 0.5–2.7 s: Paati laughs, hand on chest",
+   "t0": 13.4,
+   "t1": 15.55,
    "clip": "c6c.mp4",
    "ss": 0.5,
-   "vol": 0.0
+   "vol": 0.0,
+   "cut": true,
+   "note": "6c OpenArt clip ysBom1PUW1xtlaiM10Kh 0.5-2.65 s: Paati laughs"
   },
   {
-   "t0": 16.35,
-   "t1": 18.7,
+   "t0": 15.55,
+   "t1": 18.2,
    "img": "kavin_wave.png",
    "from": [
     0.5,
@@ -192,28 +192,28 @@
    ],
    "to": [
     0.5,
-    0.45,
-    1.15
+    0.47,
+    1.12
    ],
    "cut": true,
    "note": "7 Kavin CTA"
   },
   {
-   "t0": 18.7,
-   "t1": 20.25,
+   "t0": 18.2,
+   "t1": 19.416667,
    "img": "p_myst2.png",
    "from": [
     0.42,
-    0.62,
-    1.25
+    0.45,
+    1.22
    ],
    "to": [
     0.45,
-    0.6,
+    0.45,
     1.08
    ],
    "cut": true,
-   "note": "8 loop"
+   "note": "8 loop, face under the caption"
   }
  ],
  "texts": [
@@ -221,70 +221,72 @@
    "t0": 0,
    "t1": 5.2,
    "text": "தினமும் காலையில\nபிறப்பேன்… கால் பட்டா\nஅழிஞ்சிடுவேன்!\nநான் யாரு?",
-   "pos": "top",
-   "size": 72,
+   "pos": 0.05,
+   "size": 80,
    "bold": 2
   },
   {
    "t0": 5.24,
-   "t1": 5.8,
+   "t1": 5.66,
    "text": "பனி!",
    "pos": "low",
-   "size": 96,
+   "size": 104,
    "bold": 3
   },
   {
-   "t0": 5.8,
-   "t1": 9.26,
+   "t0": 5.66,
+   "t1": 8.95,
    "text": "எல்லாரும் என்னைத்\nதாண்டிப் போவாங்க…\nபுள்ளிதான் என் விதை!",
-   "pos": "top",
-   "size": 70,
+   "pos": 0.58,
+   "size": 76,
    "bold": 2
   },
   {
-   "t0": 9.26,
-   "t1": 11.26,
+   "t0": 8.95,
+   "t1": 10.19,
    "text": "யோசிங்க!",
-   "pos": "top",
+   "pos": 0.05,
+   "size": 104,
+   "bold": 3
+  },
+  {
+   "t0": 10.24,
+   "t1": 10.93,
+   "text": "பதில்: கோலம்!",
+   "pos": "mid",
    "size": 96,
    "bold": 3
   },
   {
-   "t0": 11.31,
-   "t1": 12.0,
+   "t0": 10.93,
+   "t1": 11.48,
    "text": "பதில்: கோலம்!",
-   "pos": "mid",
-   "size": 90,
+   "pos": 0.05,
+   "size": 96,
    "bold": 3
   },
   {
-   "t0": 12.0,
-   "t1": 12.55,
-   "text": "பதில்: கோலம்!",
-   "pos": "top",
-   "size": 90,
-   "bold": 3
-  },
-  {
-   "t0": 12.55,
-   "t1": 14.1,
+   "t0": 11.48,
+   "t1": 13.38,
    "text": "ஐயோ! நான் தினமும்\nமிதிக்கிறேனே!",
    "pos": "low",
-   "size": 58
+   "size": 64,
+   "bold": 1
   },
   {
-   "t0": 14.15,
-   "t1": 16.3,
+   "t0": 13.42,
+   "t1": 15.5,
    "text": "அப்போ நாளைக்குக் கோலம்\nநீயே போடு!",
    "pos": "low",
-   "size": 58
+   "size": 64,
+   "bold": 1
   },
   {
-   "t0": 16.4,
-   "t1": 20.25,
-   "text": "உங்க குட்டீஸ்\nஎவ்ளோ சீக்கிரம்\nசொன்னாங்க?",
-   "pos": "top",
-   "size": 68,
+   "t0": 15.6,
+   "t1": 19.416667,
+   "text": "உங்க குட்டீஸ்\nஎன்ன சொன்னாங்க?\nபனியா, வேற ஏதாவதா?",
+   "pos": 0.05,
+   "size": 78,
    "bold": 2
   }
  ],
@@ -309,16 +311,21 @@
   },
   {
    "id": "s3",
-   "t": 5.81
+   "t": 5.66
   },
   {
    "id": "riser",
-   "t": 9.26,
+   "t": 8.19,
    "vol": 1.0
   },
   {
    "id": "tick",
-   "t": 9.3,
+   "t": 9.0,
+   "vol": 1.25
+  },
+  {
+   "id": "tick",
+   "t": 9.4,
    "vol": 1.25
   },
   {
@@ -327,39 +334,29 @@
    "vol": 1.25
   },
   {
-   "id": "tick",
-   "t": 10.3,
-   "vol": 1.25
-  },
-  {
-   "id": "tick",
-   "t": 10.8,
-   "vol": 1.25
-  },
-  {
    "id": "s5",
-   "t": 11.26
+   "t": 10.19
   },
   {
    "id": "ting",
-   "t": 11.38,
+   "t": 10.31,
    "vol": 0.6
   },
   {
    "id": "s6a",
-   "t": 12.55
+   "t": 11.48
   },
   {
    "id": "s6b",
-   "t": 14.15
+   "t": 13.42
   },
   {
    "id": "s7",
-   "t": 16.4
+   "t": 15.6
   },
   {
    "id": "pad",
-   "t": 17.2,
+   "t": 16.4,
    "vol": 1.0
   }
  ],
@@ -378,5 +375,13 @@
   },
   "note": "5 s now costs 125 credits (375 for 3, over the 339 cap), so 4 s clips were used; the cut needs at most 2.2 s per clip",
   "balance_after": 10909
- }
+ },
+ "cap_style": "hc",
+ "v11_changes": [
+  "End question back to voice-p07-44 s7 \"உங்க குட்டீஸ் என்ன சொன்னாங்க? பனியா, வேற ஏதாவதா?\" + matching text",
+  "s3 atempo 1.08->1.12 and starts 5.66; thinking 8.95-10.19 (1.24 s, 3 ticks + riser ending on the reveal); answer heard ~10.30 s (was 11.38)",
+  "High-contrast caption box (cap_style hc), bigger text; top captions at 0.05 H; whisper still re-framed (face lower); clue 2 caption moved below Paati face (0.58 H); loop shot re-framed",
+  "End = 1.5 s after the CTA line ends (19.42 s, was 20.25); s6a/s6b overlap of v10 removed",
+  "Whisper still sat 0.8 kept; no new clips, 0 credits"
+ ]
 }
