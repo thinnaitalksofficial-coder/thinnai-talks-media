@@ -28,3 +28,12 @@ GATE 1 PASS (16 Dec 2026): v6 new trouble — Ponni's sealed hornbill nest ("who
 ## 19 Dec — GATE 2 on the free animatic (3 separate judges): NOT PASSED (fix script lines + pictures)
 - Hook 7.7 · freshness 7.7 · safety/craft 7.6 (continuity FAIL; safety: clawing/breaking the wall is copyable). Mean 7.67.
 - Fixes: (1) Chinna only pats/knocks on the wall, no clawing or digging (l2 → e.g. "பொன்னி! நான் திறந்து விடுறேன்!" while patting); Kannu knocks politely and asks (gives Kannu his own move, shows "ask" as an action). (2) Regenerate s3, s5, s7 so Chinna matches s1/s2 (maroon, slender, same eyes). (3) l6 → "இருவாச்சி அம்மா முட்டைக்காக மாசக்கணக்கா உள்ளேயே இருப்பா — அப்பா பழம் ஊட்டுவார்!" over a NEW wide picture (male hornbill passing a fig through the slit), not the reused s4 crop. (4) Comment question → "நீங்க கேட்காம உதவி பண்ணி சொதப்பினது என்ன?" (2 lines, top text off the hollow). (5) Shot 1 → 1.2 s, shot 5 → 1.3 s, shot 6 → 2 s (~19 s total); flash ≤ 40%, 2 frames; captions off the beak. New voice for l2, l6, l7 (spell check first). Then gate 2 again, then clips (pat/knock, beak out, fig handover ~339 credits).
+
+## 20 Dec fix round (daily run fork) — animatic v2 ready for gate 2
+- Lines v7 (separate spell check PASS after 2 fixes): l2/l5/l6/l7 as in script.md v7 block. Voice voice-y2e02-47 (run 47); l1/l3/l4 kept from voice-y2e02-42. All new lines end cleanly (no clipping). l6 is 7.25 s raw → atempo 1.1 = 6.6 s.
+- Note: voice-y2e02-45 is a STALE release (dispatched before the push landed, old text) — do not use.
+- Pictures: s2, s3, s5, s7 regenerated (Chinna matches s1); new s8 father-hornbill-fig wide (IMAGES.txt). s1, s4, s6 kept.
+- Builder: flash strength/length now set per shot (flash_a 0.4, flash_d 0.084 = 2 frames).
+- Animatic /home/claude/work/y2e02/Y2_E02_animatic_v2_9x16.mp4, 21.6 s; twist heard ~6.0 s. check.py --short PASS (-14.3 LUFS, TP -1.1) → check_animatic_v2.json.
+- Review: y2e02_v2_contact_sheet.jpg, y2e02_v2_first3s.jpg, GATE2_BRIEF.md. 0 OpenArt credits.
+- Next: gate 2 (3 judges + continuity). If it passes: 3 clips (pat/knock s2, beak s4, father fig s8) = 339 credits.

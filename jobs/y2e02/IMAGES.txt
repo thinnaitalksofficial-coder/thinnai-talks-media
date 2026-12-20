@@ -12,3 +12,11 @@ s6.png  design DAHeJO5NzRw  media MAHeJOASSyM  Chinna lifts a fig to the slit, P
 s7.png  design DAHeJCX1-xM  media MAHeJNEKtQc  Kannu + Chinna on the branch, Chinna winks, Ponni's beak in the slit above (shots 8-9)
 Checked by eye: same three animals and colours in every shot, morning pink-gold light, purple Kurinji flowers; no ground/drop, no water, no fire, no people, no letters, no watermark.
 Minor: s5 has no mud fleck on the nose; s2 has no flying flecks (motion clip will add them).
+
+20 Dec 2026 fix round (daily run). Refs: MAHeJBir-qY (s1, Chinna's look) + MAHeJOc6gQk (E01 trio); s8 refs MAHeJGV7DUk (s4) + MAHeJOc6gQk.
+s2.png  design DAHePLho6iA  media MAHePCX9PGQ  Chinna PATS the mud wall with an open paw (replaces clawing)
+s3.png  design DAHePIaN_Dg  media MAHePDD2eP0  Kannu knocks politely with a knuckle, Chinna waits beside him
+s5.png  design DAHePL7YgjQ  media MAHePJClci8  Chinna sheepish, paws up, mud fleck on nose
+s7.png  design DAHePC5ZVR4  media MAHePGxoiMQ  Kannu + Chinna on the branch, Chinna winks, beak tip in the slit, sky space on top
+s8.png  design DAHePMCzti0  media MAHePO2OwKU  NEW wide: father hornbill passes a purple fig through the slit, mother's beak takes it
+Kept: s1, s4, s6 (re-exported). Checked by eye: same maroon slender Chinna, same loris, same hornbill; no text, no ground/drop, no water, no fire.

@@ -87,8 +87,9 @@ def shot_frame(s, t):
             if 0 <= t - hp < 0.5: amp *= 1 + 0.6 * (1 - (t - hp) / 0.5)
         yy, xx = np.ogrid[:H, :W]; m = np.exp(-((xx - gx) ** 2 + (yy - gy) ** 2) / (2 * r * r)).astype(np.float32)[:, :, None] * min(1.0, amp)
         fr = np.clip(fr.astype(np.float32) + m * np.float32([170, 235, 255]), 0, 255).astype(np.uint8)
-    if s.get('flash') is not None and 0 <= t - s['flash'] < 0.25:
-        k = 1 - (t - s['flash']) / 0.25; fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), 0.9 * k, 0)
+    fd = s.get('flash_d', 0.25)  # flash length (s) and strength: 20 Dec gate-2 fix = 2 frames, <= 40 %
+    if s.get('flash') is not None and 0 <= t - s['flash'] < fd:
+        k = 1 - (t - s['flash']) / fd; fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), s.get('flash_a', 0.9) * k, 0)
     return fr
 
 vig = np.fromfunction(lambda y, x: 1 - 0.28 * (((x - W / 2) / (W / 2)) ** 2 + ((y - H / 2) / (H / 2)) ** 2) / 2, (H, W), dtype=np.float32)[:, :, None]
