@@ -1,4 +1,15 @@
 # Y2 குறிஞ்சிக் காட்டுக் கதைகள் — E02 v6 "கேட்டுட்டு உதவு" (Ask, then help), ~22 s, 9:16
+
+## v7 (20 Dec 2026 fix round after gate 2 on 19 Dec) — overrides the rows below where they differ
+- Action: Chinna only PATS / KNOCKS on the mud wall (no clawing, no digging, no breaking). Kannu knocks politely on the wall on l3 (his own move = "ask first").
+- l2 Chinna (patting): "பொன்னி! நான் திறந்து விடுறேன்!"
+- l5 Chinna: "அடடா, நான் திறக்கப் போனேனே!"
+- l6 narrator over a NEW wide still (father hornbill passes a fig through the slit): "இருவாச்சி அம்மா முட்டைக்காக மாசக்கணக்கா உள்ளேயே இருப்பா, அப்பா பழம் ஊட்டுவாரு!"
+- l7 Chinna, end question (same text on screen, top, off the hollow): "யாரும் கேட்காமலே உதவி பண்ணி சொதப்பினது என்ன?"
+- Pictures: s3, s5, s7 regenerated so Chinna matches s1/s2 (maroon, slender, same eyes); s2 patting; new s8 father-hornbill wide.
+- Timing: shot 1 ≈ 1.2 s, shot 5 ≈ 1.3 s, shot 6 ≈ 2 s, total ≈ 19 s, 3 s end hold; flash ≤ 40 %, 2 frames; captions off the beak.
+- Spell check (separate checker, 20 Dec): PASS after 2 fixes (ஊட்டுவாரு, யாரும் கேட்காமலே).
+
 Title (≤100 chars): பொன்னியை உள்ள பூட்டினது யாரு? | Tamil Kathai | Tamil Short Story
 Goes live: Mon 21 Dec 2026, 5 PM IST. Main channel, Made for kids = No (family audience).
 Gate 1: PASS 16 Dec 2026 — hook 8.1 / freshness 8.3 / safety-craft 8.2 = 8.20, safety gate PASS, spell check PASS. Judges' small fixes applied (shot 6 ~2 s one-line fact, shot 3 paw beat, l1 shocked question only, 3 s end hold, matching end question, s4 medium frame).
