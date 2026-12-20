@@ -60,3 +60,14 @@ STOPPED: freshness judge rates "32 guards = tongue" as the most guessable riddle
 - Build /home/claude/work/p07/P07_kolam_animatic_v9_9x16.mp4; check.py --short PASS (-13.9 LUFS, TP -1.0) → check_animatic_v9.json. Review: p07_v9_contact_sheet.jpg, p07_v9_first3s.jpg. plan_vk.json = v9 (v8 kept as plan_vk_v8_animatic.json).
 - Known gap: whisper still (2.9–5.2 s) Kavin's shirt from behind is a brighter blue.
 - 0 OpenArt credits. Next: gate 2 again on v9.
+
+## 20 Dec v10 final, credits 300 (gate 3: paid clips, one batch)
+- Gate 2 on v9: hook 8.1 · freshness 7.4 · craft 7.7 (7.73) + separate re-check CONTINUITY PASS, SAFETY PASS → passed.
+- Price check (openart_model_cost): Kling 3.0 image2video std 5 s now 125 credits (3 = 375, over the 339 cap) → used 4 s clips at 100 each. One batch of 3, no sound, Personal Project / folder "Thinnai Talks", start frames = Canva export links. No retries needed. Credits 11,209 → 10,909 (300 spent).
+  - c1a.mp4 (K1rhqdpqHzKNY35TqmJT) from p_myst2: Paati claps once, hands held, finger up again; face/bindi/jhumkas/saree stable, 5 fingers.
+  - c5.mp4 (bhIJrkP7ZRibCu7WTdhq) from reveal: kids grin (Kavin sky-blue, Malar pink + bindi), camera tilts down to the white kolam; kolam design stays the same.
+  - c6c.mp4 (ysBom1PUW1xtlaiM10Kh) from p_laugh: Paati laughs, hand on chest; stable.
+  - Checked frames every 0.4 s (c*_frames.jpg in /home/claude/work/p07): no text, no extra fingers, no face drift, no kolam changes.
+- Cut in (only fitting the clips): 1a 0.0–1.5 = c1a 0.2–1.7 s (replaces the zoom-shake + 1b push; clap sound moved to 0.62 s where the hands meet); 5 11.26–12.0 = c5 1.0–1.74 s; 6c 14.15–16.35 = c6c 0.5–2.7 s. "பதில்: கோலம்!" sits mid-frame over the reveal clip (not over the kids' faces), top over the close-up. Whisper still (2.9–5.2 s) saturation × 0.8 (new 'sat' option in build_vk_p07.py). Voice unchanged.
+- Final /home/claude/work/p07/P07_kolam_final_v10_9x16.mp4, 20.25 s, answer heard ~11.38 s. check.py --short PASS (-13.9 LUFS, TP -1.3) → check_final_v10.json. Review: p07_v10_contact_sheet.jpg, p07_v10_first3s.jpg, p07_v10_reveal.jpg. plan_vk.json = v10 final (v9 kept as plan_vk_v9_animatic.json).
+- Next: separate 3-agent episode check (max 1 paid re-check), then host + OK-to-post card. Not hosted.

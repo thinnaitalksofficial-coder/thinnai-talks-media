@@ -1,7 +1,7 @@
 {
  "dur": 20.25,
  "xf": 0.0,
- "out": "P07_kolam_animatic_v9_9x16.mp4",
+ "out": "P07_kolam_final_v10_9x16.mp4",
  "amb": 0.004,
  "birds": true,
  "no_fade_in": true,
@@ -34,38 +34,12 @@
  "shots": [
   {
    "t0": 0.0,
-   "t1": 0.8,
-   "img": "p_myst2.png",
-   "from": [
-    0.45,
-    0.54,
-    1.35
-   ],
-   "to": [
-    0.45,
-    0.58,
-    1.05
-   ],
-   "cut": true,
-   "note": "1a hook: clap jolt, zoom out + shake; KEY MOTION 1 planned",
-   "shake": 7
-  },
-  {
-   "t0": 0.8,
    "t1": 1.5,
-   "img": "p_myst2.png",
-   "from": [
-    0.45,
-    0.6,
-    1.05
-   ],
-   "to": [
-    0.44,
-    0.61,
-    1.12
-   ],
+   "clip": "c1a.mp4",
+   "ss": 0.2,
+   "vol": 0.0,
    "cut": true,
-   "note": "1b slow push"
+   "note": "1a OpenArt Kling 3.0 clip (K1rhqdpqHzKNY35TqmJT) 0.2–1.7 s: Paati claps (hands meet ~0.62 s), hands held"
   },
   {
    "t0": 1.5,
@@ -99,7 +73,8 @@
     1.2
    ],
    "cut": true,
-   "note": "1d whisper still; 0.3 s pause after s1 before பனி"
+   "note": "1d whisper still; 0.3 s pause after s1 before பனி",
+   "sat": 0.8
   },
   {
    "t0": 5.2,
@@ -156,20 +131,12 @@
   {
    "t0": 11.26,
    "t1": 12.0,
-   "img": "reveal.png",
-   "from": [
-    0.5,
-    0.22,
-    1.7
-   ],
-   "to": [
-    0.5,
-    0.62,
-    1.05
-   ],
    "cut": true,
-   "note": "5 REVEAL tilt-down to the large white kolam; KEY MOTION 2",
-   "flash": 11.31
+   "note": "5 OpenArt clip (bhIJrkP7ZRibCu7WTdhq) 1.0–1.74 s: tilt-down, kids grin, large white kolam",
+   "flash": 11.31,
+   "clip": "c5.mp4",
+   "ss": 1.0,
+   "vol": 0.0
   },
   {
    "t0": 12.0,
@@ -208,19 +175,11 @@
   {
    "t0": 14.15,
    "t1": 16.35,
-   "img": "p_laugh.png",
-   "from": [
-    0.5,
-    0.42,
-    1.0
-   ],
-   "to": [
-    0.5,
-    0.36,
-    1.2
-   ],
    "cut": true,
-   "note": "6c Paati laughing; KEY MOTION 3 planned"
+   "note": "6c OpenArt clip (ysBom1PUW1xtlaiM10Kh) 0.5–2.7 s: Paati laughs, hand on chest",
+   "clip": "c6c.mp4",
+   "ss": 0.5,
+   "vol": 0.0
   },
   {
    "t0": 16.35,
@@ -292,6 +251,14 @@
   },
   {
    "t0": 11.31,
+   "t1": 12.0,
+   "text": "பதில்: கோலம்!",
+   "pos": "mid",
+   "size": 90,
+   "bold": 3
+  },
+  {
+   "t0": 12.0,
    "t1": 12.55,
    "text": "பதில்: கோலம்!",
    "pos": "top",
@@ -324,7 +291,7 @@
  "voice": [
   {
    "id": "clap",
-   "t": 0.0,
+   "t": 0.62,
    "vol": 0.8
   },
   {
@@ -397,5 +364,19 @@
   }
  ],
  "flash_amp": 0.35,
- "flash_dur": 0.083
+ "flash_dur": 0.083,
+ "motion_clips_made": {
+  "date": "2026-12-20",
+  "tool": "OpenArt Kling 3.0 image2video std 4 s, no sound, one batch of 3",
+  "credits_each": 100,
+  "credits_total": 300,
+  "balance_before": 11209,
+  "clips": {
+   "c1a.mp4": "K1rhqdpqHzKNY35TqmJT",
+   "c5.mp4": "bhIJrkP7ZRibCu7WTdhq",
+   "c6c.mp4": "ysBom1PUW1xtlaiM10Kh"
+  },
+  "note": "5 s now costs 125 credits (375 for 3, over the 339 cap), so 4 s clips were used; the cut needs at most 2.2 s per clip",
+  "balance_after": 10909
+ }
 }

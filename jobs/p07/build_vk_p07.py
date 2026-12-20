@@ -87,6 +87,8 @@ def shot_frame(s, t):
             if 0 <= t - hp < 0.5: amp *= 1 + 0.6 * (1 - (t - hp) / 0.5)
         yy, xx = np.ogrid[:H, :W]; m = np.exp(-((xx - gx) ** 2 + (yy - gy) ** 2) / (2 * r * r)).astype(np.float32)[:, :, None] * min(1.0, amp)
         fr = np.clip(fr.astype(np.float32) + m * np.float32([170, 235, 255]), 0, 255).astype(np.uint8)
+    if s.get('sat') is not None:  # 20 Dec v10: tone down saturation of one shot (0..1)
+        hsv = cv2.cvtColor(fr, cv2.COLOR_BGR2HSV).astype(np.float32); hsv[:, :, 1] *= s['sat']; fr = cv2.cvtColor(hsv.astype(np.uint8), cv2.COLOR_HSV2BGR)
     _fd, _fa = P.get('flash_dur', 0.25), P.get('flash_amp', 0.9)  # 20 Dec: gentler flash option (gate 2: <=35%, 2 frames)
     if s.get('flash') is not None and 0 <= t - s['flash'] < _fd:
         k = 1 - (t - s['flash']) / _fd; fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), _fa * k, 0)
