@@ -61,3 +61,10 @@ Kolam look (lock for shots 5–7): white rice-flour dot kolam (புள்ள�
 - s7 கவின்: உங்க குட்டீஸ் என்ன சொன்னாங்க? பனியா, வேற ஏதாவதா?
 
 Voice round 1 (voice-p07-43): s1 5.18 s and s3 3.07 s too long (answer would land ~10.8 s, total ~22.6 s), s7 3.4 s, and "கோலம்!" was cut off at the end by the TTS. Round 2 text: "…" pauses → commas in s1/s3 (pauses are added in the edit instead), s5 = "கோலம்தான்!" (final ம் no longer last), s7 drops "வீட்டுக்" (spoken = on screen).
+
+## v8 (20 Dec fix round, after gate 2 7.53)
+- s3 பாட்டி: எல்லாரும் என்னைத் தாண்டிப் போவாங்க, புள்ளிதான் என் விதை!  (வாசல் dropped: it gave kolam away)
+- s6a மலர் (tiptoe, shocked): ஐயோ! நான் தினமும் மிதிக்கிறேனே!
+- s7 கவின்: உங்க குட்டீஸ் எவ்ளோ சீக்கிரம் சொன்னாங்க?  (same text on screen)
+- s1, s2, s5, s6b unchanged (voice-p07-44). Spell check PASS (separate checker, 20 Dec).
+- Thinking beat ≥ 2 s; answer heard ~10.5 s.

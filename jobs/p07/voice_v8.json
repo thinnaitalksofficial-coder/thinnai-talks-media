@@ -1,0 +1,66 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.3,
+ "voices": {
+  "paati": {
+   "speaker": "aditi_en_stories",
+   "model": "bulbul:v4-flash",
+   "pace": 1.0
+  },
+  "kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  },
+  "malar": {
+   "speaker": "kavya",
+   "pace": 1.05
+  }
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "who": "paati",
+   "text": "தினமும் காலையில பிறப்பேன், கால் பட்டா அழிஞ்சிடுவேன், நான் யாரு?",
+   "mood": "mystery"
+  },
+  {
+   "id": "s2",
+   "who": "malar",
+   "text": "பனி!",
+   "mood": "excited"
+  },
+  {
+   "id": "s3",
+   "who": "paati",
+   "text": "எல்லாரும் என்னைத் தாண்டிப் போவாங்க, புள்ளிதான் என் விதை!",
+   "mood": "teasing"
+  },
+  {
+   "id": "s5",
+   "who": "kavin",
+   "text": "கோலம்தான்!",
+   "mood": "excited"
+  },
+  {
+   "id": "s6a",
+   "who": "malar",
+   "text": "ஐயோ! நான் தினமும் மிதிக்கிறேனே!",
+   "mood": "surprised"
+  },
+  {
+   "id": "s6b",
+   "who": "paati",
+   "text": "அப்போ நாளைக்குக் கோலம் நீயே போடு!",
+   "mood": "happy"
+  },
+  {
+   "id": "s7",
+   "who": "kavin",
+   "text": "உங்க குட்டீஸ் எவ்ளோ சீக்கிரம் சொன்னாங்க?",
+   "mood": "excited"
+  }
+ ]
+}
