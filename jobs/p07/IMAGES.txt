@@ -29,3 +29,10 @@ kavin_wave.png   design DAHePL-e9ss  media MAHePPCBwYg  shot 7: Kavin waves, whi
 Unchanged (re-exported): p_tease (DAHd9B6ha_Q), kids_think (DAHd9JI08bk), p_laugh (DAHd9EM4opA). p_myst (DAHd9DiAxGY) no longer used.
 Checked by eye: no lamp/flame/stove, no words or letters, no watermark/brand, no water or road; same clothes in every shot; bindi on Malar in both her shots.
 Sound: jobs/p07/sfx_p07.py (clap, pop, tick, ting, pad; code-made, no AI music).
+
+20 Dec v9 (after gate 2 on v8: continuity FAIL). Look ref for the kolam = kolam_top.png (media MAHePEamv4E). Local: /home/claude/work/p07/img/ (v8 copies kept as *_v8.png)
+reveal.png       design DAHeQQdmvBU  media MAHeQaQNSvE  shot 5: LARGER white dotted kolam, same design as the close-up; Kavin pale sky-blue shirt, age 9; Malar pink top + bindi
+malar_tiptoe.png design DAHeQdIrzX4  media MAHeQUFcikA  shot 6b: same pose; kolam edge at her feet = same design
+kavin_wave.png   design DAHeQTYkou4  media MAHeQaTwZtw  shot 7: Kavin pale sky-blue shirt, age 9; same kolam edge
+kids_think.png   design DAHeQRkPTiU  media MAHeQZu1jYE  shot 4: Kavin pale sky-blue, Malar pink top (as shot 2) + visible red bindi; NO kolam in frame
+Known gap: p_secret.png (whisper still, 2.9–5.2 s) still shows Kavin from behind in a brighter blue shirt.

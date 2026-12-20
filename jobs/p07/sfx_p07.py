@@ -27,3 +27,8 @@ x = t(3.0); env = np.minimum(1, x / 0.8) * np.minimum(1, (3.0 - x) / 0.8)
 pad = sum(np.sin(2 * np.pi * f * x + 0.3 * np.sin(2 * np.pi * 0.25 * x)) for f in [220, 277.2, 329.6, 440])
 save('pad', 0.06 * pad * env)
 print('sfx ->', out)
+# riser (20 Dec v9): soft rising whoosh for the 2 s thinking beat
+x = t(2.0); f = 180 + 520 * (x / 2.0) ** 2
+ris = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.5 + 0.5 * np.convolve(rng.standard_normal(len(x)), np.ones(40) / 40, 'same')
+save('riser', 0.18 * ris * (x / 2.0) ** 1.5 * np.minimum(1, (2.0 - x) / 0.05))
+print('riser added')

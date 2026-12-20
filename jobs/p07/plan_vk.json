@@ -1,12 +1,12 @@
 {
  "dur": 20.25,
  "xf": 0.0,
- "out": "P07_kolam_animatic_v8_9x16.mp4",
+ "out": "P07_kolam_animatic_v9_9x16.mp4",
  "amb": 0.004,
  "birds": true,
  "no_fade_in": true,
  "voice_release": "voice-p07-44 (s1,s2,s5,s6b) + voice-p07fix20-46 (s3 atempo 1.08, s6a, s7)",
- "answer_heard_s": 11.12,
+ "answer_heard_s": 11.38,
  "motion_clips_planned": [
   {
    "shot": "1a (0.0-0.8)",
@@ -16,7 +16,7 @@
    "credits": 113
   },
   {
-   "shot": "5 (11.0-11.75)",
+   "shot": "5 (11.26-12.0)",
    "img": "reveal.png",
    "prompt": "Boy on the thinnai shouts with joy and points down; slow camera tilt down to the white dotted kolam in front of the steps. No letters in the kolam.",
    "tool": "OpenArt Kling 3.0 std 5 s",
@@ -38,21 +38,21 @@
    "img": "p_myst2.png",
    "from": [
     0.45,
-    0.62,
+    0.54,
     1.35
    ],
    "to": [
     0.45,
-    0.6,
+    0.58,
     1.05
    ],
    "cut": true,
-   "note": "1a hook: clap jolt, fast zoom out + shake (Paati low, caption above); KEY MOTION 1 planned",
+   "note": "1a hook: clap jolt, zoom out + shake; KEY MOTION 1 planned",
    "shake": 7
   },
   {
    "t0": 0.8,
-   "t1": 2.9,
+   "t1": 1.5,
    "img": "p_myst2.png",
    "from": [
     0.45,
@@ -60,16 +60,33 @@
     1.05
    ],
    "to": [
-    0.4,
-    0.62,
-    1.25
+    0.44,
+    0.61,
+    1.12
    ],
    "cut": true,
-   "note": "1b slow push on the grin, face below the caption"
+   "note": "1b slow push"
+  },
+  {
+   "t0": 1.5,
+   "t1": 2.9,
+   "img": "p_myst2.png",
+   "from": [
+    0.42,
+    0.48,
+    1.45
+   ],
+   "to": [
+    0.41,
+    0.47,
+    1.6
+   ],
+   "cut": true,
+   "note": "1c v9 punch-in on Paati at 1.5 s (cut to tighter face)"
   },
   {
    "t0": 2.9,
-   "t1": 4.96,
+   "t1": 5.2,
    "img": "p_secret.png",
    "from": [
     0.5,
@@ -82,11 +99,11 @@
     1.2
    ],
    "cut": true,
-   "note": "1c NEW: Paati whispers, kids lean in (splits the 4 s hold)"
+   "note": "1d whisper still; 0.3 s pause after s1 before பனி"
   },
   {
-   "t0": 4.96,
-   "t1": 5.55,
+   "t0": 5.2,
+   "t1": 5.8,
    "img": "malar_up.png",
    "from": [
     0.6,
@@ -99,12 +116,12 @@
     1.3
    ],
    "cut": true,
-   "note": "2 Malar (bindi) hand up: பனி!",
+   "note": "2 Malar (bindi): பனி!",
    "shake": 3
   },
   {
-   "t0": 5.55,
-   "t1": 9.0,
+   "t0": 5.8,
+   "t1": 9.26,
    "img": "p_tease.png",
    "from": [
     0.5,
@@ -117,11 +134,11 @@
     1.3
    ],
    "cut": true,
-   "note": "3 Paati teasing, new clue 2 (no வாசல்)"
+   "note": "3 clue 2"
   },
   {
-   "t0": 9.0,
-   "t1": 11.0,
+   "t0": 9.26,
+   "t1": 11.26,
    "img": "kids_think.png",
    "from": [
     0.5,
@@ -134,11 +151,11 @@
     1.35
    ],
    "cut": true,
-   "note": "4 thinking beat 2.0 s, 4 ticks"
+   "note": "4 thinking 2.0 s, louder ticks + riser; no kolam"
   },
   {
-   "t0": 11.0,
-   "t1": 11.75,
+   "t0": 11.26,
+   "t1": 12.0,
    "img": "reveal.png",
    "from": [
     0.5,
@@ -147,16 +164,16 @@
    ],
    "to": [
     0.5,
-    0.66,
-    1.1
+    0.62,
+    1.05
    ],
    "cut": true,
-   "note": "5 REVEAL tilt-down; KEY MOTION 2; gentle flash",
-   "flash": 11.05
+   "note": "5 REVEAL tilt-down to the large white kolam; KEY MOTION 2",
+   "flash": 11.31
   },
   {
-   "t0": 11.75,
-   "t1": 12.6,
+   "t0": 12.0,
+   "t1": 12.55,
    "img": "kolam_top.png",
    "from": [
     0.5,
@@ -166,13 +183,13 @@
    "to": [
     0.5,
     0.45,
-    1.15
+    1.12
    ],
    "cut": true,
-   "note": "6a NEW white dotted kolam, clear dots"
+   "note": "6a close-up (trimmed 0.3 s)"
   },
   {
-   "t0": 12.6,
+   "t0": 12.55,
    "t1": 14.15,
    "img": "malar_tiptoe.png",
    "from": [
@@ -186,7 +203,7 @@
     1.12
    ],
    "cut": true,
-   "note": "6b NEW Malar tiptoe (bindi): ஐயோ! நான் தினமும் மிதிக்கிறேனே!"
+   "note": "6b Malar tiptoe, same kolam at her feet"
   },
   {
    "t0": 14.15,
@@ -237,52 +254,52 @@
     1.08
    ],
    "cut": true,
-   "note": "8 loop to 1b"
+   "note": "8 loop"
   }
  ],
  "texts": [
   {
    "t0": 0,
-   "t1": 4.96,
+   "t1": 5.2,
    "text": "தினமும் காலையில\nபிறப்பேன்… கால் பட்டா\nஅழிஞ்சிடுவேன்!\nநான் யாரு?",
    "pos": "top",
    "size": 72,
    "bold": 2
   },
   {
-   "t0": 4.98,
-   "t1": 5.55,
+   "t0": 5.24,
+   "t1": 5.8,
    "text": "பனி!",
    "pos": "low",
    "size": 96,
    "bold": 3
   },
   {
-   "t0": 5.55,
-   "t1": 9.0,
+   "t0": 5.8,
+   "t1": 9.26,
    "text": "எல்லாரும் என்னைத்\nதாண்டிப் போவாங்க…\nபுள்ளிதான் என் விதை!",
    "pos": "top",
    "size": 70,
    "bold": 2
   },
   {
-   "t0": 9.0,
-   "t1": 11.0,
+   "t0": 9.26,
+   "t1": 11.26,
    "text": "யோசிங்க!",
    "pos": "top",
    "size": 96,
    "bold": 3
   },
   {
-   "t0": 11.05,
-   "t1": 12.6,
+   "t0": 11.31,
+   "t1": 12.55,
    "text": "பதில்: கோலம்!",
    "pos": "top",
    "size": 90,
    "bold": 3
   },
   {
-   "t0": 12.6,
+   "t0": 12.55,
    "t1": 14.1,
    "text": "ஐயோ! நான் தினமும்\nமிதிக்கிறேனே!",
    "pos": "low",
@@ -316,49 +333,54 @@
   },
   {
    "id": "pop",
-   "t": 4.96,
+   "t": 5.2,
    "vol": 0.5
   },
   {
    "id": "s2",
-   "t": 4.98
+   "t": 5.24
   },
   {
    "id": "s3",
-   "t": 5.55
+   "t": 5.81
+  },
+  {
+   "id": "riser",
+   "t": 9.26,
+   "vol": 1.0
   },
   {
    "id": "tick",
-   "t": 9.05,
-   "vol": 0.9
+   "t": 9.3,
+   "vol": 1.25
   },
   {
    "id": "tick",
-   "t": 9.55,
-   "vol": 0.9
+   "t": 9.8,
+   "vol": 1.25
   },
   {
    "id": "tick",
-   "t": 10.05,
-   "vol": 0.9
+   "t": 10.3,
+   "vol": 1.25
   },
   {
    "id": "tick",
-   "t": 10.55,
-   "vol": 0.9
+   "t": 10.8,
+   "vol": 1.25
   },
   {
    "id": "s5",
-   "t": 11.0
+   "t": 11.26
   },
   {
    "id": "ting",
-   "t": 11.12,
+   "t": 11.38,
    "vol": 0.6
   },
   {
    "id": "s6a",
-   "t": 12.6
+   "t": 12.55
   },
   {
    "id": "s6b",

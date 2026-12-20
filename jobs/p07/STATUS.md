@@ -51,3 +51,12 @@ STOPPED: freshness judge rates "32 guards = tongue" as the most guessable riddle
 - Freshness 7.4: புள்ளி still easy for adults; Malar's பனி needs a 0.3 s pause + glance at the ground; CTA suggestion "உங்க குட்டீஸ் என்ன சொன்னாங்க, எவ்ளோ சீக்கிரம்?" (new voice + spell check if used).
 - Safety PASS. Continuity FAIL: kolam differs in 11.06 s reveal / 13.4 s tiptoe / 17.5 s CTA vs the 11.5–12.2 s top-down → regenerate from the top-down kolam as reference, reveal kolam larger; Kavin's shirt cobalt (not sky-blue) at 10.0/11/17.5 s and CTA face too young; Malar's top colour drifts at 10.0 s, bindi faint. Craft 7.7.
 - Next: regenerate those 4 stills + timing tweaks (free) → continuity re-check → 3 clips (1a clap, 5 tilt-down reveal, 6c laugh ≈339 credits) → final build → episode check.
+
+## 20 Dec v9 — continuity + timing fix (after gate 2 on v8: hook 8.1 · freshness 7.4 · craft 7.7 = 7.73, safety PASS, continuity FAIL)
+- 4 Canva stills redone with the close-up kolam as look ref (IMAGES.txt "20 Dec v9"): reveal (kolam larger, same design), Malar tiptoe edge, Kavin CTA edge, kids thinking (no kolam). Kavin pale sky-blue shirt + age 9 in thinking/reveal/CTA; Malar pink top + red bindi in the thinking still. Paati's jhumkas show in shot 1.
+- Timing (voice lines unchanged): 0.3 s pause after s1 before "பனி!" (s2 at 5.24 s; no glance-down still available, the whisper still holds); punch-in on Paati at 1.5 s (tight face, kept under the caption); thinking 9.26–11.26 with louder ticks (x1.25) + new code-made riser (sfx_p07.py); close-up trimmed 0.85 → 0.55 s; hook shot 1a re-framed so the caption never covers her face.
+- Answer "கோலம்தான்" heard ~11.38 s. Total 20.25 s.
+- No kolam before 11.26 s: checked frames every 0.5 s from 0.0 to 11.0 s plus 11.2 and 11.25 (/home/claude/work/p07/p07_v9_prekolam_check.jpg); the first kolam frame is the reveal at 11.26.
+- Build /home/claude/work/p07/P07_kolam_animatic_v9_9x16.mp4; check.py --short PASS (-13.9 LUFS, TP -1.0) → check_animatic_v9.json. Review: p07_v9_contact_sheet.jpg, p07_v9_first3s.jpg. plan_vk.json = v9 (v8 kept as plan_vk_v8_animatic.json).
+- Known gap: whisper still (2.9–5.2 s) Kavin's shirt from behind is a brighter blue.
+- 0 OpenArt credits. Next: gate 2 again on v9.
