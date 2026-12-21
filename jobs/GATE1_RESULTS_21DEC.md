@@ -1,0 +1,25 @@
+# 21 Dec daily run — check results (separate light-model judges)
+
+## Spell check (1 separate agent): all 11 PASS
+valu05, y4e03, kural03 (kural 423 text exact, "குறள் எண் 423" on screen), y1e03, y4e04, valu06, p09, p10, malar02, y3e02 v3 (m2–m4), malar01 m4b. Optional: kural03 l5 TTS respelling "காண்பது அறிவு" only if STT misreads; p09 "சுர்ர்ர்னு" → "சுர்ர்னு" if garbled.
+
+## Gate 1 (script + shot list): A hook/pacing · B freshness · C safety/craft — pass = each ≥ 8.0
+| script | A | B | C | result | must-fix |
+|---|---|---|---|---|---|
+| valu05 | 7.8 | 7.4 | 8.2 | FAIL | single ting ~6.5 s (not 4.4); 2nd wrong suspect / family blame chain; one-line reversal after reveal; merge s8–s9, end ~17 s; light the under-cot gap |
+| y4e03 | 7.3 | 7.2 | 7.6 | FAIL | ring hidden in hook (show only at 6.8 s close-up); calf first walks to wrong cow; cut s5–s6 to ~4 s; end question tied to story; split shot 1 |
+| kural03 | 7.0 | 8.3 | 8.1 | FAIL | kural card 12 s → 3–4 s (line by line), total ~15 s; hook = pure question, no kural chip in hook; family code-word line |
+| y1e03 | 7.6 | 7.8 | 8.2 | FAIL | wrong guess in s2; slow "இ…ர…ட்…டை" beat; cut s5, end ~17 s on Sundaram's line; no bicycle-on-road frame |
+| y4e04 | 7.5 | 7.8 | 7.8 | FAIL | no anklets visible in hook, open on the jal/kining sound clash; Rasathi motive; end 13–16 s |
+| valu06 | 7.8 | 8.1 | 8.3 | FAIL | reveal by ~6.5 s (cut s4, shorten s3); hide what Valu pulls from the bin in hook; merge s8–s9; Kavin punchline |
+| p09 | 7.6 | 7.7 | 8.3 | FAIL | answer by ~8 s; hold sizzle back to clue 2; end question on the moon joke; moon match in code |
+| p10 | 7.2 | 7.6 | 8.1 | FAIL | riddle text on frame 1 (drop rules text); answer by ~8 s; clear slipper-swap shot + Malar line |
+| malar02 | 7.9 | 8.3 | 7.9 | FAIL | no feather in frame 1; cut s6–s7, end ~17 s; simple mirrored-silhouette reflection |
+| y3e02 v3 | 6.9 | 7.9 | 7.8 | FAIL | question hook ("ரெண்டு ஹார்ன் அம்மாவுக்கு… மூணாவது யாருக்கு?"); finger-count beat on horns 1–2; cut s5–s7 to ~3 s, end ~14 s |
+Batch pattern: clue visible in the hook frame (y4e03, y4e04, malar02) and 6–12 s still tails after the twist in almost all — trim to ~15–17 s.
+
+## Riddle #4 v11 — final episode re-check (LAST allowed): 7.8 / 7.8 / 8.2 = 7.93 — NOT PASSED, safety PASS
+Hook: 2.9–10.2 s mostly stills, answer 10.3 s. Freshness: same riddle shape as #1–#3, kolam guessable, end question gets one-word answers. Craft: Kavin shirt saturation differs (2.9–10.2 vs 15.55–18.2), top-down kolam ≠ kolam under Malar's feet. No more re-checks allowed → Sriram's card. v11 on the dashboard: /_blob/f65c4a633afaa0209870b3a4fc385c8a.
+
+## Postman E02 (y1e02) gate 2 on the free animatic: 7.7 / 7.6 / 7.7 = 7.67 — above 7.5 (no forced rewrite) but under 8.0; safety PASS, continuity marginal
+Held before paid clips (past animatics at 7.7–8.2 ended 7.2–7.8 after clips). Free fixes first: Sundaram face/cap in s5 + s6 to match the sheet, Kandasamy forearm tone (s5) and shawl border (s4), hard cuts instead of ghosting dissolves (~3.5, 11.3, 15.6, 18.5 s), split the 4.3 s s4 close-up (face → hand leaving the door), new angle instead of the s1 palm crop at 6.2–8.0, CTA hold ~2 s, bigger hook caption; story: one specific memory detail in the letter (e.g. childhood nickname) so the tear is earned. Then gate 2 again.
