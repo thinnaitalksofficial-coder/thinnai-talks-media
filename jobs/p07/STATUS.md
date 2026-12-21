@@ -86,3 +86,6 @@ STOPPED: freshness judge rates "32 guards = tongue" as the most guessable riddle
 - No kolam before the reveal: frames every 0.5 s 0–10.0 + 10.15 checked (p07_v11_prekolam_check.jpg); first kolam frame = reveal clip at 10.21 s.
 - Build /home/claude/work/p07/P07_kolam_v11_9x16.mp4 (19.42 s), check.py --short PASS (-13.7 LUFS, TP -1.4) → check_final_v11.json. Review: p07_v11_contact_sheet.jpg (every 1 s), p07_v11_first3s.jpg. plan_vk.json = v11 (v10 kept as plan_vk_v10_final.json). Brief: EPISODE_CHECK_BRIEF_v11.md.
 - Next: episode re-check (LAST allowed) by 3 separate judges — requested from the parent (this agent has no Agent tool). No re-cut after it.
+
+## 21 Dec — v11 rebuilt in a fresh container (daily run), 0 credits
+- Same inputs as the v11 section (Canva re-exports, voice-p07-44 + voice-p07fix20-46 with s3 atempo 1.12, the 3 OpenArt clips downloaded only). Build needs TT_FONT=tools/reel_engine/fonts/NotoSansTamil.ttf. /home/claude/work/p07/P07_kolam_v11_9x16.mp4, 19.42 s, check.py --short PASS (identical to check_final_v11.json). Review images regenerated at the brief paths.

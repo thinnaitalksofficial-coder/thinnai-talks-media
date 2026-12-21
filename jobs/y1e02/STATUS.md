@@ -13,3 +13,6 @@ GATE 1 (14 Dec): 8.3 / 8.6 / 8.2 = 8.37 PASS. Must-do: (1) make a Kandasamy refe
 - Timeline: s1 0–3.75 (thud jolt + fast push on palm) · s2 3.75–6.2 (2.45 s) · reaction crop of s1 on Kandasamy 6.2–8.0 · s3 8.0–11.5 (apology heard ~8.2 s) · s4 11.5–15.8 · s5 15.8–18.6 (2.8 s) · s6 18.6–21.625 CTA.
 - Animatic /home/claude/work/y1e02/Y1_E02_animatic_9x16.mp4, 21.6 s; check.py --short PASS (-14.7 LUFS, TP -1.4) → check_animatic.json. Review: y1e02_contact_sheet.jpg, y1e02_first3s.jpg. 0 OpenArt credits.
 - Next: GATE 2 (brief GATE2_BRIEF.md).
+
+## 21 Dec — rebuilt in a fresh container (daily run), 0 credits
+- Stills re-exported from Canva (IMAGES.txt), letter writing softened again with jobs/y1e02/blur_letters.py (now in git; originals in img/orig), voice voice-y1e02-37, sfx_y1e02.py. Animatic /home/claude/work/y1e02/Y1_E02_animatic_9x16.mp4, 21.625 s, check.py --short PASS (same numbers as check_animatic.json). Sheets refreshed. Ready for gate 2.
