@@ -16,6 +16,7 @@ N = int(round(P['dur'] * FPS))
 
 def ease(k): return k * k * (3 - 2 * k)
 
+HC = P.get('cap_style') == 'hc'  # 20 Dec v11: high-contrast caption box (near-black, gold border, white text with dark stroke)
 def placard(text, size, pos, bold=0):
     f = ImageFont.truetype(FONT, size, layout_engine=ImageFont.Layout.RAQM)
     lines = text.split('\n'); maxw = int(W * 0.86)
@@ -26,14 +27,16 @@ def placard(text, size, pos, bold=0):
         size -= 4; f = ImageFont.truetype(FONT, size, layout_engine=ImageFont.Layout.RAQM)
     lh = int(size * 1.45); bw = tw + 70; bh = lh * len(lines) + 40
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    y0 = {'top': int(H * 0.08), 'mid': int(H * 0.40), 'cap': int(H * 0.60), 'low': int(H * 0.70), 'end': int(H * 0.80)}[pos]
+    y0 = int(H * pos) if isinstance(pos, (int, float)) else {'top': int(H * 0.08), 'mid': int(H * 0.40), 'cap': int(H * 0.60), 'low': int(H * 0.70), 'end': int(H * 0.80)}[pos]
     x0 = (W - bw) // 2
-    d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], 28, fill=(32, 20, 12, 200), outline=(232, 190, 110, 230), width=3)
+    if HC: d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], 30, fill=(10, 8, 6, 232), outline=(255, 205, 70, 255), width=6)
+    else: d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], 28, fill=(32, 20, 12, 200), outline=(232, 190, 110, 230), width=3)
     for i, l in enumerate(lines):
         b = f.getbbox(l); x = (W - (b[2] - b[0])) // 2 - b[0]
         y = y0 + 20 + i * lh + (lh - size) // 2 - b[1] // 2
         d.text((x + 2, y + 3), l, font=f, fill=(0, 0, 0, 160))
-        d.text((x, y), l, font=f, fill=(255, 246, 228, 255), stroke_width=bold, stroke_fill=(255, 246, 228, 255))
+        if HC: d.text((x, y), l, font=f, fill=(255, 255, 255, 255), stroke_width=bold + 1, stroke_fill=(255, 255, 255, 255))
+        else: d.text((x, y), l, font=f, fill=(255, 246, 228, 255), stroke_width=bold, stroke_fill=(255, 246, 228, 255))
     a = np.array(im); rgb = cv2.cvtColor(a[:, :, :3], cv2.COLOR_RGB2BGR); al = a[:, :, 3:4].astype(np.float32) / 255
     return rgb, al
 
@@ -128,7 +131,7 @@ for n in range(N):
         fr = fr * (1 - lay) + 235 * lay
     for t0, t1, rgb, al in texts:
         if t0 <= t < t1:
-            o = min(1, (t - t0) / 0.2 if (t0 > 0 and not P.get('no_fade_in')) else 1, (t1 - t) / 0.2 if t1 < P['dur'] else 1); a = al * o
+            o = min(1, (t - t0) / 0.2 if (t0 > 0 and not P.get('no_fade_in')) else 1, (t1 - t) / 0.2 if (t1 < P['dur'] and not P.get('no_fade_out')) else 1); a = al * o
             fr = fr * (1 - a) + rgb * a
     enc.stdin.write(np.clip(fr, 0, 255).astype(np.uint8).tobytes())
 enc.stdin.close(); enc.wait()

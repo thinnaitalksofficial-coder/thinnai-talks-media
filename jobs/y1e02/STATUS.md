@@ -16,3 +16,9 @@ GATE 1 (14 Dec): 8.3 / 8.6 / 8.2 = 8.37 PASS. Must-do: (1) make a Kandasamy refe
 
 ## 21 Dec — rebuilt in a fresh container (daily run), 0 credits
 - Stills re-exported from Canva (IMAGES.txt), letter writing softened again with jobs/y1e02/blur_letters.py (now in git; originals in img/orig), voice voice-y1e02-37, sfx_y1e02.py. Animatic /home/claude/work/y1e02/Y1_E02_animatic_9x16.mp4, 21.625 s, check.py --short PASS (same numbers as check_animatic.json). Sheets refreshed. Ready for gate 2.
+
+## 21 Dec follow-up — v2 animatic (free fixes after gate 2 v1 7.67)
+- 5 new Canva stills (media in IMAGES.txt v2 block): s4 (shawl stripe), s4b hand leaving the door, s5 + s6 Sundaram per sheet, s2b letter close-up; fix_v2_stills.py re-tones the s5 forearms and builds s2b (crop + blur).
+- Builder: high-contrast captions (cap_style hc) + 'no_fade_out' (hard caption cuts). Plan v2 in plan_vk.json (v1 = plan_vk_v1_animatic.json).
+- /home/claude/work/y1e02/Y1_E02_animatic_v2_9x16.mp4, 20.875 s, check.py --short PASS (check_animatic_v2.json). Review: y1e02_v2_contact_sheet.jpg, y1e02_v2_first3s.jpg. 0 credits.
+- Story fix NOT done (needs a voice change): judges asked for one specific memory detail in the brother's letter. Next: gate 2 on v2.

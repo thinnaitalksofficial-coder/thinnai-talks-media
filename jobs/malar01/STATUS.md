@@ -13,3 +13,9 @@ GATE 1 (14 Dec): 8.1 / 8.2 / 8.6 = 8.30 PASS. Must-do: (1) shot 6 ≤ 3.5 s (rab
 - Engine jobs/malar01/build_vk_malar01.py (copy of p07 + "flicker" box option + skips a missing voice file). plan_vk.json timeline (25.5 s): s1 0–2.5 hook (shadow flicker) · s2 2.5 · s3 4.65 (clue) · s4 reveal 8.85 ("பேய் = துடைப்பம்!", m4 speech ~8.9 s) · 4b comfort 12.75 · 5a 14.55 · 5b 17.65 · s6 rabbit 19.85–23.0 (3.15 s ≤ 3.5, must-do 1) · end card 23.0–25.5 Paati laughing + CTA (m7 Paati over s6, ends 23.0).
 - Preliminary animatic /home/claude/work/malar01/ep/MALAR_E01_animatic_v1_9x16.mp4 (m4b slot silent → check.py fails only on "silence > 1.5 s at 12.7 s", as expected). Contact sheet /home/claude/work/malar01/malar01_v1_contact_sheet.jpg. Fix after sheet: hook caption moved low (was covering the shadow), end-card crop lifted.
 - NEXT: (a) separate spell check of m4b → (b) push voice.json, dispatch sarvam_voice.yml batch=malar01 (re-voices all 8 lines; place by timings) → (c) rebuild, check.py --short → (d) gate 2 (3 judges + continuity). 0 OpenArt credits spent.
+
+## 21 Dec follow-up — voice + full animatic
+- m4b separate spell check PASS (21 Dec). sarvam_voice.yml batch=malar01 → release voice-malar01-48 (all 8 lines re-voiced; m4b 3.08 s with 0.27 s lead-in).
+- Re-timed for m4b: shot 4b 12.3–15.05, later lines +0.55 s, total 26.0 s (plan v1 kept as plan_vk_v1_prelim.json). Builder now has the high-contrast caption box (cap_style hc) + hard caption cuts (no_fade_out).
+- 6 Canva stills re-exported (IMAGES.txt designs). /home/claude/work/malar01/MALAR_E01_animatic_9x16.mp4, 26.0 s, check.py --short PASS (check_animatic.json, -14.3 LUFS, TP -1.2). Review: malar01_contact_sheet.jpg, malar01_first3s.jpg. 0 credits.
+- Next: gate 2 (GATE2_BRIEF.md: 3 judges + continuity), then the planned 3 clips (~300–375 credits) only if it passes.

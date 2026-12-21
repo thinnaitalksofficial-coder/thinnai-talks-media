@@ -1,0 +1,306 @@
+{
+ "dur": 25.5,
+ "xf": 0.0,
+ "fps": 24,
+ "out": "MALAR_E01_animatic_v1_9x16.mp4",
+ "amb": 0.003,
+ "birds": false,
+ "no_fade_in": true,
+ "voice_release": "voice-malar01-40 (m1-m7); m4b comfort line pending (spell check, then sarvam_voice batch=malar01)",
+ "reveal_heard_s": 9.0,
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 2.5,
+   "img": "s1.png",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.52,
+    0.42,
+    1.12
+   ],
+   "cut": true,
+   "flicker": {
+    "box": [
+     0.26,
+     0.04,
+     0.94,
+     0.52
+    ],
+    "amp": 0.12,
+    "hz": 6
+   },
+   "note": "1 hook: spiky shadow, Kavin scared (MOTION: shadow flicker)"
+  },
+  {
+   "t0": 2.5,
+   "t1": 4.65,
+   "img": "s2.png",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.46,
+    0.42,
+    1.18
+   ],
+   "cut": true,
+   "note": "2 Malar in doorway"
+  },
+  {
+   "t0": 4.65,
+   "t1": 8.85,
+   "img": "s3.png",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.68,
+    0.33,
+    1.6
+   ],
+   "cut": true,
+   "note": "3 window, star lantern across the lane"
+  },
+  {
+   "t0": 8.85,
+   "t1": 12.75,
+   "img": "s4.png",
+   "from": [
+    0.5,
+    0.55,
+    1.15
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1.0
+   ],
+   "cut": true,
+   "flash": 8.9,
+   "note": "4 reveal: broom lifted, wall plain (MOTION: broom lifted + shadow vanishes)"
+  },
+  {
+   "t0": 12.75,
+   "t1": 14.55,
+   "img": "s4.png",
+   "from": [
+    0.5,
+    0.42,
+    2.1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    2.35
+   ],
+   "cut": true,
+   "note": "4b comfort line on Malar's warm smile"
+  },
+  {
+   "t0": 14.55,
+   "t1": 17.65,
+   "img": "s5.png",
+   "from": [
+    0.3,
+    0.5,
+    1.55
+   ],
+   "to": [
+    0.3,
+    0.47,
+    1.7
+   ],
+   "cut": true,
+   "note": "5a Kavin arms crossed"
+  },
+  {
+   "t0": 17.65,
+   "t1": 19.85,
+   "img": "s5.png",
+   "from": [
+    0.72,
+    0.5,
+    1.55
+   ],
+   "to": [
+    0.72,
+    0.48,
+    1.75
+   ],
+   "cut": true,
+   "note": "5b Malar teases, blanket"
+  },
+  {
+   "t0": 19.85,
+   "t1": 23.0,
+   "img": "s6.png",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.46,
+    0.46,
+    1.08
+   ],
+   "cut": true,
+   "note": "6 rabbit shadow + giggle, Paati in doorway (MOTION: rabbit wiggle) 3.15 s"
+  },
+  {
+   "t0": 23.0,
+   "t1": 25.5,
+   "img": "s6.png",
+   "from": [
+    0.84,
+    0.33,
+    2.3
+   ],
+   "to": [
+    0.84,
+    0.32,
+    2.45
+   ],
+   "cut": true,
+   "note": "end card: Paati laughing + CTA"
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.5,
+   "text": "தினமும் ராத்திரி…\nசுவத்துல கொம்புப் பேய்!",
+   "pos": "low",
+   "size": 72,
+   "bold": 2
+  },
+  {
+   "t0": 2.55,
+   "t1": 4.6,
+   "text": "துப்பறியும் மலர் வந்தாச்சு!",
+   "pos": "low",
+   "size": 56
+  },
+  {
+   "t0": 4.7,
+   "t1": 8.85,
+   "text": "க்ளூ: ஸ்டார் லைட்\nபோட்டதும்தான்!",
+   "pos": "top",
+   "size": 70,
+   "bold": 2
+  },
+  {
+   "t0": 8.9,
+   "t1": 12.75,
+   "text": "பேய் = துடைப்பம்!",
+   "pos": "top",
+   "size": 90,
+   "bold": 3
+  },
+  {
+   "t0": 12.8,
+   "t1": 14.55,
+   "text": "பயப்படாதே, நான் இருக்கேன்!",
+   "pos": "low",
+   "size": 56
+  },
+  {
+   "t0": 14.6,
+   "t1": 17.65,
+   "text": "நான் பயப்படவே இல்ல…\nசும்மா டெஸ்ட் பண்ணேன்!",
+   "pos": "low",
+   "size": 56
+  },
+  {
+   "t0": 17.7,
+   "t1": 19.85,
+   "text": "அப்போ ஏன் என்\nபோர்வைக்குள்ள ஒளிஞ்ச?",
+   "pos": "low",
+   "size": 56
+  },
+  {
+   "t0": 20.2,
+   "t1": 23.0,
+   "text": "சபாஷ்! நம்ம வீட்டுத்\nதுப்பறியும் மலர்!",
+   "pos": "low",
+   "size": 56
+  },
+  {
+   "t0": 23.0,
+   "t1": 25.5,
+   "text": "சின்ன வயசுல நீங்க\nஎந்த நிழலைப் பார்த்துப்\nபயந்தீங்க?",
+   "pos": "top",
+   "size": 68,
+   "bold": 2
+  }
+ ],
+ "voice": [
+  {
+   "id": "dum",
+   "t": 0.05,
+   "vol": 0.8
+  },
+  {
+   "id": "m1",
+   "t": 0.0
+  },
+  {
+   "id": "pop",
+   "t": 2.5,
+   "vol": 0.5
+  },
+  {
+   "id": "m2",
+   "t": 2.42
+  },
+  {
+   "id": "m3",
+   "t": 4.55
+  },
+  {
+   "id": "ting",
+   "t": 8.9,
+   "vol": 0.6
+  },
+  {
+   "id": "m4",
+   "t": 8.75
+  },
+  {
+   "id": "m4b",
+   "t": 12.8
+  },
+  {
+   "id": "m5",
+   "t": 14.5
+  },
+  {
+   "id": "m6",
+   "t": 17.6
+  },
+  {
+   "id": "boing",
+   "t": 19.95,
+   "vol": 0.8
+  },
+  {
+   "id": "m7",
+   "t": 20.25
+  },
+  {
+   "id": "pad",
+   "t": 22.6,
+   "vol": 1.0
+  }
+ ],
+ "motion_clips_planned": []
+}

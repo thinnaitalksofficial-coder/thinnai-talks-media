@@ -13,3 +13,9 @@ s5.png  design DAHeRGsM1S8  media MAHeRH082v4  refs both: on the verandah step, 
 s6.png  design DAHeRPhvYeQ  media MAHeRLxOG10  ref sundaram: posts the reply into a plain red pillar box (no emblem), bicycle PARKED on kickstand, empty path, no vehicles
 Checked by eye: moustache on Sundaram in every shot; same glasses/shawl/veshti/stick on Kandasamy; no readable writing, no postal logos, no stamps,
 no real names, no watermark; no road traffic. Letter writing in s2/s3 softened with a feathered blur on the paper only (code).
+v2 (21 Dec): Canva generate-image → Phone Wallpaper design → PNG 1080x1920
+s4.png  (v2) media MAHeWiBULbU design DAHeWhnrgm8  Kandasamy chest-up, door open, tears; shawl with grey stripe (matches s1)   [v1 s4 media MAHeRPACb4k]
+s4b.png       media MAHeWoivdq4 design DAHeWiSKz2k  close-up: his hand lets go of the green door, shawl stripe at the wrist
+s5v2.png      media MAHeWvEKDsE design DAHeWkNB6GU  verandah writing, Sundaram per sheet → s5.png after fix_v2_stills.py (forearm tone)
+s6.png  (v2) media MAHeWjmQlfI design DAHeWuSroTw  Sundaram per sheet posts the reply, plain red pillar box, bicycle parked
+s2b_raw.png   media MAHeWrnfXLs design DAHeWkA9d6c  over-shoulder letter → s2b.png (crop, doorway out, writing blurred) by fix_v2_stills.py
