@@ -1,3 +1,21 @@
+## v2 — 21 Dec (rewrite after gate 1: 7.8 / 8.1 / 8.3) — ~16.6 s
+Fixes: reveal at ~6.2 s (Kavin's ball-game guess cut; Malar's sad beat 2.6 s); hook shows Valu batting the paper ball OUT of a small cane waste-paper basket (paper only) to Malar's feet — what the paper is stays hidden; the drawing reveal is its own big still (big red collar + gold bell, no letters); Kavin's punch line; the two wall shots merged into one push; shorter end question. Valu touches only paper; the peg string stays up on the wall.
+Hook (0–1.4): low floor shot, Valu bats a crumpled paper ball out of a cane basket across the thinnai floor to a girl's bare feet (**KEY MOTION clip**) + TOP "வாலு ஏன் இந்தக் காகிதத்தையே கொண்டு வர்றான்?"
+
+| # | Time | Picture | Voice / text / sound |
+|---|---|---|---|
+| 1 | 0–1.4 | hook clip (basket → feet) | paper skitter + ting · TOP |
+| 2 | 1.4–2.4 | Kavin pointing, amazed | s1 |
+| 3 | 2.4–5.0 | Malar sad, hugging her knees, ball at her feet, Valu looking up | s2 |
+| 4 | 5.0–6.2 | paw close (**KEY MOTION clip**): Valu nudges the ball into Malar's hand | ting · crinkle |
+| 5 | 6.2–9.0 | REVEAL still: the unfolded crayon drawing of Valu (big red collar, gold bell); pull-back to real Valu sitting beside it in the same pose | swell · s4 ~6.5 · TOP "அது வாலுவோட படம்!" |
+| 6 | 9.0–10.8 | hug (**KEY MOTION clip**): Valu head-butts Malar's cheek | s5 · purr |
+| 7 | 10.8–15.6 | wall: the drawing on a cloth peg, Valu proudly under it, kids + Paati; one slow push-in | s6 Kavin · s7 Paati · TOP "உங்க குட்டி வரைஞ்ச படத்தை முதல்ல ரசிச்சது யாரு? 👇" |
+| 8 | 15.6–16.6 | end card "வாலுதான் மலரோட முதல் ரசிகன்!" | ting |
+3 clips. s3 dropped.
+
+---
+# v1 (20 Dec, kept for reference)
 # S10 Valu E06 "வாலு ஏன் அந்தக் காகிதத்தையே கொண்டு வர்றான்?" (Valu's drawing), ~22 s, 9:16 — Stock P35, live Thu 31 Dec 2026
 HEART twist. Valu never talks; red collar + brass bell; pet rule kept (Valu touches only a paper ball, eats/wears nothing human).
 

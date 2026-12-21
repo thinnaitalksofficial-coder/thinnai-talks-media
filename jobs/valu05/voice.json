@@ -4,17 +4,63 @@
  "sample_rate": 48000,
  "gap_seconds": 0.4,
  "voices": {
-  "paati": {"speaker": "aditi_en_stories", "model": "bulbul:v4-flash", "pace": 1.0},
-  "kavin": {"speaker": "advait", "pitch": 0.3, "pace": 1.05},
-  "malar": {"speaker": "kavya", "pace": 1.05}
+  "paati": {
+   "speaker": "aditi_en_stories",
+   "model": "bulbul:v4-flash",
+   "pace": 1.0
+  },
+  "kavin": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.05
+  },
+  "malar": {
+   "speaker": "kavya",
+   "pace": 1.05
+  }
  },
  "lines": [
-  {"id": "s1", "who": "kavin", "text": "பாட்டி! என் சாக்ஸ் மறுபடியும் ஒண்ணு காணோம்!", "mood": "surprised"},
-  {"id": "s2", "who": "malar", "text": "நீயே எங்கயாவது போட்டிருப்ப!", "mood": "teasing"},
-  {"id": "s3", "who": "paati", "text": "ஷ்… அந்த மணிச்சத்தம்… கட்டிலுக்கு அடியில இருந்து!", "mood": "mystery"},
-  {"id": "s4", "who": "paati", "text": "வாலு… மறுபடியும் நீயா?!", "mood": "surprised"},
-  {"id": "s5", "who": "kavin", "text": "குடு வாலு! அது என் சாக்ஸ்!", "mood": "excited"},
-  {"id": "s6", "who": "malar", "text": "உன் சாக்ஸ் வாசனை வாலுக்கு ரொம்பப் பிடிச்சிருக்கு!", "mood": "teasing"},
-  {"id": "s7", "who": "paati", "text": "உங்க வீட்டுல சாக்ஸ் திருடன் யாரு? கமெண்ட்ல சொல்லுங்க!", "mood": "curious"}
+  {
+   "id": "s1",
+   "who": "kavin",
+   "text": "பாட்டி! இன்னொரு சாக்ஸ் காணோம்!",
+   "mood": "surprised"
+  },
+  {
+   "id": "s2",
+   "who": "malar",
+   "text": "நீயே எங்கயாவது போட்டிருப்ப!",
+   "mood": "teasing"
+  },
+  {
+   "id": "s3",
+   "who": "paati",
+   "text": "ஷ்… கட்டிலுக்கு அடியில மணிச்சத்தம்!",
+   "mood": "mystery"
+  },
+  {
+   "id": "s4",
+   "who": "paati",
+   "text": "வாலு… மறுபடியும் நீயா?!",
+   "mood": "surprised"
+  },
+  {
+   "id": "s5",
+   "who": "kavin",
+   "text": "குடு வாலு! அது என் சாக்ஸ்!",
+   "mood": "excited"
+  },
+  {
+   "id": "s6",
+   "who": "malar",
+   "text": "ஐயோ! என் காணாமப் போன கைக்குட்டையும் இங்கதான்!",
+   "mood": "surprised"
+  },
+  {
+   "id": "s7",
+   "who": "paati",
+   "text": "உங்க வீட்டுல காணாமப் போன பொருள் கடைசியா எங்க கிடைச்சுது? கமெண்ட்ல சொல்லுங்க!",
+   "mood": "curious"
+  }
  ]
 }

@@ -1,3 +1,21 @@
+## v2 — 21 Dec (rewrite after gate 1: 7.2 / 7.6 / 8.1) — ~17 s
+Fixes: the riddle (clue 1) is the TOP text from frame 1 — the race-rules text is dropped (a small "புது வருஷ விடுகதைப் போட்டி!" chip only); Malar's wrong guess and Paati's clue 2 tightened, answer heard ~7.9 s; the slipper swap gets ONE clear wide crop of the step with big high-contrast pairs (big blue + small pink side by side, twice) and Malar says what it means; end question invites stories. Low thinnai, no road, no fire/crackers, plain slippers.
+Hook (0–3.6): kids crouched like racers, both slap the floor at 0.0 (**KEY MOTION clip**), Paati between them, finger up; no feet/step/slippers in frame.
+
+| # | Time | Picture | Voice / text / sound |
+|---|---|---|---|
+| 1 | 0–3.6 | race pose + slap (clip) | slap 0.0 · s1 from 0.2 · TOP clue 1 from frame 1 |
+| 2 | 3.6–5.2 | Malar slaps first, hand up | slap · s2 ~4.8 |
+| 3 | 5.2–7.2 | Paati laughing, points at Kavin's knee | s3 · TOP clue 2 "உன் கால்தான் எங்க வண்டி!" |
+| 4 | 7.2–7.8 | race slap, hands land together (clip) | double slap |
+| 5 | 7.8–9.4 | tilt-down from bare feet to the step (free code move) | s4 ~7.9 · ting · "+1" · TOP "பதில்: செருப்பு!" |
+| 6 | 9.4–12.4 | ONE clear crop of the step: the two pairs swapped (big blue + small pink, twice), big and bright | s5 Paati |
+| 7 | 12.4–14.0 | Malar giggling, pulling Kavin's sleeve | s6 |
+| 8 | 14.0–17.0 | Kavin winner pose, Malar beside | s7 · TOP "அவசரத்துல யாரோட செருப்பைப் போட்டுட்டுப் போனீங்க? 👇" |
+2 clips + code tilt.
+
+---
+# v1 (20 Dec, kept for reference)
 # பாட்டியின் விடுகதை #6 — "புது வருஷ விடுகதைப் போட்டி" (Stock P10, Sun 3 Jan 2027), v1 ~21.5 s, 9:16
 Title (≤100): ரெண்டு பேரும் ஒண்ணாதான் போவோம்… நாங்க யார்? | Tamil Riddle | vidukathai #shorts
 Riddle (Riddle bank, used as a two-step): clue 1 "ரெண்டு பேரும் ஒண்ணாதான் போவோம், ஆனா வீட்டுக்குள்ள மட்டும் வர மாட்டோம்! நாங்க யார்?" → clue 2 "உன் கால்தான் எங்க வண்டி!" — விடை: செருப்பு.

@@ -1,3 +1,22 @@
+## v2 — 21 Dec (rewrite after gate 1: 7.6 / 7.7 / 8.3) — ~17 s
+Fixes: wrong-guess stretch shortened, answer heard ~7.8 s; clue 2 shorter with the tawa sizzle only AFTER Paati's clue (6.2–7.4); the dosa-over-moon match is a flat composite in code (not an AI clip); a bigger laugh: after Malar's bite makes a crescent, Kavin eats the rest — "அமாவாசை!"; end question about the kids' dosa shapes (invites stories). Kitchen, stove and tawa never shown.
+Hook (0–2.8): Paati leans out of the doorway, hand behind her back (**KEY MOTION clip**) + TOP clue 1.
+
+| # | Time | Picture | Voice / text / sound |
+|---|---|---|---|
+| 1 | 0–2.8 | Paati leans out, hand hidden (clip) | creak · s1 from 0.2 · TOP "வட்டமா இருப்பேன், உடம்பெல்லாம் ஓட்டை! நான் யார்?" |
+| 2 | 2.8–4.8 | Malar points up, tilt-up to the full moon (free code move) | s2 ~3.6 |
+| 3 | 4.8–6.8 | Paati teasing, finger wag (doorway only) | s3 · TOP clue 2 |
+| 4 | 6.8–7.6 | Kavin sniffing the air (punch-in) | sizzle "சுர்ர்" SFX 6.2–7.4 |
+| 5 | 7.6–9.2 | REVEAL: plate swings out (**KEY MOTION clip**) → code match: the dosa slides over the moon exactly | s4 ~7.8 · ting · TOP "பதில்: தோசை!" |
+| 6 | 9.2–11.0 | Malar holds the bitten dosa = crescent beside the real moon | s5 |
+| 7 | 11.0–12.8 | NEW: Kavin munching, cheeks full, empty plate held up to the sky | s6 · kids laugh |
+| 8 | 12.8–16.2 | Paati laughing with the kids, moon above | s7 · TOP "உங்க குட்டீஸ் தோசை எந்த ஷேப்? 👇" |
+| 9 | 16.2–17.0 | loop to Paati at the doorway | soft laugh |
+2 clips + code moves. Old s6 Paati line dropped.
+
+---
+# v1 (20 Dec, kept for reference)
 # பாட்டியின் விடுகதை #5 — "வட்டமா இருப்பேன், உடம்பெல்லாம் ஓட்டை" (Stock P09, Tue 29 Dec 2026), v1 ~20.5 s, 9:16
 Title (≤100): வட்டமா இருப்பேன், உடம்பெல்லாம் ஓட்டை… நான் யார்? | Tamil Riddle | vidukathai #shorts
 Riddle (Riddle bank, used as a two-step): clue 1 "வட்டமா இருப்பேன், உடம்பெல்லாம் ஓட்டை! நான் யார்?" → clue 2 "சூடான கல்லுல, சுர்ர்ர்னு சத்தம் போட்டுப் பிறப்பேன்!" — விடை: தோசை.

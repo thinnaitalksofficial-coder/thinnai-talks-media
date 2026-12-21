@@ -1,15 +1,55 @@
 {
- "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.35,
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.35,
  "voices": {
-  "sundaram": {"speaker": "gokul", "pitch": -0.1, "pace": 0.95},
-  "ponnaiyan": {"speaker": "rahul", "pitch": -0.2, "pace": 0.92},
-  "selvi": {"speaker": "shreya", "pitch": -0.15, "pace": 0.95}
+  "sundaram": {
+   "speaker": "gokul",
+   "pitch": -0.1,
+   "pace": 0.95
+  },
+  "ponnaiyan": {
+   "speaker": "rahul",
+   "pitch": -0.2,
+   "pace": 0.92
+  },
+  "selvi": {
+   "speaker": "shreya",
+   "pitch": -0.15,
+   "pace": 0.95
+  }
  },
  "lines": [
-  {"id": "l1", "who": "sundaram", "text": "பொன்னையா அண்ணே… உங்களுக்குத் தந்தி வந்திருக்கு.", "mood": "mystery"},
-  {"id": "l2", "who": "ponnaiyan", "text": "ராத்திரியில தந்தியா? ஐயோ… நம்ம மீனாவுக்கு என்னாச்சோ!", "mood": "sad"},
-  {"id": "l3", "who": "selvi", "text": "இரட்டைக் குழந்தை… ரெண்டும் பொண்ணு… தாயும் பிள்ளைங்களும் நலம்!", "mood": "surprised"},
-  {"id": "l4", "who": "ponnaiyan", "text": "ரெண்டு பேத்தியா?! சுந்தரம், இந்தா… முதல் இனிப்பு உனக்குத்தான்!", "mood": "happy"},
-  {"id": "l5", "who": "sundaram", "text": "முப்பது வருஷத்துல… சிரிப்பைக் கொண்டு வந்த முதல் தந்தி இதுதான் அண்ணே!", "mood": "happy"}
+  {
+   "id": "l1",
+   "who": "sundaram",
+   "text": "பொன்னையா அண்ணே… உங்களுக்குத் தந்தி வந்திருக்கு.",
+   "mood": "mystery"
+  },
+  {
+   "id": "l2",
+   "who": "ponnaiyan",
+   "text": "ராத்திரியில தந்தியா? ஐயோ… நம்ம மீனாவுக்கு என்னாச்சோ!",
+   "mood": "sad"
+  },
+  {
+   "id": "l3",
+   "who": "selvi",
+   "text": "இரட்… டை… இரட்டைக் குழந்தை! எல்லாரும் நலம்!",
+   "mood": "surprised"
+  },
+  {
+   "id": "l4",
+   "who": "ponnaiyan",
+   "text": "ரெண்டு பேத்தியா?! சுந்தரம், முதல் இனிப்பு உனக்குத்தான்!",
+   "mood": "happy"
+  },
+  {
+   "id": "l5",
+   "who": "sundaram",
+   "text": "முப்பது வருஷத்துல… சிரிப்பைக் கொண்டு வந்த முதல் தந்தி இதுதான் அண்ணே!",
+   "mood": "happy"
+  }
  ]
 }

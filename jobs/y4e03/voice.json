@@ -1,17 +1,67 @@
 {
- "model": "bulbul:v3", "language_code": "ta-IN", "sample_rate": 48000, "gap_seconds": 0.35,
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.35,
  "voices": {
-  "thamarai": {"speaker": "suhani", "pitch": 0.25, "pace": 1.05},
-  "chinnasamy": {"speaker": "sumit", "pitch": -0.25, "pace": 1.0},
-  "ponnamma": {"speaker": "roopa", "pitch": 0.05, "pace": 1.02}
+  "thamarai": {
+   "speaker": "suhani",
+   "pitch": 0.25,
+   "pace": 1.05
+  },
+  "chinnasamy": {
+   "speaker": "sumit",
+   "pitch": -0.25,
+   "pace": 1.0
+  },
+  "ponnamma": {
+   "speaker": "roopa",
+   "pitch": 0.05,
+   "pace": 1.02
+  }
  },
  "lines": [
-  {"id": "l1", "who": "chinnasamy", "text": "இந்தக் கன்னுக்குட்டி என்னோடது!", "mood": "excited"},
-  {"id": "l2", "who": "ponnamma", "text": "இல்லண்ணே! இது என் பசுவோட கன்னு!", "mood": "excited"},
-  {"id": "l3", "who": "thamarai", "text": "சண்டை வேண்டாம்… கன்னுக்குட்டி முகத்தைப் பாருங்க!", "mood": "curious"},
-  {"id": "l4", "who": "thamarai", "text": "கண்ணைச் சுத்தி கருப்பு வட்டம்! அதே வட்டம் பொன்னம்மா அத்தை பசுவுக்கும் இருக்கு!", "mood": "surprised"},
-  {"id": "l5", "who": "ponnamma", "text": "என் செல்லம்! அம்மாகிட்ட ஓடுது பாரு!", "mood": "happy"},
-  {"id": "l6", "who": "chinnasamy", "text": "அட… என் பசு செவலை, கன்னும் செவலைதான்! மன்னிச்சுக்கோம்மா!", "mood": "happy"},
-  {"id": "l7", "who": "thamarai", "text": "உங்க வீட்டுச் செல்லத்துக்கு என்ன பேரு?", "mood": "teasing"}
+  {
+   "id": "l1",
+   "who": "chinnasamy",
+   "text": "இந்தக் கன்னுக்குட்டி என்னோடது!",
+   "mood": "excited"
+  },
+  {
+   "id": "l2",
+   "who": "ponnamma",
+   "text": "இல்லண்ணே! இது என் பசுவோட கன்னு!",
+   "mood": "excited"
+  },
+  {
+   "id": "l3",
+   "who": "thamarai",
+   "text": "சண்டை வேண்டாம்… கன்னுக்குட்டியே சொல்லும்!",
+   "mood": "curious"
+  },
+  {
+   "id": "l4",
+   "who": "thamarai",
+   "text": "கண்ணைச் சுத்தி கருப்பு வட்டம்… அதே வட்டம் இந்தப் பசுவுக்கும்!",
+   "mood": "surprised"
+  },
+  {
+   "id": "l5",
+   "who": "ponnamma",
+   "text": "என் செல்லம்! அம்மாகிட்ட ஓடுது பாரு!",
+   "mood": "happy"
+  },
+  {
+   "id": "l6",
+   "who": "chinnasamy",
+   "text": "அட… என் பசு செவலையாச்சே! மன்னிச்சுக்கோம்மா!",
+   "mood": "happy"
+  },
+  {
+   "id": "l7",
+   "who": "thamarai",
+   "text": "உங்க வீட்டுக் குட்டி யாரு மாதிரியே இருக்கு? அம்மாவா, அப்பாவா?",
+   "mood": "teasing"
+  }
  ]
 }

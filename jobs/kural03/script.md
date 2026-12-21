@@ -1,3 +1,19 @@
+## v2 — 21 Dec (rewrite after gate 1: 7.0 / 8.3 / 8.1) — ~17 s
+Fixes: hook is a pure question — no kural chip in the first frame ("குறள் எண் 423" appears from 9.4 s on the kural card); caller line shorter; the kural card is ~5 s with the two kural lines appearing one by one over a slow push (narrator reads ONLY the kural; meaning on the card); a shareable closing line from Kamalam paati instead of a long held card. Phone screen dark, caller never shown, no stove/lamp.
+Hook (0–3.2): Kamalam paati on the swing, phone to her ear, shocked + TOP "பேரன் ஆஸ்பத்திரில… பணம் அனுப்பலாமா?"
+
+| # | Time | Picture | Voice / text / sound |
+|---|---|---|---|
+| 1 | 0–3.2 | k1 (**KEY MOTION clip**): Kamalam on the swing, phone to ear, hand on chest; swing stops | crackle + pulse · l1 (phone-filtered) · TOP |
+| 2 | 3.2–4.8 | k2: she lowers the phone, eyes narrow, turns to the bedroom door | l2 |
+| 3 | 4.8–6.4 | k3 (**KEY MOTION clip, twist**): Vetri pushes the curtain aside, toothbrush + foam | ting · l3 |
+| 4 | 6.4–9.4 | k4 (**KEY MOTION clip**): Kamalam to the phone with a cheeky grin, pointing at Vetri | l4 · call-cut beep |
+| 5 | 9.4–14.6 | k5: both laughing on the swing, phone face-down; gold kural card: chip "குறள் எண் 423", line 1 at 9.6, line 2 at 11.8, meaning line at 13.4 | l5 narrator (kural only) · soft music |
+| 6 | 14.6–17.0 | k5 crop on Kamalam to camera, finger up | l6 · TOP "உங்களுக்கும் இப்படி ஒரு போன் வந்திருக்கா? 👇" |
+Twist ~5.0 s, punch line ~7 s. 3 clips. Kural text unchanged and exact (423).
+
+---
+# v1 (20 Dec, kept for reference)
 # குறள் கதை — E3 "பல் தேய்க்கிற நோயாளி" (The patient who was brushing his teeth), ~23 s, 9:16
 Series: Thirukkural explained through a today's-life story (anthology: new cast and new place every episode). Main channel, Made for kids = No (family audience). Prod no. P33, planned post Mon 28 Dec 2026, 5 PM IST.
 Kural 423 (அதிகாரம் 43 அறிவுடைமை) — on screen: "குறள் எண் 423" in the opening (0–3.5 s) and on the kural card:

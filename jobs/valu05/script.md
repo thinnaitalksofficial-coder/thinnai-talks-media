@@ -1,3 +1,22 @@
+## v2 — 21 Dec (rewrite after gate 1: 7.8 / 7.4 / 8.2) — ~17.2 s
+Fixes: one bell ting only (5.6 s); sunlit under-cot gap so the reveal clip reads; a reversal after the reveal — Malar, who teased Kavin, finds HER own lost handkerchief in Valu's heap; still tail merged (yawn clip under the end question); end question invites stories. Valu still eats/wears nothing (lies on cloth, paws one sock).
+Hook (0–1.2): Kavin hopping, one sock on, holding one striped sock, shocked + TOP "தினமும் ஒரு சாக்ஸ் மாயம்! யார் எடுக்குறா?" (no cat, no cot gap in frame 1).
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–1.2 | hook.png Kavin hopping, shocked | s1 from 0.1 · TOP | punch-in + shake |
+| 2 | 1.2–2.6 | slide.png low floor: a sock half in the SUNLIT gap under the cot (bedsheet edge up a little, sunbeam on the floor) | swish | **CLIP A**: sock slides in, only a quick soft blur at the edge (no paw, no cat) |
+| 3 | 2.6–4.4 | kids.png Malar hands on waist teasing | s2 | push-in |
+| 4 | 4.4–6.8 | paati.png Paati finger "shh", head to the cot | ONE ting 5.6 · s3 | push-in |
+| 5 | 6.8–8.6 | reveal.png Paati lifts the sheet: sunlit heap of socks, Valu curled on it (red collar, brass bell) | s4 ~7.0 · TOP "சாக்ஸ் திருடன் = வாலு!" | **CLIP B**: Valu lifts head, slow blink, bell swings |
+| 6 | 8.6–10.6 | tug.png Kavin pulls one sock | s5 · ting | **CLIP C**: paw pins the sock |
+| 7 | 10.6–13.0 | NEW hanky.png: Malar pulls her own blue handkerchief out of the heap, mouth open; Kavin laughing, pointing at her | s6 · kids laugh | still punch-in |
+| 8 | 13.0–16.2 | laugh.png wide: Paati laughing, kids, Valu on the heap | s7 · TOP "காணாமப் போனது கடைசியா எங்க கிடைச்சுது? 👇" | **CLIP D**: Valu yawns + stretches a paw on the socks |
+| 9 | 16.2–17.2 | end card over reveal crop | ting · "வாலுவோட புது மெத்தை… சாக்ஸ் மெத்தை!" | still |
+Twist ~7.0 s. 4 clips (A–D) ≈ 400 credits at 4 s. New picture: hanky.png (Malar's plain blue handkerchief, no print/text).
+
+---
+# v1 (20 Dec, kept for reference)
 # S10 Valu E05 "சாக்ஸ் எங்கே போகுது?" (Valu's sock bed), ~21.5 s, 9:16 — Stock P31, live Thu 24 Dec 2026
 
 > **PREMISE NOTE for E06 (taken, do not reuse):** E05 = LAUGH twist. Kavin's socks vanish one by one every day; the family blames each other; a bell "ting" from under the wooden cot gives it away — Valu has been stealing ONLY Kavin's socks and sleeps on a heap of them as his secret bed. Valu is the cheeky culprit (first time he is actually guilty). Paati: "வாலு… மறுபடியும் நீயா?!". Button: Kavin tugs one sock back, Valu pins it with his paw. Set: the hall with the wooden cot (indoor, daytime). Props used: socks, cot, bedsheet. E06 (heart) should avoid: socks/clothes theft, under-the-cot reveal, "Valu is the culprit".

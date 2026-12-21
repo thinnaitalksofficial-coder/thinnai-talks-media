@@ -1,3 +1,22 @@
+## v2 — 21 Dec (rewrite after gate 1: 7.3 / 7.2 / 7.6) — ~17 s
+Fixes: the clue is HIDDEN until 5.6 s — in the hook the calf shows only its RIGHT side (no ring) and neither cow is in frame; Thamarai offers a handful of grass so the calf turns its head by itself (never pulled) and the black ring on its LEFT eye appears; only then a whip to Ponnamma's white cow with the same ring. Hook split into two simple stills (man + calf / woman pointing). Funnier self-own for Chinnasamy; end question grows from the story (family likeness). Calf and cows walk only; nobody near hooves.
+Hook (0–2.8): Chinnasamy and Ponnamma both pointing at a small white calf (right side to camera) + TOP "இந்தக் கன்னுக்குட்டி யாரோடது?"
+
+| # | Time | Picture | Voice / text / sound |
+|---|---|---|---|
+| 1 | 0–1.4 | s1a: Chinnasamy pointing at the calf (calf's right side, no ring visible), haystack | moo · l1 · TOP |
+| 2 | 1.4–2.8 | s1b: Ponnamma pointing back, hands on hip | l2 |
+| 3 | 2.8–4.6 | s2: Thamarai kneels beside the calf holding out a handful of green grass | l3 |
+| 4 | 4.6–7.0 | s3 (**KEY MOTION clip**): the calf turns its head to the grass → a big black ring round its LEFT eye fills the frame | ting 5.6 · l4 first half |
+| 5 | 7.0–8.4 | s3b: whip-pan to Ponnamma's white cow at the shed — the SAME ring | whoosh · l4 second half |
+| 6 | 8.4–11.0 | s4 (**KEY MOTION clip**): the calf walks to the ringed cow, the cow licks its head; Ponnamma beaming | moo · l5 |
+| 7 | 11.0–13.6 | s5: Chinnasamy laughing, palm on his towel-wrapped head, beside his plain brown cow | l6 · laugh |
+| 8 | 13.6–16.4 | s6: Thamarai grinning to camera, calf + mother behind | l7 · TOP "உங்க குட்டி யாரு மாதிரி? 👇" |
+| 9 | 16.4–17.0 | loop to s1a | moo |
+Twist ~5.6 s (ring) / ~7.2 s (matching cow). 2–3 clips (s3 head turn, s4 walk, optional s1 gesture).
+
+---
+# v1 (20 Dec, kept for reference)
 # Y4 தாமரையின் தீர்ப்பு — E03 "கருப்பு வட்டம்" (The black ring), ~22 s, 9:16
 Goes live: Sat 26 Dec 2026, 5 PM IST (Stock P32). Main channel, Made for kids = No (family audience).
 

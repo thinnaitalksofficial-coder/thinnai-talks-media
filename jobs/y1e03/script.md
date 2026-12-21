@@ -1,3 +1,18 @@
+## v2 — 21 Dec (rewrite after gate 1: 7.6 / 7.8 / 8.2) — ~17 s
+Fixes: the twist is drawn out — Selvi reads the first word slowly, 0.4 s silence, then the sting on "இரட்டைக் குழந்தை"; t1 simplified (door close-up: Sundaram's arm + envelope, Selvi blurred behind); shot 6 (bicycle on the road) cut — no vehicle frame; the video ends on Sundaram's wet-eyed close-up and his line (his payoff), CTA over it. Electric bulb only; telegram text never readable; no postal logos.
+Hook (0–2.6): envelope held up at the blue door under the bulb, Selvi's hand to her mouth (blurred) + TOP "ராத்திரியில தந்தி… என்ன செய்தி? 😨"
+
+| # | Time | Picture | Voice / text / sound |
+|---|---|---|---|
+| 1 | 0–2.6 | t1 (**KEY MOTION clip**): door close-up, Sundaram's khaki arm holding up the buff envelope; bulb flicker; Selvi blurred behind | far dog bark + door creak · l1 · TOP |
+| 2 | 2.6–4.8 | t2: Ponnaiyan in his monkey cap, frightened, gripping the door frame (= the wrong guess: bad news) | l2 · low drone |
+| 3 | 4.8–8.4 | t3 (**KEY MOTION clip**): Selvi reads the slip with shaking hands; fear → gasp of joy | l3 slow first word · silence 0.4 · sting ~7.2 on "இரட்டைக் குழந்தை" |
+| 4 | 8.4–11.0 | t4 (**KEY MOTION clip**): Ponnaiyan laughs, pulls off his cap, holds out the sweets box | l4 · laugh |
+| 5 | 11.0–17.0 | t5: Sundaram close-up, sweet in hand, eyes wet, smiling under the grey moustache; slow push | l5 (~11.2) · soft music · TOP from 15.0 "உங்க வீட்டுக்கு வந்த மறக்க முடியாத தந்தி / கடிதம் எது? 👇" |
+Twist ~7.2 s. 3 clips. t6 dropped (no bicycle shot).
+
+---
+# v1 (20 Dec, kept for reference)
 # Y1 அஞ்சல் அண்ணா — E03 "ராத்திரி வந்த தந்தி" (The telegram that came at night), ~22 s, 9:16
 Goes live: Wed 30 Dec 2026, 5 PM IST (Stock P34). Main channel, Made for kids = No. Series hook: one letter per episode.
 Cast: Sundaram 52, village postman (recurring, locked look: khaki uniform, khaki cap, grey moustache, reading glasses in the shirt pocket, black bicycle, brown leather bag) · NEW household: Ponnaiyan 62, retired tea-estate worker (brown wool sweater over a white shirt, grey veshti, a dark-green woollen monkey cap, white stubble) · Selvi 56, his wife (maroon cotton saree, grey shawl round her shoulders, big red bindi, small gold nose stud).

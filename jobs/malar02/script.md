@@ -1,3 +1,21 @@
+## v2 — 21 Dec (rewrite after gate 1: 7.9 / 8.3 / 7.9) — ~17 s
+Fixes: NO feather in frame 1 (sill out of frame or empty) — the green feather is first seen at 5.6 s, with a 0.5 s hold on Malar's finger before the reveal so viewers can guess; Paati's line and the long tail cut (end ~17 s); the reflection is a plain mirrored silhouette in the glass (not a second detailed parrot); Kavin's mirror joke gets a visible payoff (his reflection pulls a face beside the parrot); end question invites stories. Window stays closed and barred; parrot flies off free.
+Hook (0–2.6): "டொக் டொக்" on glass at 0.0 + Kavin jumps back from the curtained window with a pillow; strong bird-shaped shadow taps behind the curtain (not readable as a parrot) + TOP "புது வருஷ காலையில… ஜன்னல்ல யாரு டொக் டொக்?"
+
+| # | Time | Picture | Voice / text / sound |
+|---|---|---|---|
+| 1 | 0–2.6 | hook: curtain, tap-shadow, Kavin jumps back (**KEY MOTION 1 clip**) — no feather in frame | tok-tok 0.0/0.4/2.0 · m1 from 0.3 · TOP |
+| 2 | 2.6–4.2 | Kavin finger up, "Santa!" (unlit paper star) | m2 · jingle sting |
+| 3 | 4.2–5.6 | Malar crouching at the sill, eyebrow up | m3 first half "சாண்டாவுக்கு இறகு இருக்குமா?" |
+| 4 | 5.6–7.2 | CLUE close-up: Malar's fingers lift a bright green feather into the light (0.5 s hold) | m3 second half · ting · TOP "க்ளூ: பச்சை இறகு!" |
+| 5 | 7.2–10.2 | REVEAL: curtain swish (**KEY MOTION 2 clip**) → parrot on the OUTER ledge pecks its mirrored silhouette in the glass (**KEY MOTION 3 clip**) | swish 7.2 · tok-tok · m4 ~7.4 · TOP "டொக் டொக் = கிளி!" |
+| 6 | 10.2–12.6 | Kavin beside the parrot, his reflection in the glass pulls a silly face | m5 · giggles |
+| 7 | 12.6–16.0 | Malar to camera holding the feather; parrot flying off to the tree outside | m7 · TOP "உங்க வீட்டு பயமுறுத்தின சத்தம் கடைசில என்ன? 👇" |
+| 8 | 16.0–17.0 | Loop: the curtain (frame 1 without Kavin) | one soft tok-tok |
+Answer ~7.4 s. 3 clips. m6 (Paati) dropped.
+
+---
+# v1 (20 Dec, kept for reference)
 # மலர் துப்பறியும் கதை #2 — "ஜன்னல்ல டொக் டொக்!" (Stock P08, Fri 1 Jan 2027, New Year day), ~22.5 s, 9:16 full
 Title: புது வருஷ காலையில ஜன்னல்ல டொக் டொக்! | Malar Detective | Tamil Kids Story #shorts
 One line: On New Year morning something keeps knocking "டொக் டொக்" on the bedroom window glass; Kavin is sure it is Santa, late; Malar finds a bright GREEN FEATHER on the window sill (seen in the very first frame) and works it out: a parrot is pecking at its own reflection, thinking it is another parrot.

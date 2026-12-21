@@ -1,3 +1,20 @@
+## v2 — 21 Dec (rewrite after gate 1: 7.5 / 7.8 / 7.8) — ~16 s
+Fixes: NO feet or anklets in the hook frame (waist-up, the two women holding the disputed anklet between them); the hook OPENS on the sound clash — Rasathi stamps "ஜல் ஜல்" (0.0) and Lakshmi stamps "கிணிங் கிணிங்" (0.5), both off-screen below the frame, as angry stamps (fair play by ear); the sound test uses one close crop per anklet with exaggerated bell size (stills + jitter in code, no AI clip of feet); Rasathi gets a funny motive in her self-own; ends ~16 s; end question invites stories.
+Hook (0–2.8): waist-up tug over the anklet + TOP "இந்தக் கொலுசு யாரோடது? 🔔"
+
+| # | Time | Picture | Voice / text / sound |
+|---|---|---|---|
+| 1 | 0–2.8 | a1 (**KEY MOTION clip**): waist-up, both women pinching one thin anklet, glaring; chilli mats + saris behind; no feet in frame | stamp "ஜல் ஜல்" 0.0, "கிணிங் கிணிங்" 0.5 · l1 ~0.8 · TOP |
+| 2 | 2.8–4.6 | a1 punch-in on Lakshmi | l2 |
+| 3 | 4.6–6.4 | a2: Thamarai holds the anklet to her ear, finger up | l3 |
+| 4 | 6.4–8.6 | a3 left / a3 right: close crops — Rasathi's BIG-bell anklet shaking, then Lakshmi's tiny-bell anklet, then the found one in Thamarai's fingers (code jitter) | SOUND BEAT 1.8 s, music ducked: ஜல் ஜல் → கிணிங் கிணிங் → கிணிங் கிணிங் · labels |
+| 5 | 8.6–11.0 | a4 (**KEY MOTION clip**): Thamarai clasps it on Lakshmi's bare ankle; Lakshmi beaming | ting · l4 |
+| 6 | 11.0–13.4 | a5: Rasathi laughing, palm on forehead | l5 · laugh |
+| 7 | 13.4–16.0 | a6: Thamarai to camera, finger to her ear | l6 · TOP "சத்தத்தை வெச்சே யாருன்னு கண்டுபிடிப்பீங்களா? 👇" |
+Verdict ~8.8 s. 2 clips.
+
+---
+# v1 (20 Dec, kept for reference)
 # Y4 தாமரையின் தீர்ப்பு — E04 "குட்டி மணிச் சத்தம்" (The tiny bell sound), ~22 s, 9:16
 Goes live: Sat 2 Jan 2027, 5 PM IST (Stock P36). Main channel, Made for kids = No (family audience).
 Used so far in Y4 (read before writing): E01 hen / salt on its feet (residue) / shared yard · E02 umbrella / jasmine falls out when opened (hidden contents) / banyan platform · E03 white calf / black eye-ring matches the mother cow (visible pattern + mother's instinct) / cattle-shed haystack corner.
