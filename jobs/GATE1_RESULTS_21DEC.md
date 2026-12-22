@@ -54,3 +54,9 @@ Spell check: 7 PASS; fixed kural03 top text ஆஸ்பத்திரில→
 | p10 v3 | 7.8 | 7.6 | 8.0 | FAIL | bigger believable mismatch (Paati's small / adult's huge slippers); 13–14 s |
 | malar02 v3 | 8.5 | 7.3 | 7.5 | FAIL | knuckle-like shadow (no bird shape); feather on outer glass |
 Safety gate PASS for all 9.
+## 22 Dec v4 re-check (3 separate sonnet judges)
+| script | A | B | C | result | fix |
+|---|---|---|---|---|---|
+| valu06 v4 | 8.1 | 8.1 | 8.2 | PASS (spell check PASS) | end on Valu picking up the ball (loop); brass bell in shot 5 (fixed) |
+| valu05 v4 | 8.4 | 7.6 | 8.3 | FAIL | sock hoard is stock: give the hoard a surprising motive (things that smell of family) |
+| y1e03 v4 | 7.8 | 8.2 | 7.9 | FAIL | l3 "என்னங்க… ரெட்டைப் பெண் குழந்தை!"; end question about news anyone has had |

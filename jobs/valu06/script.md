@@ -8,7 +8,7 @@ Hook (0–1.4): Valu's face close behind the paper ball (frame 1), he bats it ou
 | 2 | 1.4–2.4 | Kavin pointing, amazed | s1 runs over the cut | punch-in |
 | 3 | 2.4–5.0 | Malar sad, hugging knees, ball at her feet, Valu looking up | s2 Malar 2.4–5.0 | slow push-in |
 | 4 | 5.0–6.0 | paw close: Valu nudges the ball into Malar's hand | ting 5.0 · crinkle | **KEY MOTION 2** |
-| 5 | 6.0–8.8 | REVEAL: unfolded crayon drawing of Valu (big red collar, gold bell, no letters) → pull-back to real Valu beside it in the same pose | swell 6.0 · s4 Paati 6.2–8.8 · TOP "அது வாலுவோட படம்!" | pull-back |
+| 5 | 6.0–8.8 | REVEAL: unfolded crayon drawing of Valu (big red collar, brass bell, no letters) → pull-back to real Valu beside it in the same pose | swell 6.0 · s4 Paati 6.2–8.8 · TOP "அது வாலுவோட படம்!" | pull-back |
 | 6 | 8.8–11.0 | hug: Valu head-butts Malar's cheek, she laughs | s5 Malar 8.8–11.0 · purr | **KEY MOTION 3** |
 | 7 | 11.0–15.0 | wall: drawing on a cloth peg (string high on the wall), Valu proudly under it, kids + Paati | s7 Paati 11.2–14.8 · TOP "உங்க குட்டி வரைஞ்ச படத்தை முதல்ல ரசிச்சது யாரு? 👇" | push-in 11.0–13.0, pull-out 13.0–15.0 |
 | 8 | 15.0–16.0 | end card "வாலுதான் மலரோட முதல் ரசிகன்!" | ting | still |
