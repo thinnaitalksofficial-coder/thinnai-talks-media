@@ -1,6 +1,6 @@
 ## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (7.9 / 8.3 / 7.6) — 15.0 s
 Fixes: every line fits its slot (tools/syllable_fit.py); caller line trimmed; l4 and l6 trimmed; the kural card itself is 3.4 s (≤ 3.5) — the narrator starts the kural 1.0 s earlier over the laughing swing shot where the gold chip "குறள் எண் 423" slides in, then the card shows both lines; ends 15.0 s. Kural text exact. Phone screen dark, caller never shown, no stove/lamp.
-Hook (0–3.2): Kamalam paati on the swing, phone to her ear, shocked (**KEY MOTION clip**) + TOP "பேரன் ஆஸ்பத்திரில… பணம் அனுப்பலாமா?"
+Hook (0–3.2): Kamalam paati on the swing, phone to her ear, shocked (**KEY MOTION clip**) + TOP "பேரன் ஆஸ்பத்திரியில… பணம் அனுப்பலாமா?"
 
 | # | Time | Picture | Voice / text / sound | Motion |
 |---|---|---|---|---|

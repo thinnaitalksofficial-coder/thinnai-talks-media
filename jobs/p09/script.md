@@ -11,7 +11,7 @@ Hook (0–3.0): Paati leans out of the doorway, hand behind her back (**KEY MOTI
 | 5 | 7.9–9.5 | REVEAL: plate swings out → code match: the dosa slides over the moon exactly | s4 Kavin 8.0–9.0 · ting · TOP "பதில்: தோசை!" | **KEY MOTION 2** + code match |
 | 6 | 9.5–11.1 | Malar holds the bitten dosa = crescent beside the real moon | s5 Malar 9.5–11.1 | push-in |
 | 7 | 11.1–12.7 | Kavin munching, cheeks full, empty plate up to the sky | s6 Kavin 11.1–12.7 · kids laugh | punch-in |
-| 8 | 12.7–15.5 | Paati laughing with the kids, moon above | s7 Paati 12.8–15.4 · TOP "உங்க குட்டீஸ் தோசை எந்த ஷேப்? 👇" | pull-out |
+| 8 | 12.7–15.5 | Paati laughing with the kids, moon above | s7 Paati 12.8–15.4 · TOP "உங்க வீட்டு தோசை எந்த ஷேப்? 👇" | pull-out |
 | 9 | 15.5–16.3 | loop to Paati at the doorway | soft laugh | still |
 Answer 8.0 s. 2 clips + code moves.
 

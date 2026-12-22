@@ -39,3 +39,18 @@ Held before paid clips (past animatics at 7.7–8.2 ended 7.2–7.8 after clips)
 | Postman E02 animatic v2 | 7.2 | 7.8 | 7.7 | 7.57, continuity FAIL (s6 Sundaram) | question hook, hide the letter in frame 1, cut to 17–18 s, regenerate s6 from the sheet |
 | Malar #1 animatic | 6.8 | 7.3 | 8.0 | 7.37 (< 7.5) — fix script/pictures | broom readable in the frame-1 shadow; question hook; drop/shorten m4b + s5 talk stretch, ~19 s, reveal ~7 s |
 Safety gate PASS for all. Biggest shared issue now: voice lines are longer than their timed slots (C measured ~6.5 syllables/s) — trim lines before any voice dispatch. No voice dispatched, 0 OpenArt credits.
+
+# 22 Dec daily run — v3 line-fit rewrites: spell check + gate 1 (3 separate sonnet judges)
+Spell check: 7 PASS; fixed kural03 top text ஆஸ்பத்திரில→ஆஸ்பத்திரியில, p09 end card → "உங்க வீட்டு தோசை எந்த ஷேப்?"; p10 s6 needs rewording.
+| script | A hook | B fresh | C safety/craft | result | main fix |
+|---|---|---|---|---|---|
+| kural03 v3 | 8.1 | 8.2 | 8.4 | PASS | show meaning line from ~10.6 s |
+| p09 v3 | 8.2 | 8.0 | 8.4 | PASS | one end question for voice + text |
+| valu05 v3 | 8.3 | 7.7 | 8.3 | FAIL | plant Paati's missing cap in first 4 s |
+| valu06 v3 | 7.8 | 8.3 | 8.2 | FAIL | s2 one plain feeling line; face in frame 1 |
+| y1e03 v3 | 7.8 | 8.0 | 7.9 | FAIL | question in l1 ("ராத்திரியில தந்தியா?"); l3 "ரெட்டைப் பெண் குழந்தை!" |
+| y4e03 v3 | 8.3 | 7.3 | 8.0 | FAIL | stock calf-to-mother trope; needs a second unpredictable turn |
+| y4e04 v3 | 7.6 | 7.7 | 7.6 | FAIL | identical anklets set up; spoken question first; clasp as still |
+| p10 v3 | 7.8 | 7.6 | 8.0 | FAIL | bigger believable mismatch (Paati's small / adult's huge slippers); 13–14 s |
+| malar02 v3 | 8.5 | 7.3 | 7.5 | FAIL | knuckle-like shadow (no bird shape); feather on outer glass |
+Safety gate PASS for all 9.
