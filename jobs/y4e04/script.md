@@ -1,3 +1,21 @@
+## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (8.0 / 7.6 / 6.8) — 16.0 s
+Fixes: every line fits its slot (tools/syllable_fit.py) — l1–l5 roughly halved (voice was ~22 s for a 16 s cut); the verdict line is just the name, the sound fact goes on screen; funnier finder motive — Rasathi wanted the stray anklet as a BELL for her goat. No feet or anklets in the hook frame; sound test uses still close crops with code jitter (no AI clip of feet).
+Hook (0–2.6): waist-up tug over the anklet, stamps "ஜல் ஜல்" (0.0) and "கிணிங் கிணிங்" (0.5) off-screen below the frame (**KEY MOTION clip**) + TOP "இந்தக் கொலுசு யாரோடது? 🔔"
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–2.6 | a1: waist-up, both women pinching one thin anklet, glaring; chilli mats + saris behind; no feet | stamps 0.0 / 0.5 · l1 Rasathi 0.8–2.6 · TOP | **KEY MOTION 1** |
+| 2 | 2.6–4.2 | punch-in on Lakshmi | l2 Lakshmi 2.6–4.2 | punch-in |
+| 3 | 4.2–5.8 | Thamarai holds the anklet to her ear, finger up | l3 Thamarai 4.2–5.8 | push-in |
+| 4 | 5.8–8.0 | SOUND BEAT (no voice, music ducked): Rasathi's BIG-bell anklet "ஜல் ஜல்" → Lakshmi's tiny-bell "கிணிங் கிணிங்" → the found one "கிணிங் கிணிங்" in Thamarai's fingers | labels under each crop | code jitter on 3 crops |
+| 5 | 8.0–10.4 | Thamarai clasps it on Lakshmi's bare ankle; Lakshmi beaming | ting · l4 Thamarai 8.1–10.4 · TOP "அதே குட்டி மணிச் சத்தம்!" | **KEY MOTION 2** |
+| 6 | 10.4–13.0 | Rasathi laughing, palm on forehead; her goat peeks in beside her | l5 Rasathi 10.4–13.0 · goat bleat · laugh | punch-in |
+| 7 | 13.0–16.0 | Thamarai to camera, finger to her ear | l6 Thamarai 13.1–15.9 · TOP "சத்தத்தை வெச்சே யாருன்னு கண்டுபிடிப்பீங்களா? 👇" | pull-out |
+Verdict 8.1 s. 2 clips. New picture: Rasathi with a small brown goat peeking in (goat calm, no bell on it).
+
+Lines (v3): l1 Rasathi என் வாசல்ல கிடந்தது! · l2 Lakshmi இல்லக்கா, என்னோடது! · l3 Thamarai ஒரு காலை ஆட்டுங்க! · l4 Thamarai லட்சுமி அக்காவோடது! · l5 Rasathi ஆட்டுக்கு மணியா போடலாம்னு இருந்தேன்! · l6 Thamarai சத்தத்த வெச்சே யாருன்னு சொல்லுவீங்களா?
+
+---
 ## v2 — 21 Dec (rewrite after gate 1: 7.5 / 7.8 / 7.8) — ~16 s
 Fixes: NO feet or anklets in the hook frame (waist-up, the two women holding the disputed anklet between them); the hook OPENS on the sound clash — Rasathi stamps "ஜல் ஜல்" (0.0) and Lakshmi stamps "கிணிங் கிணிங்" (0.5), both off-screen below the frame, as angry stamps (fair play by ear); the sound test uses one close crop per anklet with exaggerated bell size (stills + jitter in code, no AI clip of feet); Rasathi gets a funny motive in her self-own; ends ~16 s; end question invites stories.
 Hook (0–2.8): waist-up tug over the anklet + TOP "இந்தக் கொலுசு யாரோடது? 🔔"

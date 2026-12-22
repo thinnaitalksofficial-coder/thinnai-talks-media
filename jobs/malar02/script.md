@@ -1,3 +1,21 @@
+## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (8.2 / 7.7 / 7.4) — 15.8 s
+Fixes: every line fits its slot (tools/syllable_fit.py); m1–m3 cut short; the Malar-solves-it pattern is broken — Malar guesses WRONG first ("just a crow, scaredy-cat"), and KAVIN finds the green feather and the clue; Santa beat dropped; Malar names the parrot only after Kavin's clue. No feather in frame 1. Window stays closed and barred; parrot flies off free.
+Hook (0–2.4): "டொக் டொக்" on glass + Kavin jumps back from the curtained window with a pillow; bird-shaped shadow taps behind the curtain (not readable as a parrot) (**KEY MOTION 1 clip**) + TOP "புது வருஷ காலையில… ஜன்னல்ல யாரு டொக் டொக்?"
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–2.4 | hook clip: curtain, tap-shadow, Kavin jumps back; no feather in frame | tok-tok 0.0/0.4 · m1 Kavin 0.3–2.4 · TOP | **KEY MOTION 1** |
+| 2 | 2.4–4.1 | Malar, arms folded, know-all smile | m2 Malar 2.4–4.1 | push-in |
+| 3 | 4.1–5.7 | CLUE close: Kavin's fingers lift a bright green feather from the sill into the light (0.5 s hold) | m3 Kavin 4.2–5.9 · ting · TOP "க்ளூ: பச்சை இறகு!" | slow push |
+| 4 | 5.7–8.6 | REVEAL: curtain swish → parrot on the OUTER ledge pecks its plain mirrored silhouette in the glass | swish 5.7 · tok-tok · m4 Malar 5.9–8.4 · TOP "டொக் டொக் = கிளி!" | **KEY MOTION 2** (swish) + **KEY MOTION 3** (peck) |
+| 5 | 8.6–11.0 | Kavin beside the glass; his reflection pulls a silly face next to the parrot | m5 Kavin 8.6–11.0 · giggles | punch-in |
+| 6 | 11.0–14.8 | Malar to camera holding the feather, sheepish grin (she was wrong); parrot flies off to the tree outside | m7 Malar 11.2–14.8 · TOP "உங்க வீட்டு மர்மச் சத்தம் கடைசில என்னவா இருந்துச்சு? 👇" | pull-out |
+| 7 | 14.8–15.8 | loop: the curtain (frame 1 without Kavin) | soft tok-tok | still |
+Answer 5.9 s. 3 clips.
+
+Lines (v3): m1 Kavin ஜன்னல்ல யாரு டொக் டொக்? · m2 Malar காக்காதான், பயப்படாதே! · m3 Kavin காக்காவுக்கு பச்சை இறகா? · m4 Malar கிளி! தன்னோடயே சண்டை! · m5 Kavin கண்ணாடி முன்னாடி என்னை மாதிரியே! · m7 Malar உங்க வீட்டு மர்மச் சத்தம் கடைசில என்ன?
+
+---
 ## v2 — 21 Dec (rewrite after gate 1: 7.9 / 8.3 / 7.9) — ~17 s
 Fixes: NO feather in frame 1 (sill out of frame or empty) — the green feather is first seen at 5.6 s, with a 0.5 s hold on Malar's finger before the reveal so viewers can guess; Paati's line and the long tail cut (end ~17 s); the reflection is a plain mirrored silhouette in the glass (not a second detailed parrot); Kavin's mirror joke gets a visible payoff (his reflection pulls a face beside the parrot); end question invites stories. Window stays closed and barred; parrot flies off free.
 Hook (0–2.6): "டொக் டொக்" on glass at 0.0 + Kavin jumps back from the curtained window with a pillow; strong bird-shaped shadow taps behind the curtain (not readable as a parrot) + TOP "புது வருஷ காலையில… ஜன்னல்ல யாரு டொக் டொக்?"

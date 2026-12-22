@@ -23,44 +23,51 @@
   {
    "id": "s1",
    "who": "kavin",
-   "text": "பாட்டி! இன்னொரு சாக்ஸ் காணோம்!",
-   "mood": "surprised"
+   "text": "என் சாக்ஸை யார் எடுக்குறா?",
+   "mood": "surprised",
+   "slot_s": 1.8
   },
   {
    "id": "s2",
    "who": "malar",
-   "text": "நீயே எங்கயாவது போட்டிருப்ப!",
-   "mood": "teasing"
+   "text": "நீயே தொலைச்சிருப்ப!",
+   "mood": "teasing",
+   "slot_s": 1.6
   },
   {
    "id": "s3",
    "who": "paati",
-   "text": "ஷ்… கட்டிலுக்கு அடியில மணிச்சத்தம்!",
-   "mood": "mystery"
+   "text": "ஷ்… கட்டிலடியில மணிச்சத்தம்!",
+   "mood": "mystery",
+   "slot_s": 2.2
   },
   {
    "id": "s4",
    "who": "paati",
    "text": "வாலு… மறுபடியும் நீயா?!",
-   "mood": "surprised"
+   "mood": "surprised",
+   "slot_s": 1.7
   },
   {
    "id": "s5",
    "who": "kavin",
-   "text": "குடு வாலு! அது என் சாக்ஸ்!",
-   "mood": "excited"
+   "text": "குடு வாலு, என் சாக்ஸ்!",
+   "mood": "excited",
+   "slot_s": 1.8
   },
   {
    "id": "s6",
    "who": "malar",
-   "text": "ஐயோ! என் காணாமப் போன கைக்குட்டையும் இங்கதான்!",
-   "mood": "surprised"
+   "text": "பாட்டி! உங்க குல்லாவும் இங்கதான்!",
+   "mood": "surprised",
+   "slot_s": 2.4
   },
   {
    "id": "s7",
    "who": "paati",
-   "text": "உங்க வீட்டுல காணாமப் போன பொருள் கடைசியா எங்க கிடைச்சுது? கமெண்ட்ல சொல்லுங்க!",
-   "mood": "curious"
+   "text": "உங்க வீட்டு திருடன் யாரு?",
+   "mood": "curious",
+   "slot_s": 2.6
   }
  ]
 }

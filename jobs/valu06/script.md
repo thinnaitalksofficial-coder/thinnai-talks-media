@@ -1,3 +1,22 @@
+## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (8.1 / 8.3 / 7.4) — 16.0 s
+Fixes: every line fits its slot at 6.5 syllables/s (tools/syllable_fit.py); Kavin says the hook question in second 1; Kavin's s6 dropped (s6 + s7 did not fit 4.8 s); hug shot gets 2.2 s; one wall shot with a push then a pull-out (no still stretch > 2.5 s without a camera move). The paper's content stays hidden until 6.0 s.
+Hook (0–1.4): low floor shot, Valu bats a crumpled plain paper ball out of a cane basket to Malar's bare feet (**KEY MOTION 1 clip**) + TOP "வாலு ஏன் இந்தக் காகிதத்தையே கொண்டு வர்றான்?" + s1 Kavin from 0.2.
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–1.4 | hook clip (basket → Malar's feet), paper plain, no writing | skitter + ting 0.1 · s1 Kavin 0.2–2.4 · TOP | **KEY MOTION 1** |
+| 2 | 1.4–2.4 | Kavin pointing, amazed | s1 runs over the cut | punch-in |
+| 3 | 2.4–4.8 | Malar sad, hugging knees, ball at her feet, Valu looking up | s2 Malar 2.4–4.8 | slow push-in |
+| 4 | 4.8–6.0 | paw close: Valu nudges the ball into Malar's hand | ting 4.9 · crinkle | **KEY MOTION 2** |
+| 5 | 6.0–8.8 | REVEAL: unfolded crayon drawing of Valu (big red collar, gold bell, no letters) → pull-back to real Valu beside it in the same pose | swell 6.0 · s4 Paati 6.2–8.8 · TOP "அது வாலுவோட படம்!" | pull-back |
+| 6 | 8.8–11.0 | hug: Valu head-butts Malar's cheek, she laughs | s5 Malar 8.8–11.0 · purr | **KEY MOTION 3** |
+| 7 | 11.0–15.0 | wall: drawing on a cloth peg (string high on the wall), Valu proudly under it, kids + Paati | s7 Paati 11.2–14.8 · TOP "உங்க குட்டி வரைஞ்ச படத்தை முதல்ல ரசிச்சது யாரு? 👇" | push-in 11.0–13.0, pull-out 13.0–15.0 |
+| 8 | 15.0–16.0 | end card "வாலுதான் மலரோட முதல் ரசிகன்!" | ting | still |
+Twist seen 6.0 s, said 6.2 s. 3 clips. Pet rule: Valu touches only plain paper; wears only his own red collar + brass bell.
+
+Lines (v3, = voice.json): s1 Kavin வாலு ஏன் இதையே கொண்டு வர்றான்? · s2 Malar அது குப்பை வாலு… பரிசு கிடைக்கல. · s4 Paati அது அவன் படம்டி! குப்பை இல்ல. · s5 Malar உனக்குப் பிடிச்சிருக்கா, வாலு? · s7 Paati உங்க குட்டி வரைஞ்சதை முதல்ல ரசிச்சது யாரு?
+
+---
 ## v2 — 21 Dec (rewrite after gate 1: 7.8 / 8.1 / 8.3) — ~16.6 s
 Fixes: reveal at ~6.2 s (Kavin's ball-game guess cut; Malar's sad beat 2.6 s); hook shows Valu batting the paper ball OUT of a small cane waste-paper basket (paper only) to Malar's feet — what the paper is stays hidden; the drawing reveal is its own big still (big red collar + gold bell, no letters); Kavin's punch line; the two wall shots merged into one push; shorter end question. Valu touches only paper; the peg string stays up on the wall.
 Hook (0–1.4): low floor shot, Valu bats a crumpled paper ball out of a cane basket across the thinnai floor to a girl's bare feet (**KEY MOTION clip**) + TOP "வாலு ஏன் இந்தக் காகிதத்தையே கொண்டு வர்றான்?"

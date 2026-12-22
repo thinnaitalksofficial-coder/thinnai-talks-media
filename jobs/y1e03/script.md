@@ -1,3 +1,19 @@
+## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (7.7 / 7.9 / 7.4) — 15.0 s
+Fixes: every line fits its slot (tools/syllable_fit.py); l1 + l2 now 4.4 s together (l1 is just "அண்ணே… தந்தி!"); FALSE CUE before the twist — Selvi's chin trembles and a tear runs as she reads (looks like bad news) before her first word, low drone; ends 15.0 s on Sundaram's close-up. Electric bulb only; telegram text never readable; no postal logos; no bicycle/road frame.
+Hook (0–2.0): door close-up, Sundaram's khaki arm holding up the buff envelope under the bulb, Selvi blurred behind (**KEY MOTION clip**) + TOP "ராத்திரியில தந்தி… என்ன செய்தி? 😨"
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–2.0 | t1: envelope at the blue door; bulb flicker | far dog bark + creak · l1 Sundaram 0.2–2.2 · TOP | **KEY MOTION 1** |
+| 2 | 2.0–4.4 | t2: Ponnaiyan in his monkey cap, frightened, gripping the door frame | l2 Ponnaiyan 2.0–4.4 · low drone | push-in |
+| 3 | 4.4–7.8 | t3: Selvi reads; 4.4–5.6 chin trembles, a tear (false cue); then gasp of joy | silence 0.3 · l3 Selvi 5.6–7.8 · sting 6.9 on "இரட்டைக் குழந்தை" | **KEY MOTION 2** |
+| 4 | 7.8–10.4 | t4: Ponnaiyan laughs, pulls off his cap, holds out the sweets box | l4 Ponnaiyan 7.8–10.4 · laugh | **KEY MOTION 3** |
+| 5 | 10.4–15.0 | t5: Sundaram close-up, sweet in hand, eyes wet, smiling under the grey moustache | l5 Sundaram 10.6–14.4 · soft music · TOP from 13.0 "உங்க வீட்டுக்கு வந்த மறக்க முடியாத தந்தி / கடிதம் எது? 👇" | slow push |
+Twist 6.9 s. 3 clips.
+
+Lines (v3): l1 Sundaram அண்ணே… தந்தி! · l2 Ponnaiyan தந்தியா? மீனாவுக்கு என்னாச்சோ! · l3 Selvi அண்ணே… இரட்டைக் குழந்தை! · l4 Ponnaiyan ரெண்டு பேத்தி! முதல் இனிப்பு உனக்கு! · l5 Sundaram முப்பது வருஷத்துல… சிரிப்பு கொண்டு வந்த முதல் தந்தி!
+
+---
 ## v2 — 21 Dec (rewrite after gate 1: 7.6 / 7.8 / 8.2) — ~17 s
 Fixes: the twist is drawn out — Selvi reads the first word slowly, 0.4 s silence, then the sting on "இரட்டைக் குழந்தை"; t1 simplified (door close-up: Sundaram's arm + envelope, Selvi blurred behind); shot 6 (bicycle on the road) cut — no vehicle frame; the video ends on Sundaram's wet-eyed close-up and his line (his payoff), CTA over it. Electric bulb only; telegram text never readable; no postal logos.
 Hook (0–2.6): envelope held up at the blue door under the bulb, Selvi's hand to her mouth (blurred) + TOP "ராத்திரியில தந்தி… என்ன செய்தி? 😨"

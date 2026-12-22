@@ -1,3 +1,21 @@
+## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (7.6 / 7.6 / 7.5) — 15.8 s
+Fixes: every line fits its slot (tools/syllable_fit.py); the hook MOVES (one clip: both shouting over the calf, calf flicks its ears and tail); l1 + l2 merged into one quick exchange in the hook; the ring match is no longer a side-by-side comparison — Thamarai only asks "this ring… which cow has it?" and the CALF answers by trotting to its mother, who has the same ring (shown once, as the payoff); fewer animals: Chinnasamy's brown cow is not shown (only named), so clips have one calf + one cow. Calf and cow walk only; nobody near hooves; the calf is never pulled.
+Hook (0–2.6): Chinnasamy and Ponnamma both pointing over a small white calf (right side to camera, no ring visible) (**KEY MOTION clip**) + TOP "இந்தக் கன்னுக்குட்டி யாரோடது?"
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–2.6 | hook clip: both point, calf flicks ears/tail; haystack | moo · l1 Chinnasamy 0.2–1.4 · l2 Ponnamma 1.4–2.7 · TOP | **KEY MOTION 1** |
+| 2 | 2.6–4.2 | Thamarai kneels beside the calf holding out green grass | l3 Thamarai 2.7–4.3 | push-in |
+| 3 | 4.2–6.8 | calf turns its head to the grass → big black ring round its LEFT eye fills the frame, then it trots off frame-right | ting 5.2 · l4 Thamarai 5.2–7.4 | **KEY MOTION 2** |
+| 4 | 6.8–9.4 | calf reaches Ponnamma's white cow at the shed — the cow has the SAME ring, licks its head; Ponnamma beaming | moo · l5 Ponnamma 7.4–9.6 · TOP "அதே கருப்பு வட்டம்!" | **KEY MOTION 3** |
+| 5 | 9.4–11.8 | Chinnasamy laughing, palm on his towel-wrapped head (no cow in frame) | l6 Chinnasamy 9.6–11.8 · laugh | punch-in |
+| 6 | 11.8–15.0 | Thamarai grinning to camera, calf + mother behind | l7 Thamarai 11.9–14.9 · TOP "உங்க குட்டி அம்மா மாதிரியா, அப்பா மாதிரியா? 👇" | pull-out |
+| 7 | 15.0–15.8 | loop to the hook frame | moo | still |
+Clue 5.2 s, payoff 7.4 s. 3 clips.
+
+Lines (v3): l1 Chinnasamy என் கன்னுக்குட்டி! · l2 Ponnamma இல்ல, என்னோடது! · l3 Thamarai கன்னுக்குட்டியே சொல்லும்! · l4 Thamarai இந்த வட்டம்… எந்தப் பசுவுக்கு? · l5 Ponnamma செல்லம்! அம்மாகிட்ட வந்துட்ட! · l6 Chinnasamy அட, என் பசு செவலையாச்சே! · l7 Thamarai உங்க வீட்டுக் குட்டி யாரு மாதிரி?
+
+---
 ## v2 — 21 Dec (rewrite after gate 1: 7.3 / 7.2 / 7.6) — ~17 s
 Fixes: the clue is HIDDEN until 5.6 s — in the hook the calf shows only its RIGHT side (no ring) and neither cow is in frame; Thamarai offers a handful of grass so the calf turns its head by itself (never pulled) and the black ring on its LEFT eye appears; only then a whip to Ponnamma's white cow with the same ring. Hook split into two simple stills (man + calf / woman pointing). Funnier self-own for Chinnasamy; end question grows from the story (family likeness). Calf and cows walk only; nobody near hooves.
 Hook (0–2.8): Chinnasamy and Ponnamma both pointing at a small white calf (right side to camera) + TOP "இந்தக் கன்னுக்குட்டி யாரோடது?"

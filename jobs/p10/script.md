@@ -1,3 +1,22 @@
+## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (8.0 / 7.4 / 7.8) — 16.0 s
+Fixes: every line fits its slot (tools/syllable_fit.py); spoken riddle shortened (full riddle on screen from frame 1); NEW SHAPE, not riddle #5's ask → wrong guess → clue → answer: here both kids RACE off to fetch the answer and come back wearing it — the answer is the gag: Kavin hobbles back in Malar's tiny pink slippers (heels hanging off), Malar flaps in Kavin's huge blue ones. No wrong guess; the swap gag is bigger and is the reveal itself. Low thinnai, no road, no fire/crackers, plain slippers, kids stay on the thinnai.
+Hook (0–2.6): kids crouched like racers, Paati between them, finger up; no feet/step/slippers in frame + TOP "ரெண்டு பேரும் ஒண்ணாப் போவோம், வீட்டுக்குள்ள வர மாட்டோம்! நாங்க யார்?" + chip "புது வருஷ விடுகதைப் போட்டி!"
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–2.6 | race pose, Paati finger up | s1 Paati 0.2–2.6 · TOP riddle | punch-in + slight shake |
+| 2 | 2.6–3.8 | both kids slap the floor and dash out of frame along the thinnai | double slap · s2 Kavin 2.6–3.8 | **KEY MOTION 1 clip** |
+| 3 | 3.8–5.4 | Paati alone, eyebrow up, listening; off-screen "டப் டப்" flip-flop sound | s3 Paati 3.8–5.4 · TOP clue 2 "உன் கால்தான் எங்க வண்டி!" | push-in |
+| 4 | 5.4–7.4 | tilt-down: the kids back at the edge of the thinnai, shown from the knees down — Kavin's feet in tiny pink slippers, heels hanging off; Malar's feet lost in huge blue ones | flap-flap · s4 Kavin 5.6–6.6 · ting · TOP "பதில்: செருப்பு!" | code tilt |
+| 5 | 7.4–9.6 | wide: kids standing proud, then both look down (code punch-in on the feet) | s5 Paati 7.4–9.6 | code punch |
+| 6 | 9.6–11.6 | Kavin trying to walk, pink slipper flipping; Malar flapping behind | s6 Malar 9.6–11.6 · kids laugh | **KEY MOTION 2 clip** (hobble) |
+| 7 | 11.6–15.0 | all three laughing, Kavin still in the pink slippers, winner pose | s7 Kavin 11.7–14.9 · TOP "அவசரத்துல யாரோட செருப்பைப் போட்டுட்டுப் போனீங்க? 👇" | pull-out |
+| 8 | 15.0–16.0 | loop to the race pose | slap | still |
+Answer seen 5.4 s, said 5.6 s. 2 clips + code moves.
+
+Lines (v3): s1 Paati ஒண்ணாப் போவோம், உள்ள வர மாட்டோம்! · s2 Kavin எனக்குத் தெரியும்! · s3 Paati உன் கால்தான் எங்க வண்டி! · s4 Kavin செருப்பு! · s5 Paati பதில் சரி… ஜோடி தப்பு! · s6 Malar உன் கால் என் செருப்புல பாதிதான்! · s7 Kavin உங்க வீட்ல யாரு செருப்பை மாத்திப் போடுவாங்க?
+
+---
 ## v2 — 21 Dec (rewrite after gate 1: 7.2 / 7.6 / 8.1) — ~17 s
 Fixes: the riddle (clue 1) is the TOP text from frame 1 — the race-rules text is dropped (a small "புது வருஷ விடுகதைப் போட்டி!" chip only); Malar's wrong guess and Paati's clue 2 tightened, answer heard ~7.9 s; the slipper swap gets ONE clear wide crop of the step with big high-contrast pairs (big blue + small pink side by side, twice) and Malar says what it means; end question invites stories. Low thinnai, no road, no fire/crackers, plain slippers.
 Hook (0–3.6): kids crouched like racers, both slap the floor at 0.0 (**KEY MOTION clip**), Paati between them, finger up; no feet/step/slippers in frame.

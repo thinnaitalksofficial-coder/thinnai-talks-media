@@ -1,3 +1,24 @@
+## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (8.4 / 7.5 / 7.9) — 16.3 s
+Fixes: every line fits its slot (tools/syllable_fit.py); clue 2 is now MISLEADING but fair — "இரவும் வருவேன், காலையும் வருவேன்!" fits the moon AND the dosa (dinner + breakfast), so Malar's moon guess stays alive; the off-screen tawa sizzle after clue 2 is the real tell, and Kavin, sniffing, gets it; "நான் யார்?" stays on screen only; s7 is the question only. Kitchen, stove and tawa never shown.
+Hook (0–3.0): Paati leans out of the doorway, hand behind her back (**KEY MOTION clip**) + TOP "வட்டமா இருப்பேன், உடம்பெல்லாம் ஓட்டை! நான் யார்?"
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–3.0 | Paati leans out, hand hidden | creak · s1 Paati 0.2–3.0 · TOP clue 1 | **KEY MOTION 1** |
+| 2 | 3.0–5.0 | Malar points up, tilt-up to the full moon | s2 Malar 3.1–5.2 | code tilt |
+| 3 | 5.0–7.2 | Paati teasing, finger wag (doorway only); Malar nods smugly | s3 Paati 5.2–7.6 · TOP clue 2 "இரவும் வருவேன், காலையும் வருவேன்!" | push-in |
+| 4 | 7.2–7.9 | Kavin sniffing the air, eyes light up | sizzle "சுர்ர்" SFX 7.5–8.0 (off-screen) | punch-in |
+| 5 | 7.9–9.5 | REVEAL: plate swings out → code match: the dosa slides over the moon exactly | s4 Kavin 8.0–9.0 · ting · TOP "பதில்: தோசை!" | **KEY MOTION 2** + code match |
+| 6 | 9.5–11.1 | Malar holds the bitten dosa = crescent beside the real moon | s5 Malar 9.5–11.1 | push-in |
+| 7 | 11.1–12.7 | Kavin munching, cheeks full, empty plate up to the sky | s6 Kavin 11.1–12.7 · kids laugh | punch-in |
+| 8 | 12.7–15.5 | Paati laughing with the kids, moon above | s7 Paati 12.8–15.4 · TOP "உங்க குட்டீஸ் தோசை எந்த ஷேப்? 👇" | pull-out |
+| 9 | 15.5–16.3 | loop to Paati at the doorway | soft laugh | still |
+Answer 8.0 s. 2 clips + code moves.
+
+Lines (v3): s1 Paati வட்டமா இருப்பேன், உடம்பெல்லாம் ஓட்டை! · s2 Malar நிலா! அதுலயும் ஓட்டை இருக்கு! · s3 Paati இரவும் வருவேன், காலையும் வருவேன்! · s4 Kavin தோசை! · s5 Malar இப்போ பிறை நிலா! · s6 Kavin இப்போ… அமாவாசை! · s7 Paati உங்க வீட்டு தோசை எந்த ஷேப்?
+Riddle bank note: clue 2 changed from "சூடான கல்லுல சுர்ர்னு பிறப்பேன்" (gave the answer away) — needs the Riddle bank row updated after a pass.
+
+---
 ## v2 — 21 Dec (rewrite after gate 1: 7.6 / 7.7 / 8.3) — ~17 s
 Fixes: wrong-guess stretch shortened, answer heard ~7.8 s; clue 2 shorter with the tawa sizzle only AFTER Paati's clue (6.2–7.4); the dosa-over-moon match is a flat composite in code (not an AI clip); a bigger laugh: after Malar's bite makes a crescent, Kavin eats the rest — "அமாவாசை!"; end question about the kids' dosa shapes (invites stories). Kitchen, stove and tawa never shown.
 Hook (0–2.8): Paati leans out of the doorway, hand behind her back (**KEY MOTION clip**) + TOP clue 1.

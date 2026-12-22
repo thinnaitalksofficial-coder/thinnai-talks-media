@@ -1,3 +1,21 @@
+## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (7.9 / 8.3 / 7.6) — 15.0 s
+Fixes: every line fits its slot (tools/syllable_fit.py); caller line trimmed; l4 and l6 trimmed; the kural card itself is 3.4 s (≤ 3.5) — the narrator starts the kural 1.0 s earlier over the laughing swing shot where the gold chip "குறள் எண் 423" slides in, then the card shows both lines; ends 15.0 s. Kural text exact. Phone screen dark, caller never shown, no stove/lamp.
+Hook (0–3.2): Kamalam paati on the swing, phone to her ear, shocked (**KEY MOTION clip**) + TOP "பேரன் ஆஸ்பத்திரில… பணம் அனுப்பலாமா?"
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–3.2 | k1: Kamalam on the swing, phone to ear, hand on chest; swing stops | crackle · l1 caller 0.1–3.2 (phone filter) · TOP | **KEY MOTION 1** |
+| 2 | 3.2–4.4 | k2: she lowers the phone, eyes narrow, turns to the bedroom door | l2 3.2–4.4 | punch-in |
+| 3 | 4.4–5.8 | k3: Vetri pushes the curtain aside, toothbrush + foam | ting · l3 4.4–5.8 | **KEY MOTION 2 (twist)** |
+| 4 | 5.8–8.0 | k4: Kamalam to the phone, cheeky grin, pointing at Vetri | l4 5.8–8.0 · call-cut beep 7.9 | **KEY MOTION 3** |
+| 5 | 8.0–9.0 | k5: both laughing on the swing, phone face-down; gold chip "குறள் எண் 423" slides in | l5 narrator starts 8.0 · soft music | push-in |
+| 6 | 9.0–12.4 | KURAL CARD (3.4 s): chip "குறள் எண் 423" stays; line 1 at 9.0, line 2 at 10.6; small meaning line "யார் சொன்னாலும், உண்மையைக் கண்டுபிடிப்பதே அறிவு" at 11.6 | l5 continues to 12.4 | slow push |
+| 7 | 12.4–15.0 | k5 crop: Kamalam to camera, finger up | l6 12.4–14.8 · TOP "உங்களுக்கும் இப்படி ஒரு போன் வந்திருக்கா? 👇" | pull-out |
+Twist 4.4 s, punch line ~6.5 s. 3 clips. Kural: எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள் / மெய்ப்பொருள் காண்ப தறிவு (423, unchanged).
+
+Lines (v3): l1 caller பாட்டி, பேரன் ஆஸ்பத்திரியில! பணம் வேணும்! · l2 Kamalam இருங்க… வெற்றீ! · l3 Vetri என்ன பாட்டி? · l4 Kamalam அவன் இங்க பல் தேய்க்கிறான்பா! · l5 narrator (kural, exact) · l6 Kamalam முதல்ல உண்மை, அப்புறம்தான் பணம்!
+
+---
 ## v2 — 21 Dec (rewrite after gate 1: 7.0 / 8.3 / 8.1) — ~17 s
 Fixes: hook is a pure question — no kural chip in the first frame ("குறள் எண் 423" appears from 9.4 s on the kural card); caller line shorter; the kural card is ~5 s with the two kural lines appearing one by one over a slow push (narrator reads ONLY the kural; meaning on the card); a shareable closing line from Kamalam paati instead of a long held card. Phone screen dark, caller never shown, no stove/lamp.
 Hook (0–3.2): Kamalam paati on the swing, phone to her ear, shocked + TOP "பேரன் ஆஸ்பத்திரில… பணம் அனுப்பலாமா?"
