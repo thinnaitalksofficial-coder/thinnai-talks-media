@@ -6,3 +6,4 @@
 - Next: separate spell check + gate 1 (GATE1_BRIEF.md). This agent has no Agent tool, so the parent runs them.
 
 - 22 Dec: v3 line-fit rewrite written (see script.md top block, jobs/REWRITE_22DEC_V3.md); all lines fit their slots. Next: spell check of changed lines → gate 1.
+- 22 Dec v4: judges' named fixes applied (see script.md v4 block); waits for spell check of changed lines + gate 1.

@@ -1,3 +1,20 @@
+## v4 (22 Dec) — fixes after v3 gate 1 (7.8 / 8.0 / 7.9) — 17.6 s
+Fixes: second 1 now has a SPOKEN question — Ponnaiyan (off-screen, opening the door) "ராத்திரியில தந்தியா?!"; l2 no longer repeats it; l3 "அண்ணே… ரெட்டைப் பெண் குழந்தை!" so Ponnaiyan's "ரெண்டு பேத்தி" follows; l5 "சிரிப்ப கொண்டு"; the end question is now VOICED (Selvi, l6) and the old 4.6 s last close-up is split: Sundaram close-up with slow push, then a cut to a warm wide of all three on the doorstep. Electric bulb only; telegram text never readable; no postal logos; no bicycle/road frame.
+Hook (0–2.0): door close-up, Sundaram's khaki arm holding up the buff envelope under the bulb, Selvi blurred behind (**KEY MOTION clip**) + TOP "ராத்திரியில தந்தி… என்ன செய்தி? 😨" + l1 Ponnaiyan (off-screen) from 0.2.
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–2.0 | t1: envelope at the blue door; bulb flicker; door swings open | far dog bark + creak · l1 Ponnaiyan (off-screen) 0.2–1.9 · TOP | **KEY MOTION 1** |
+| 2 | 2.0–4.4 | t2: Ponnaiyan in his monkey cap, frightened, gripping the door frame | l2 Ponnaiyan 2.1–4.3 · low drone | push-in |
+| 3 | 4.4–7.8 | t3: Selvi reads; 4.4–5.6 chin trembles, a tear (false cue); then gasp of joy | silence 0.3 · l3 Selvi 5.6–7.8 · sting 6.9 | **KEY MOTION 2** |
+| 4 | 7.8–10.4 | t4: Ponnaiyan laughs, pulls off his cap, holds out the sweets box | l4 Ponnaiyan 7.8–10.4 · laugh | **KEY MOTION 3** |
+| 5 | 10.4–14.2 | t5: Sundaram close-up, sweet in hand, eyes wet, smiling under the grey moustache | l5 Sundaram 10.5–14.2 · soft music | slow push |
+| 6 | 14.2–17.6 | NEW t6: warm wide of the doorstep under the bulb — Selvi, Ponnaiyan (cap in hand) and Sundaram sharing sweets, Selvi turns toward camera | l6 Selvi 14.3–17.6 · TOP "உங்க வீட்டுக்கு வந்த மறக்க முடியாத தந்தி / கடிதம் எது? 👇" | slow pull-out |
+Twist 6.9 s. 3 clips. New picture: t6 wide (same faces/clothes as t2–t5; nothing readable).
+
+Lines (v4): l1 Ponnaiyan ராத்திரியில தந்தியா?! · l2 Ponnaiyan மீனாவுக்கு என்னாச்சோ! · l3 Selvi அண்ணே… ரெட்டைப் பெண் குழந்தை! · l4 Ponnaiyan ரெண்டு பேத்தி! முதல் இனிப்பு உனக்கு! · l5 Sundaram முப்பது வருஷத்துல… சிரிப்ப கொண்டு வந்த முதல் தந்தி! · l6 Selvi மறக்க முடியாத தந்தி உங்களுக்கு வந்திருக்கா?
+
+---
 ## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (7.7 / 7.9 / 7.4) — 15.0 s
 Fixes: every line fits its slot (tools/syllable_fit.py); l1 + l2 now 4.4 s together (l1 is just "அண்ணே… தந்தி!"); FALSE CUE before the twist — Selvi's chin trembles and a tear runs as she reads (looks like bad news) before her first word, low drone; ends 15.0 s on Sundaram's close-up. Electric bulb only; telegram text never readable; no postal logos; no bicycle/road frame.
 Hook (0–2.0): door close-up, Sundaram's khaki arm holding up the buff envelope under the bulb, Selvi blurred behind (**KEY MOTION clip**) + TOP "ராத்திரியில தந்தி… என்ன செய்தி? 😨"

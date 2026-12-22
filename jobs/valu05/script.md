@@ -1,3 +1,23 @@
+## v4 (22 Dec) — fixes after v3 gate 1 (8.3 / 7.7 / 8.3) — 16.8 s
+Fixes: Paati's missing cap is PLANTED at 2.6–4.0 s (bare-headed Paati pats her head and grumbles), so the reveal pays off twice (socks + cap); the single bell ting moves to 5.0 s (after 4.4 s); Malar's tease dropped; Paati puts the cap back on in shot 7; stronger loop: the last shot is another sock sliding into the cot gap (matches shot 2), end card asks "அடுத்த சாக்ஸ்…?". Valu eats/wears nothing (lies on the socks and the cap, paws one sock).
+Hook (0–1.4): Kavin hopping, one sock on, holding one striped sock, shocked (no cat, no cot gap) + TOP "தினமும் ஒரு சாக்ஸ் மாயம்! யார் எடுக்குறா?" + s1 from 0.1.
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–1.4 | Kavin hopping, shocked | s1 Kavin 0.1–1.9 · TOP | punch-in + shake |
+| 2 | 1.4–2.6 | low floor: a sock half in the SUNLIT gap under the cot | swish | **CLIP A**: sock slides in (no paw) |
+| 3 | 2.6–4.0 | Paati, bare grey bun, patting the top of her head, frowning at an empty peg on the wall | s2 Paati 2.6–4.2 | push-in |
+| 4 | 4.0–6.6 | Malar, finger on lips "shh", head tilted to the cot; Paati behind | ONE ting 5.0 · s3 Malar 5.1–6.6 | push-in |
+| 5 | 6.6–8.4 | REVEAL: Paati lifts the sheet — sunlit heap of socks, the green monkey cap on top like a pillow, Valu curled on it | s4 Paati 6.7–8.4 · TOP "சாக்ஸ் திருடன் = வாலு!" | **CLIP B**: Valu lifts head, slow blink, bell swings |
+| 6 | 8.4–10.2 | Kavin tugs one sock | s5 Kavin 8.4–10.2 · ting | **CLIP C**: paw pins the sock |
+| 7 | 10.2–12.6 | Malar holds up the green monkey cap; Paati takes it and pulls it on, laughing | s6 Malar 10.2–12.6 · kids laugh | punch-in |
+| 8 | 12.6–15.8 | wide: Paati in her cap laughing, kids, Valu on the heap | s7 Paati 12.8–15.4 · TOP "உங்க வீட்டு சாக்ஸ் திருடன் யாரு? 👇" | **CLIP D**: Valu yawns + stretches a paw |
+| 9 | 15.8–16.8 | shot 2 crop: another sock slides into the cot gap (loop to the hook) | ting · end card "அடுத்த சாக்ஸ்…?" | CLIP A reused (first 1 s) |
+Cap planted 2.6 s; twist 6.7 s; cap payoff 10.2 s. 4 clips (A–D) ≈ 400 credits at 4 s. New picture: cap.png (plain green woollen monkey cap, no logo), paati_bare.png (Paati as the Cast sheet, no cap, hand on head; empty wooden peg, no pictures on the wall).
+
+Lines (v4): s1 Kavin என் சாக்ஸை யார் எடுக்குறா? · s2 Paati என் குல்லாவும் காணோமே! · s3 Malar ஷ்… மணிச்சத்தம்! · s4 Paati வாலு… மறுபடியும் நீயா?! · s5 Kavin குடு வாலு, என் சாக்ஸ்! · s6 Malar பாட்டி! உங்க குல்லா இங்கதான்! · s7 Paati உங்க வீட்டு திருடன் யாரு?
+
+---
 ## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (8.0 / 7.8 / 7.9) — 16.8 s
 Fixes: every line fits its slot (tools/syllable_fit.py); Kavin asks the question himself in s1; one absurd item in the heap — Paati's own green woollen monkey cap, lost for a week, found by Malar (reversal: the detective's own thing was stolen too); end line is the question only. Valu eats/wears nothing (lies on the socks and the cap, paws one sock).
 Hook (0–1.2): Kavin hopping, one sock on, holding one striped sock, shocked (no cat, no cot gap) + TOP "தினமும் ஒரு சாக்ஸ் மாயம்! யார் எடுக்குறா?" + s1 from 0.1.

@@ -6,3 +6,4 @@
 - 0 credits spent. No pictures/clips in scope.
 
 - 22 Dec: v3 line-fit rewrite written (see script.md top block, jobs/REWRITE_22DEC_V3.md); all lines fit their slots. Next: spell check of changed lines → gate 1.
+- 22 Dec v4: judges' named fixes applied (see script.md v4 block); waits for spell check of changed lines + gate 1.
