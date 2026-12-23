@@ -1,0 +1,58 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.3,
+ "voices": {
+  "narrator": {
+   "speaker": "neha",
+   "pace": 1.0
+  },
+  "ponni": {
+   "speaker": "pooja",
+   "pitch": 0.2,
+   "pace": 1.1
+  },
+  "chinna": {
+   "speaker": "rohan",
+   "pitch": 0.3,
+   "pace": 1.2
+  },
+  "kannu": {
+   "speaker": "dev",
+   "pitch": 0.1,
+   "pace": 0.95
+  }
+ },
+ "lines": [
+  {
+   "id": "l5",
+   "who": "chinna",
+   "text": "ஓ… சாரி பொன்னி!",
+   "mood": "funny",
+   "slot_s": 1.15
+  },
+  {
+   "id": "l6",
+   "who": "narrator",
+   "text": "இருவாச்சி அம்மா மாசக்கணக்கா உள்ளேயே இருப்பா!",
+   "mood": "warm",
+   "slot_s": 3.3
+  },
+  {
+   "id": "l6b",
+   "who": "chinna",
+   "text": "நிஜமாவா?! பழம் தரட்டுமா?",
+   "mood": "surprised",
+   "slot_s": 2.3
+  },
+  {
+   "id": "l7",
+   "who": "chinna",
+   "text": "கேட்காம உதவலாமா? நீங்க சொல்லுங்க!",
+   "mood": "happy",
+   "slot_s": 2.6
+  }
+ ],
+ "_note": "y2e02 script v8 (23 Dec 2026): only the 4 new lines l5, l6, l6b, l7. l1, l2 reused from voice-y2e02-47; l3, l4 reused from voice-y2e02-42. v7 file = voice_v7.json."
+}

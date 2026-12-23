@@ -1,5 +1,5 @@
 {
- "_note": "y3e02 script v4 (23 Dec 2026): only the 2 new lines m2, m3. l1 and l6 reused unchanged from release voice-y3e02-41 (same voices). m4 dropped. v3 file = voice_v3.json.",
+ "_note": "y3e02 script v5 (23 Dec 2026, 3:35 PM fix round): 3 new lines q1, m2, m3. l6 reused unchanged from release voice-y3e02-41. l1 dropped. v4 file = voice_v4.json.",
  "model": "bulbul:v3",
  "language_code": "ta-IN",
  "sample_rate": 48000,
@@ -18,18 +18,25 @@
  },
  "lines": [
   {
+   "id": "q1",
+   "who": "kamakshi",
+   "text": "இன்னைக்கு ரெண்டு ஹார்னா… மூணா?",
+   "mood": "teasing",
+   "slot_s": 1.9
+  },
+  {
    "id": "m2",
    "who": "kamakshi",
-   "text": "ஆட்டுங்க… ஆனா ரெண்டு ஹார்ன் எனக்குத்தான்!",
+   "text": "நீங்களே ஆட்டுங்க… ரெண்டு ஹார்ன் எனக்குத்தான்!",
    "mood": "teasing",
-   "slot_s": 2.8
+   "slot_s": 2.9
   },
   {
    "id": "m3",
    "who": "kamakshi",
    "text": "மூணா?! எனக்கு எப்பவும் ரெண்டுதான்!",
    "mood": "surprised",
-   "slot_s": 2.5
+   "slot_s": 2.4
   }
  ]
 }

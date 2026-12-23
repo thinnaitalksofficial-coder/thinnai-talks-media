@@ -1,3 +1,21 @@
+# Y3 சின்ன ஸ்டேஷன் — E02 "மூணாவது ஹார்ன்" — script v5 (23 Dec 2026, 3:35 PM fix round), 14.6 s, 9:16 — overrides v4/v3 below
+Why v5: v4 gate 1 = 7.1 · 8.2 · 7.6 (hook question meant nothing to a new viewer, 0–6.4 s all stills, 5 s still ending, cloth cropped out in 1b/3b, m2 slot too short, caption/voice spelling mismatch). v5: opens on MOTION (paid clip c3f) with a short spoken question by ~1 s; l1 grumble DROPPED (m2 now says why he waves); third horn 6.45 s, reveal 6.8 s; ending 2.7 s after the last line; crops keep the yellow cloth; m2 slot widened. 3 new voice lines (q1, m2, m3); l6 reused from voice-y3e02-41. Reuses paid clips c3f + c4 only — 0 new credits.
+Hook: spoken + top text "இன்னைக்கு ரெண்டு ஹார்னா… மூணா? 🚂" over an old man stiffly waving a yellow cloth at a far train — asks how many horns, not who blows them or why.
+
+| # | Time | Picture (still / motion) | Voice / on-screen text / sound |
+|---|---|---|---|
+| 1 | 0.0–2.0 | c3f MOTION, upper-body crop [0.36,0.12,0.56,0.56] (judged safe): Rangan stiffly waves the yellow cloth overhead under the neem + shelter; no ground/edge | TOP: "இன்னைக்கு ரெண்டு ஹார்னா… மூணா? 🚂" · **q1 Kamakshi (NEW, teasing, off-screen from the bench): "இன்னைக்கு ரெண்டு ஹார்னா… மூணா?"** (0.1–2.0) · far rumble from 0.0 |
+| 2 | 2.0–5.1 | s1f STILL, upper-body crop from x≈0.15 (yellow cloth in frame, no feet, no yellow line/track), slow push: Rangan holds the cloth out, Kamakshi on the bench, hand on her aching shoulder, proud smile | **m2 Kamakshi (NEW, the plant): "நீங்களே ஆட்டுங்க… ரெண்டு ஹார்ன் எனக்குத்தான்!"** (2.1–5.0) · BIG bottom caption, same words (எனக்குத்தான்) |
+| 3 | 5.1–6.0 | c3f MOTION, upper-body crop: Rangan waves | Horn 1 at 5.2, horn 2 at 5.75 · ONE horn card: "பாம்!" → "பாம்! பாம்!" |
+| 3b | 6.0–6.8 | c3f MOTION, sky/horizon crop [0.20,0.07,0.43,0.43] (raised cloth stays in frame) against the far headlight; no bodies, no platform | beat of quiet… horn 3 at 6.45 (longer) — card gains a third gold "பாம்!" · headlight flare |
+| 4 | 6.8–9.3 | c4 MOTION: son seated INSIDE the cab, waving through the window (reveal 6.8 s) | TOP: "டிரைவர்… அவங்க பையன்" · **m3 Kamakshi (NEW, mock-jealous): "மூணா?! எனக்கு எப்பவும் ரெண்டுதான்!"** (6.85–9.25) |
+| 5 | 9.3–10.1 | c3f MOTION tail, upper-body crop: Rangan, silent, waves HIGHER, small proud grin | no words, pad swell |
+| 6 | 10.1–12.0 | s6f STILL punch-in: his hand tucks the folded cloth into his shirt pocket, both faces | l6 Rangan (reused): "நாளைக்கும்… நானே காட்டறேன்." (10.2–11.9) · END question appears TOP at 10.1: "உங்க வீட்ல யாரு பாசத்தை வெளிய காட்டவே மாட்டாங்க? 👇" |
+| 7 | 12.0–14.6 | s6f bench-only crop (no line/track), slow push: her head on his shoulder, golden light | END text stays · ting, birds · last frame = the cloth again (loops to shot 1) |
+
+Dropped from v4: l1 (3.56 s grumble), the "இன்னைக்கு எத்தனை ஹார்ன்?" text, the 5 s s6f ending. Twist: third horn 6.45 s, reveal 6.8 s. Total 14.6 s; 2.7 s after the last line.
+Safety: every person frame on the bench/shelter side (no yellow line, track or edge at anyone's feet; shot 7 bench-only — raw s6 shows track, crop it out); train only as a far headlight or the cab interior; son never leans out; wrist bands painted out (c3f, s1f, s6f); invented station name only; no readable numbers. Code-made sound only.
+
 # Y3 சின்ன ஸ்டேஷன் — E02 "மூணாவது ஹார்ன்" — script v4 (23 Dec 2026), 16.4 s, 9:16 — overrides v3 below
 Why v4: Sriram pressed Approve on card 40 (22 Dec 8:11 PM). v3 failed gate 1 (6.9 · 7.9 · 7.8): hook was a statement, 10 s slow tail after the reveal. v4 = question hook, same plant/twist, tail cut from 10.5 s to 5.8 s, m4 dropped. Only 2 new voice lines (m2, m3); l1, l6 reused from voice-y3e02-41. Reuses the 3 paid clips' footage (c3f, c4) — 0 new credits.
 Hook question (top text, 0–3.6 s): "இன்னைக்கு எத்தனை ஹார்ன்? 🚂" — asks a count; does not say who the horn is for or that a third comes.

@@ -26,33 +26,33 @@
  },
  "lines": [
   {
+   "id": "l6",
+   "who": "ponni",
+   "text": "நான் மாசக்கணக்கா உள்ளேதான்… இப்போ பறக்கவே முடியாது!",
+   "mood": "warm, a little stern",
+   "slot_s": 3.65
+  },
+  {
    "id": "l5",
    "who": "chinna",
    "text": "ஓ… சாரி பொன்னி!",
-   "mood": "funny",
-   "slot_s": 1.15
-  },
-  {
-   "id": "l6",
-   "who": "narrator",
-   "text": "இருவாச்சி அம்மா மாசக்கணக்கா உள்ளேயே இருப்பா!",
-   "mood": "warm",
-   "slot_s": 3.3
+   "mood": "sheepish",
+   "slot_s": 1.1
   },
   {
    "id": "l6b",
    "who": "chinna",
-   "text": "நிஜமாவா?! பழம் தரட்டுமா?",
-   "mood": "surprised",
-   "slot_s": 2.3
+   "text": "பழம் தரட்டுமா?",
+   "mood": "asking, gentle",
+   "slot_s": 1.45
   },
   {
    "id": "l7",
    "who": "chinna",
-   "text": "கேட்காம உதவலாமா? நீங்க சொல்லுங்க!",
-   "mood": "happy",
-   "slot_s": 2.6
+   "text": "உங்க வீட்ல கேட்காம உதவி பண்ணி சொதப்பினது யாரு?",
+   "mood": "playful",
+   "slot_s": 3.35
   }
  ],
- "_note": "y2e02 script v8 (23 Dec 2026): only the 4 new lines l5, l6, l6b, l7. l1, l2 reused from voice-y2e02-47; l3, l4 reused from voice-y2e02-42. v7 file = voice_v7.json."
+ "_note": "y2e02 script v9 (23 Dec 2026, 3:35 PM fix round): 4 new lines l6 (now Ponni, not narrator), l5, l6b, l7. l1, l2 reused from voice-y2e02-47; l3, l4 from voice-y2e02-42. v8 file = voice_v8.json."
 }
