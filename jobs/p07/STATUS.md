@@ -89,3 +89,8 @@ STOPPED: freshness judge rates "32 guards = tongue" as the most guessable riddle
 
 ## 21 Dec — v11 rebuilt in a fresh container (daily run), 0 credits
 - Same inputs as the v11 section (Canva re-exports, voice-p07-44 + voice-p07fix20-46 with s3 atempo 1.12, the 3 OpenArt clips downloaded only). Build needs TT_FONT=tools/reel_engine/fonts/NotoSansTamil.ttf. /home/claude/work/p07/P07_kolam_v11_9x16.mp4, 19.42 s, check.py --short PASS (identical to check_final_v11.json). Review images regenerated at the brief paths.
+
+## 23 Dec — rebuilt + hosted post-p07 for posting (Sriram approved post-anyway 22 Dec 8:11 PM)
+- Rebuilt in a fresh container from the same inputs (Canva re-exports, voice-p07-44 + voice-p07fix20-46 with s3 atempo 1.12, the 3 OpenArt clips downloaded only; 0 credits). Output is byte-identical to the dashboard v11 (sha256 db1a8585…4c47), 19.42 s, check.py --short PASS (-13.7 LUFS, TP -1.4).
+- cover.jpg = frame at 1.8 s (Paati + riddle caption), 1080x1920.
+- Hosted: release post-p07 → P07_S08E04_riddle4_kolam_9x16.mp4 + cover.jpg.
