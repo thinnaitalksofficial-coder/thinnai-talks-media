@@ -26,46 +26,33 @@
  },
  "lines": [
   {
-   "id": "l1",
-   "who": "chinna",
-   "text": "ஐயோ! பொன்னி வீட்டை யாரு பூசி மூடினது?",
-   "mood": "surprised"
-  },
-  {
-   "id": "l2",
-   "who": "chinna",
-   "text": "பொன்னி! நான் திறந்து விடுறேன்!",
-   "mood": "excited"
-  },
-  {
-   "id": "l3",
-   "who": "kannu",
-   "text": "இரு… கேட்டுப் பாப்போம்.",
-   "mood": "calm"
-  },
-  {
-   "id": "l4",
-   "who": "ponni",
-   "text": "நானேதான் பூசினேன்! உள்ள என் முட்டை இருக்கு!",
-   "mood": "happy"
-  },
-  {
    "id": "l5",
    "who": "chinna",
-   "text": "அடடா, நான் திறக்கப் போனேனே!",
-   "mood": "funny"
+   "text": "ஓ… சாரி பொன்னி!",
+   "mood": "funny",
+   "slot_s": 1.15
   },
   {
    "id": "l6",
    "who": "narrator",
-   "text": "இருவாச்சி அம்மா முட்டைக்காக மாசக்கணக்கா உள்ளேயே இருப்பா, அப்பா பழம் ஊட்டுவாரு!",
-   "mood": "warm"
+   "text": "இருவாச்சி அம்மா மாசக்கணக்கா உள்ளேயே இருப்பா!",
+   "mood": "warm",
+   "slot_s": 3.3
+  },
+  {
+   "id": "l6b",
+   "who": "chinna",
+   "text": "நிஜமாவா?! பழம் தரட்டுமா?",
+   "mood": "surprised",
+   "slot_s": 2.3
   },
   {
    "id": "l7",
    "who": "chinna",
-   "text": "யாரும் கேட்காமலே உதவி பண்ணி சொதப்பினது என்ன?",
-   "mood": "happy"
+   "text": "கேட்காம உதவலாமா? நீங்க சொல்லுங்க!",
+   "mood": "happy",
+   "slot_s": 2.6
   }
- ]
+ ],
+ "_note": "y2e02 script v8 (23 Dec 2026): only the 4 new lines l5, l6, l6b, l7. l1, l2 reused from voice-y2e02-47; l3, l4 reused from voice-y2e02-42. v7 file = voice_v7.json."
 }

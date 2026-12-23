@@ -1,3 +1,24 @@
+# Y2 குறிஞ்சிக் காட்டுக் கதைகள் — E02 "கேட்டுட்டு உதவு" — script v8 (23 Dec 2026), 20.0 s, 9:16 — overrides v7/v6 below
+Why v8: Sriram pressed Approve on card 41 (22 Dec 8:11 PM): one more rewrite for a later slot. Gate 2 on v7 animatic was 7.43 (hook 7.0, freshness 7.4, craft 7.9, continuity FAIL). v8 applies the judges' list: faster first 5 s (beak by ~5.3 s), motion on shot 1, fact ~3 s at normal speed, NO moral banner, sheepish 1.2 s, Chinna's "நிஜமாவா?" reaction + moon-phase flick, Chinna now ASKS before helping (the lesson as an action), new end question parents argue over. (Numbered v8 because v7 already exists.)
+Hook: top text only "பொன்னியை உள்ள பூட்டினது யாரு? 🤔" (bottom hook caption dropped); l1 is the same shocked question.
+
+| # | Time | Picture (still / motion) | Voice / on-screen text / sound |
+|---|---|---|---|
+| 1 | 0.0–2.3 | s1 + PLANNED MOTION clip A: Chinna's face beside the mud-walled hollow, gasps, paw to mouth (tight on the trunk) | TOP: "பொன்னியை உள்ள பூட்டினது யாரு? 🤔" · l1 Chinna (reused 47): "ஐயோ! பொன்னி வீட்டை யாரு பூசி மூடினது?" (0.0–2.3) · gasp sting |
+| 2 | 2.3–3.8 | s2 STILL with small shake: Chinna PATS the wall with both paws (no clawing) | l2 Chinna (reused 47): "பொன்னி! நான் திறந்து விடுறேன்!" (2.3–3.77) · pat-pat foley |
+| 3 | 3.8–5.3 | s3 STILL, ease from paws to eye: Kannu knocks politely on the wall, leans one huge eye to the slit | l3 Kannu (reused 42): "இரு… கேட்டுப் பாப்போம்." (3.85–5.27) · two soft knocks |
+| 4 | 5.3–8.1 | s4 tight + PLANNED MOTION clip B: Ponni's yellow beak pokes out of the slit, eye visible, egg only a warm glow | l4 Ponni (reused 42): "நானேதான் பூசினேன்! உள்ள என் முட்டை இருக்கு!" (5.35–8.08) — twist heard ~6.0 s · pop + chime |
+| 5 | 8.1–9.3 | s5 STILL: Chinna frozen, paws up, sheepish grin, mud fleck on nose (1.2 s) | **l5 Chinna (NEW): "ஓ… சாரி பொன்னி!"** (8.15–9.15) · boing |
+| 6 | 9.3–12.7 | s4 wide crop STILL + push: whole sealed wall + slit + beak + Kurinji flowers; code-drawn moon icons top-right flick crescent → full → crescent at 10.8–12.0 (no text) | **l6 narrator (NEW, true fact): "இருவாச்சி அம்மா மாசக்கணக்கா உள்ளேயே இருப்பா!"** (9.35–12.45) · birdsong |
+| 7 | 12.7–15.0 | s6 STILL (regenerated, Chinna locked to s1): Chinna holds a ripe wild fig up to the slit, asking, eyebrows up | **l6b Chinna (NEW, asks first): "நிஜமாவா?! பழம் தரட்டுமா?"** (12.75–14.75) · Ponni's beak nods (in clip C start) |
+| 8 | 15.0–16.6 | PLANNED MOTION clip C from s6: hard cut on the fig pass — beak takes the fig through the slit, Kannu smiles | no voice · soft chime + flute |
+| 9 | 16.6–20.0 | s7 STILL (regenerated, Chinna locked to s1), branch crop with no sky/drop: Chinna winks to camera, Kannu blinks, Ponni's beak tip waves | **l7 Chinna (NEW, end question): "கேட்காம உதவலாமா? நீங்க சொல்லுங்க!"** (16.7–19.2) · TOP: "கேட்காம உதவலாமா? 🤔 நீங்க சொல்லுங்க 👇" · hold to 20.0 |
+
+Removed: "கேட்டுட்டு உதவு!" banner (and any moral text), father-hornbill s8 shot (fact now ~3.1 s over the wall), old l6 6.6 s fact, old l5, old l7.
+Continuity (fixes the gate-2 FAIL): s6 and s7 regenerated in Canva with s1 as the image reference — Chinna = Malabar giant squirrel, deep maroon fur, cream-gold belly, slender, long bushy maroon tail, same big dark eyes as s1 (NOT pale tan, NOT stubby). Kannu and Ponni as in s1–s4.
+Planned motion (gate 3, only after gate 2 passes): A s1 gasp/paw-to-mouth, B s4 beak out, C s6 fig handover — OpenArt Kling 3.0 std, 4 s ×3 = 300 credits (5 s = 125 each).
+Safety: tight on the trunk, every prompt "no ground, no depth below, no sky", nobody slips/falls; no clawing or breaking (patting/knocking only); fig = natural food; egg never touched; fact true and sourced (see v6 sources below). Code-made sound only.
+
 # Y2 குறிஞ்சிக் காட்டுக் கதைகள் — E02 v6 "கேட்டுட்டு உதவு" (Ask, then help), ~22 s, 9:16
 
 ## v7 (20 Dec 2026 fix round after gate 2 on 19 Dec) — overrides the rows below where they differ
