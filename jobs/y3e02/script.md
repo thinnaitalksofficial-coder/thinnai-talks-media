@@ -6,7 +6,7 @@ Hook question (top text, 0–3.6 s): "இன்னைக்கு எத்த�
 |---|---|---|---|
 | 1 | 0.0–1.2 | s0 STILL + push: Rangan's hand holds the yellow cloth at arm's length, suspicious frown | TOP: "இன்னைக்கு எத்தனை ஹார்ன்? 🚂" · l1 Rangan (reused, teasing): "நானா? இந்த மஞ்சள் துணியை ஆட்டணுமா? ஊரே சிரிக்கும்!" (0.0–3.56) |
 | 1b | 1.2–3.6 | s1f STILL, crop x ≥ 0.35 (bench side only, no yellow line/track): Rangan holds the cloth out, Kamakshi on the bench, hand on her shoulder; punch on his frown at 2.5 | (l1 continues) |
-| 2 | 3.6–6.4 | s2 STILL: Kamakshi close on the bench, hand on aching shoulder, proud little smile | **m2 Kamakshi (NEW, plant): "ஆட்டுங்க… ஆனா ரெண்டு ஹார்ன் எனக்குதான்!"** (3.65–6.2) · far rumble rising |
+| 2 | 3.6–6.4 | s2 STILL: Kamakshi close on the bench, hand on aching shoulder, proud little smile | **m2 Kamakshi (NEW, plant): "ஆட்டுங்க… ஆனா ரெண்டு ஹார்ன் எனக்குத்தான்!"** (3.65–6.2) · far rumble rising |
 | 3 | 6.4–7.3 | c3f MOTION (existing clip), upper-body crop [0.36,0.12,0.56,0.56] under the neem + shelter: Rangan stiffly waves the cloth overhead; no ground/edge in frame | Horn 1 at 6.55, horn 2 at 7.15 · ONE horn card: "பாம்!" → "பாம்! பாம்!" |
 | 3b | 7.3–8.0 | c3f MOTION, sky/horizon crop [0.08,0.07,0.43,0.43]: raised cloth against the far headlight (no bodies, no platform) | beat of quiet… horn 3 at 7.85 (longer) — card gains a third gold "பாம்!" · headlight flare |
 | 4 | 8.0–10.6 | c4 MOTION (existing clip): son seated INSIDE the cab, waving through the window (reveal 8.0 s) | TOP: "டிரைவர்… அவங்க பையன்" · **m3 Kamakshi (NEW, mock-jealous): "மூணா?! எனக்கு எப்பவும் ரெண்டுதான்!"** (8.05–10.45) |
