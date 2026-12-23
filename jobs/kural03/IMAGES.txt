@@ -1,0 +1,10 @@
+Canva AI generate-image (23 Dec 2026, daily run fork), then Phone Wallpaper design -> PNG 1080x1920. k1 is the look reference for k2-k5 (k5 also uses k3).
+Look lines (same words in every prompt):
+ KAMALAM = Kamalam, a 66-year-old Tamil grandmother, silver hair in a low bun, gold-rimmed glasses on a black cord, small gold stud earrings, plain lavender cotton saree with a thin purple border
+ VETRI = Vetri, a 20-year-old Tamil young man, messy black hair just out of bed, white round-neck vest (sleeveless), blue checked shorts
+ SET = small Coimbatore flat hall at 7 AM: wooden swing on iron chains, green window grills, morning sun, small wooden stool with a steel coffee tumbler, bedroom doorway with a faded orange curtain
+k1.png  design DAHehHYXUxA  media MAHehBuSJqQ  hook: Kamalam on the swing, phone to ear, shocked, hand on chest
+k2.png  design DAHehIiBUzI  media MAHehMuTGig  she lowers the phone, eyes narrow, turns to the doorway
+k3.png  design DAHehM5AEKo  media MAHehCuzPFE  twist: Vetri pushes the curtain aside, toothbrush + foam
+k4.png  design DAHehKM9zmY  media MAHehMhval4  Kamalam grins into the phone, thumb pointing back; Vetri frozen in the doorway
+k5.png  design DAHehEHihAM  media MAHehHB2nvY  both laughing on the swing, phone face-down on the stool (redo: first try DAHehMTkbuQ / MAHehGHg0mE had Vetri in a sleeved T-shirt and a different face - not used)
