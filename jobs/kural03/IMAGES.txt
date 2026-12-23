@@ -8,3 +8,8 @@ k2.png  design DAHehIiBUzI  media MAHehMuTGig  she lowers the phone, eyes narrow
 k3.png  design DAHehM5AEKo  media MAHehCuzPFE  twist: Vetri pushes the curtain aside, toothbrush + foam
 k4.png  design DAHehKM9zmY  media MAHehMhval4  Kamalam grins into the phone, thumb pointing back; Vetri frozen in the doorway
 k5.png  design DAHehEHihAM  media MAHehHB2nvY  both laughing on the swing, phone face-down on the stool (redo: first try DAHehMTkbuQ / MAHehGHg0mE had Vetri in a sleeved T-shirt and a different face - not used)
+--- 23 Dec 3:35 PM fix round (gate 2 notes) ---
+k4a.png design DAHeiqBljlk  media MAHeigbCRNo  replaces old k4 (phone melted into the hand): Kamalam grins into the phone (clean hand, 5 fingers), thumb pointing back. Refs k1 + old k4
+k4b.png design DAHeirj2vhY  media MAHeio5pyqQ  Vetri waist-up, large and sharp in the doorway, toothbrush + foam, eyebrows up. Ref k3
+k6.png  design DAHeiqThz4g  media MAHeiq5bIcw  Kamalam close-up, relieved laugh, hand on chest (splits the old 8 s k5 stretch). Refs k1 + k5
+k4.png kept as k4_old (not used)

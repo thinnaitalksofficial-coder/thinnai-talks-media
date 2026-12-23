@@ -11,3 +11,11 @@
 - Kural card text placed below the faces (0.46 / 0.60 / 0.735 H) so the laughing faces stay clear.
 - Video /home/claude/work/kural03/KURAL03_animatic_9x16.mp4 (not committed). Review: kural03_animatic_contact_sheet.jpg, kural03_animatic_first3s.jpg. Brief: GATE2_BRIEF.md.
 - Next: gate 2 (3 judges + continuity). If ≥ 7.5 and fixes are not needed: 3 OpenArt clips k1/k3/k4 (≈ 300 credits) in one batch.
+
+## 23 Dec 3:35 PM — animatic v2 (gate-2 fixes), 0 credits
+- Gate 2 v1: 7.9 · 7.7 · 7.5 = 7.70, continuity FAIL (k4 phone melted into her hand, Vetri small/soft), 8 s on k5, meaning line only 1.2 s.
+- New Canva stills k4a (clean phone hand), k4b (Vetri large and sharp), k6 (Kamalam relieved laugh close-up) — see IMAGES.txt.
+- Re-cut: 5.6–6.7 k4a, 6.7–7.9 k4b, then k5 wide 7.9–9.4 / k6 9.4–11.0 / k5 Vetri side 11.0–12.8 / k6 12.8–14.4 / k5 two-shot 14.4–16.0 — no framing holds > 1.8 s. Kural voice l5 from 7.95 (was 8.1), l6 12.8 (was 12.95); "குறள் எண் 423" 7.95–12.75; meaning line 10.2–12.75 (2.55 s, was 1.2 s). Total 16.0 s (was 16.3). Voice unchanged (voice-kural03-49), script = passed v3.
+- Loudness: pre-loud -15.7 → volume +3.2 dB, 4x-oversampled alimiter 0.70 level=false → -14.8 LUFS, TP -2.8. check.py --short PASS (check_animatic_v2.json).
+- /home/claude/work/kural03/KURAL03_animatic_v2_9x16.mp4 (not committed). Review: kural03_v2_contact_sheet.jpg, kural03_v2_first3s.jpg. plan_vk.json = v2 (v1 kept as plan_vk_v1_animatic.json).
+- Next: gate 2 again (3 judges + continuity). Motion plan unchanged in count: k1, k3, k4a ≈ 300 credits after a pass.

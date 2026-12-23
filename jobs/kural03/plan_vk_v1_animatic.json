@@ -1,0 +1,349 @@
+{
+ "dur": 16.3,
+ "xf": 0.0,
+ "out": "KURAL03_animatic_9x16.mp4",
+ "amb": 0.004,
+ "birds": true,
+ "no_fade_in": true,
+ "cap_style": "hc",
+ "voice_release": "voice-kural03-49 (l1 phone-filtered -> l1p by sfx_kural03.py)",
+ "twist_s": 4.45,
+ "punch_line_s": 6.5,
+ "motion_clips_planned": [
+  {
+   "shot": "1 (0.0-3.0)",
+   "img": "k1.png",
+   "prompt": "Grandmother on the wooden swing presses the phone to her ear, her eyes widen in shock, her hand moves to her chest; the swing slows to a stop. Camera slow push-in. Phone screen never visible. No text.",
+   "tool": "OpenArt Kling 3.0 std 4 s",
+   "credits": 100
+  },
+  {
+   "shot": "3 (4.4-5.6, twist)",
+   "img": "k3.png",
+   "prompt": "Young man pushes the orange curtain aside and steps into the doorway, toothbrush in his mouth with foam, blinking sleepily. Camera still. No text.",
+   "tool": "OpenArt Kling 3.0 std 4 s",
+   "credits": 100
+  },
+  {
+   "shot": "4 (5.6-7.9)",
+   "img": "k4.png",
+   "prompt": "Grandmother grins and speaks into the phone while pointing back with her thumb; the young man in the doorway freezes and raises his eyebrows. Camera still. Phone screen never visible. No text.",
+   "tool": "OpenArt Kling 3.0 std 4 s",
+   "credits": 100
+  }
+ ],
+ "motion_clips_total_credits": 300,
+ "texts": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "text": "பேரன் ஆஸ்பத்திரியில…\nபணம் அனுப்பலாமா?",
+   "pos": 0.05,
+   "size": 84,
+   "bold": 2
+  },
+  {
+   "t0": 0.15,
+   "t1": 2.85,
+   "text": "பாட்டி, பேரன் ஆஸ்பத்திரியில!\nபணம் வேணும்!",
+   "pos": "low",
+   "size": 62,
+   "bold": 1
+  },
+  {
+   "t0": 3.0,
+   "t1": 4.35,
+   "text": "இருங்க… வெற்றீ!",
+   "pos": "low",
+   "size": 72,
+   "bold": 1
+  },
+  {
+   "t0": 4.45,
+   "t1": 5.55,
+   "text": "என்ன பாட்டி?",
+   "pos": "low",
+   "size": 72,
+   "bold": 1
+  },
+  {
+   "t0": 5.7,
+   "t1": 7.9,
+   "text": "அவன் இங்க\nபல் தேய்க்கிறான்பா!",
+   "pos": "low",
+   "size": 72,
+   "bold": 2
+  },
+  {
+   "t0": 8.0,
+   "t1": 12.8,
+   "text": "குறள் எண் 423",
+   "pos": 0.05,
+   "size": 76,
+   "bold": 2
+  },
+  {
+   "t0": 9.0,
+   "t1": 12.8,
+   "text": "எப்பொருள் யார்யார்வாய்க்\nகேட்பினும் அப்பொருள்",
+   "pos": 0.46,
+   "size": 66,
+   "bold": 1
+  },
+  {
+   "t0": 10.6,
+   "t1": 12.8,
+   "text": "மெய்ப்பொருள் காண்ப தறிவு.",
+   "pos": 0.6,
+   "size": 66,
+   "bold": 1
+  },
+  {
+   "t0": 11.6,
+   "t1": 12.8,
+   "text": "யார் சொன்னாலும், உண்மையைக்\nகண்டுபிடிப்பதே அறிவு",
+   "pos": 0.735,
+   "size": 52,
+   "bold": 0
+  },
+  {
+   "t0": 12.95,
+   "t1": 15.55,
+   "text": "முதல்ல உண்மை,\nஅப்புறம்தான் பணம்!",
+   "pos": "low",
+   "size": 74,
+   "bold": 2
+  },
+  {
+   "t0": 13.0,
+   "t1": 16.3,
+   "text": "உங்களுக்கும் இப்படி ஒரு\nபோன் வந்திருக்கா?",
+   "pos": 0.05,
+   "size": 76,
+   "bold": 2
+  }
+ ],
+ "voice": [
+  {
+   "id": "crackle",
+   "t": 0.0,
+   "vol": 0.6
+  },
+  {
+   "id": "l1p",
+   "t": 0.1
+  },
+  {
+   "id": "l2",
+   "t": 3.0
+  },
+  {
+   "id": "ting",
+   "t": 4.35,
+   "vol": 0.5
+  },
+  {
+   "id": "l3",
+   "t": 4.45
+  },
+  {
+   "id": "l4",
+   "t": 5.7
+  },
+  {
+   "id": "beep",
+   "t": 7.82,
+   "vol": 0.7
+  },
+  {
+   "id": "pad",
+   "t": 8.0,
+   "vol": 1.0
+  },
+  {
+   "id": "l5",
+   "t": 8.1
+  },
+  {
+   "id": "pad",
+   "t": 11.0,
+   "vol": 0.8
+  },
+  {
+   "id": "pop",
+   "t": 12.9,
+   "vol": 0.4
+  },
+  {
+   "id": "l6",
+   "t": 12.95
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 0.8,
+   "img": "k1.png",
+   "from": [
+    0.5,
+    0.38,
+    1.35
+   ],
+   "to": [
+    0.5,
+    0.33,
+    1.6
+   ],
+   "shake": 10,
+   "cut": true
+  },
+  {
+   "t0": 0.8,
+   "t1": 1.8,
+   "img": "k1.png",
+   "from": [
+    0.47,
+    0.24,
+    2.4
+   ],
+   "to": [
+    0.47,
+    0.24,
+    2.65
+   ],
+   "shake": 4,
+   "cut": true
+  },
+  {
+   "t0": 1.8,
+   "t1": 3.0,
+   "img": "k1.png",
+   "from": [
+    0.47,
+    0.3,
+    1.9
+   ],
+   "to": [
+    0.47,
+    0.3,
+    2.1
+   ],
+   "shake": 2,
+   "cut": true
+  },
+  {
+   "t0": 3.0,
+   "t1": 4.4,
+   "img": "k2.png",
+   "from": [
+    0.5,
+    0.3,
+    1.5
+   ],
+   "to": [
+    0.55,
+    0.26,
+    2.0
+   ],
+   "cut": true
+  },
+  {
+   "t0": 4.4,
+   "t1": 5.6,
+   "img": "k3.png",
+   "from": [
+    0.55,
+    0.3,
+    1.25
+   ],
+   "to": [
+    0.55,
+    0.22,
+    1.7
+   ],
+   "shake": 5,
+   "cut": true
+  },
+  {
+   "t0": 5.6,
+   "t1": 6.7,
+   "img": "k4.png",
+   "from": [
+    0.38,
+    0.28,
+    1.9
+   ],
+   "to": [
+    0.4,
+    0.27,
+    2.1
+   ],
+   "cut": true
+  },
+  {
+   "t0": 6.7,
+   "t1": 7.9,
+   "img": "k4.png",
+   "from": [
+    0.78,
+    0.2,
+    2.6
+   ],
+   "to": [
+    0.78,
+    0.18,
+    2.9
+   ],
+   "shake": 3,
+   "cut": true
+  },
+  {
+   "t0": 7.9,
+   "t1": 9.0,
+   "img": "k5.png",
+   "from": [
+    0.5,
+    0.45,
+    1.25
+   ],
+   "to": [
+    0.5,
+    0.42,
+    1.12
+   ],
+   "cut": true
+  },
+  {
+   "t0": 9.0,
+   "t1": 12.8,
+   "img": "k5.png",
+   "from": [
+    0.5,
+    0.42,
+    1.12
+   ],
+   "to": [
+    0.5,
+    0.4,
+    1.25
+   ]
+  },
+  {
+   "t0": 12.8,
+   "t1": 16.3,
+   "img": "k5.png",
+   "from": [
+    0.62,
+    0.3,
+    2.0
+   ],
+   "to": [
+    0.58,
+    0.36,
+    1.45
+   ],
+   "cut": true
+  }
+ ],
+ "loudness_fix": "after build: volume 2.6 dB, 4x-oversampled alimiter 0.80 (see STATUS)"
+}

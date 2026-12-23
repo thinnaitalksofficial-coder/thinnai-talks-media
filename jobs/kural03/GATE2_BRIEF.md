@@ -28,3 +28,11 @@ Total ≈ 300 OpenArt credits (cap 450). 5 s clips would cost 125 each (375).
 3. Safety / craft: safety gate (nobody near moving vehicles/water/fire, no readable real names/brands/numbers on the phone, no lamp/flame — note the steaming coffee tumbler on the stool), caption readability, voice/caption sync, kural text exact.
 ## Continuity check (separate)
 Same Kamalam (silver low bun, gold-rim glasses on black cord, lavender saree with thin purple border) in k1, k2, k4, k5; same Vetri (messy hair, sleeveless white vest, blue checked shorts) in k3, k4, k5; same swing, stool, tumbler, curtain colour. Known small risks: Kamalam sits left on the swing in k1/k4 and right in k5; Vetri is small and far in k4 (tight crop 6.7-7.9 s is soft).
+
+## v2 (23 Dec 3:35 PM) — what changed after the first gate 2 (7.70, continuity FAIL)
+- Video: /home/claude/work/kural03/KURAL03_animatic_v2_9x16.mp4 (16.0 s). Sheets: jobs/kural03/kural03_v2_contact_sheet.jpg (1 frame/s), kural03_v2_first3s.jpg.
+- k4 replaced: k4a (5.6–6.7) Kamalam grinning on the phone, clean hand, thumb back; k4b (6.7–7.9) Vetri waist-up, large and sharp, frozen with toothbrush.
+- The 8 s k5 stretch is now 5 cuts (k5 wide / k6 laugh close-up / k5 Vetri side / k6 / k5 two-shot), none longer than 1.8 s.
+- Meaning line "யார் சொன்னாலும், உண்மையைக் கண்டுபிடிப்பதே அறிவு" on screen 10.2–12.75 (2.55 s). "குறள் எண் 423" 7.95–12.75. Kural section starts 0.15 s earlier; total 16.0 s.
+- Unchanged: script v3 and voice voice-kural03-49; hook, twist 4.45 s, punch line ~6.5 s, end question.
+- Planned paid clips (after a pass only): k1 hook, k3 twist, k4a grin — Kling 3.0 std 4 s ≈ 100 credits each, ≈ 300 in all.
