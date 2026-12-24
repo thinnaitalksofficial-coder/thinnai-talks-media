@@ -1,5 +1,5 @@
 {
- "_note": "y3e02 script v5 (23 Dec 2026, 3:35 PM fix round): 3 new lines q1, m2, m3. l6 reused unchanged from release voice-y3e02-41. l1 dropped. v4 file = voice_v4.json.",
+ "_note": "y3e02 script v6 (24 Dec 2026): q1 NEW text (cloth hook, no horn count; marked changed). m2, m3 = v5 text (never voiced). l6 reused unchanged from release voice-y3e02-41. v5 file = voice_v5.json.",
  "model": "bulbul:v3",
  "language_code": "ta-IN",
  "sample_rate": 48000,
@@ -20,9 +20,10 @@
   {
    "id": "q1",
    "who": "kamakshi",
-   "text": "இன்னைக்கு ரெண்டு ஹார்னா… மூணா?",
+   "text": "இன்னைக்கு துணி உங்க கையிலயா?!",
    "mood": "teasing",
-   "slot_s": 1.9
+   "slot_s": 2.0,
+   "changed": "24dec NEW text"
   },
   {
    "id": "m2",

@@ -1,0 +1,15 @@
+# Valu E06 — gate 2 brief (free stills animatic, 24 Dec 2026)
+File: jobs/valu06/VALU06_animatic_v1_9x16.mp4 (16.0 s, check.py PASS, -14.6 LUFS, peak -1.2 dBTP). Sheets: valu06_animatic_contact_sheet.jpg, valu06_animatic_first3s.jpg.
+Script v4 (gate 1 PASS 8.1 · 8.1 · 8.2), voice voice-valu06-51. Twist seen 6.0 s (drawing), said 6.2 s.
+
+Judges: score as if these shots are real AI motion clips (planned, NOT made yet):
+| Shot | Time | Still | Planned motion | Tool / credits |
+|---|---|---|---|---|
+| 1 hook | 0.0–1.4 | hook_face.png | Valu peeks from behind the paper ball and bats it out across the floor; bell jingles | OpenArt Kling 3.0 std 5 s ≈ 125 |
+| 4 paw | 5.0–6.0 | paw.png | paw pushes the ball into Malar's palm; her fingers close | OpenArt Kling 3.0 std 5 s ≈ 125 |
+| 6 hug | 8.8–11.0 | hug.png | Valu head-butts Malar's cheek, she hugs him, laughing | OpenArt Kling 3.0 std 5 s ≈ 125 |
+Total ≈ 375 credits (under the 450 cap). Everything else stays code camera moves.
+
+Shots: 1 hook_face (2 cuts) · 2 kavin punch-in · 3 malar_sad push-in 2.6 s · 4 paw · 5 drawing (flash 6.0) → beside pull-back 7.3–8.8 · 6 hug · 7 wall push 11–13 / pull 13–15 · 8 end card on wall 15–16.
+Continuity check items: Valu's crooked ear side (Canva drew the folded ear on screen-right in most shots), red collar + brass bell every shot; Malar braids/pink ribbons/pink top/blue-gold skirt; the drawing on the wall (wall.png) is a different crayon drawing from drawing.png (smaller, green ground, sun top-right) — judge whether that breaks continuity.
+Safety: no vehicles/water/fire; no readable text in frames; pet rule — Valu touches only plain paper, wears only his collar + bell, eats nothing.

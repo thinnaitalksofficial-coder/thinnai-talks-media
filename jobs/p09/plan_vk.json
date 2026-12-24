@@ -1,0 +1,361 @@
+{
+ "dur": 16.3,
+ "xf": 0.0,
+ "fps": 24,
+ "out": "P09_riddle5_animatic_v2_9x16.mp4",
+ "amb": 0.004,
+ "birds": false,
+ "no_fade_in": true,
+ "cap_style": "hc",
+ "voice_release": "voice-p09-50 (s1-s7) + sfx_p09.py (sizzle, whoosh, ting, pop, pad)",
+ "answer_s": 8.1,
+ "motion_clips_planned": [
+  {
+   "shot": "1 (0.0-3.0)",
+   "img": "r1.png",
+   "prompt": "Grandmother leans out sideways from the wooden doorway, one hand hidden behind her back, eyebrows lift, playful grin; dusk light. Camera slow push-in. Nothing inside the doorway visible. No text.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 125
+  },
+  {
+   "shot": "5a (7.9-8.6)",
+   "img": "r5.png",
+   "prompt": "Grandmother swings the steel plate with the round dosa out from behind her and holds it up toward the camera, proud smile; dusk light. Camera small push-in. No steam, no fire. No text.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 125
+  }
+ ],
+ "motion_clips_total_credits": 250,
+ "voice": [
+  {
+   "id": "whoosh",
+   "t": 0.0,
+   "vol": 0.6
+  },
+  {
+   "id": "s1",
+   "t": 0.2
+  },
+  {
+   "id": "pop",
+   "t": 3.0,
+   "vol": 0.35
+  },
+  {
+   "id": "s2",
+   "t": 3.1
+  },
+  {
+   "id": "s3",
+   "t": 5.25
+  },
+  {
+   "id": "sizzle",
+   "t": 7.4,
+   "vol": 1.0
+  },
+  {
+   "id": "s4",
+   "t": 8.05
+  },
+  {
+   "id": "ting",
+   "t": 8.6,
+   "vol": 0.55
+  },
+  {
+   "id": "pad",
+   "t": 8.6,
+   "vol": 0.9
+  },
+  {
+   "id": "s5",
+   "t": 9.55
+  },
+  {
+   "id": "s6",
+   "t": 11.15
+  },
+  {
+   "id": "tick",
+   "t": 12.7,
+   "vol": 0.4
+  },
+  {
+   "id": "s7",
+   "t": 12.85
+  },
+  {
+   "id": "ting",
+   "t": 15.5,
+   "vol": 0.35
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.5,
+   "img": "r1.png",
+   "from": [
+    0.35,
+    0.36,
+    1.55
+   ],
+   "to": [
+    0.33,
+    0.3,
+    1.85
+   ],
+   "grade": [
+    0.86,
+    0.06
+   ],
+   "cut": true
+  },
+  {
+   "t0": 1.5,
+   "t1": 3.0,
+   "img": "r1.png",
+   "from": [
+    0.4,
+    0.42,
+    1.2
+   ],
+   "to": [
+    0.38,
+    0.38,
+    1.32
+   ],
+   "grade": [
+    0.86,
+    0.06
+   ],
+   "cut": true
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.0,
+   "img": "r2.png",
+   "from": [
+    0.45,
+    0.66,
+    1.25
+   ],
+   "to": [
+    0.6,
+    0.3,
+    1.25
+   ],
+   "cut": true
+  },
+  {
+   "t0": 5.0,
+   "t1": 7.2,
+   "img": "r3.png",
+   "from": [
+    0.5,
+    0.4,
+    1.15
+   ],
+   "to": [
+    0.52,
+    0.3,
+    1.5
+   ],
+   "cut": true
+  },
+  {
+   "t0": 7.2,
+   "t1": 7.9,
+   "img": "r4.png",
+   "from": [
+    0.5,
+    0.3,
+    1.5
+   ],
+   "to": [
+    0.5,
+    0.26,
+    1.75
+   ],
+   "grade": [
+    0.82,
+    0.08
+   ],
+   "shake": 3,
+   "cut": true
+  },
+  {
+   "t0": 7.9,
+   "t1": 8.6,
+   "img": "r5.png",
+   "from": [
+    0.47,
+    0.42,
+    1.25
+   ],
+   "to": [
+    0.47,
+    0.4,
+    1.4
+   ],
+   "grade": [
+    0.86,
+    0.06
+   ],
+   "flash": 7.9,
+   "cut": true
+  },
+  {
+   "t0": 8.6,
+   "t1": 9.5,
+   "clip": "match.mp4",
+   "ss": 0.0,
+   "vol": 0,
+   "cut": true
+  },
+  {
+   "t0": 9.5,
+   "t1": 11.1,
+   "img": "r6.png",
+   "from": [
+    0.55,
+    0.3,
+    1.3
+   ],
+   "to": [
+    0.6,
+    0.22,
+    1.55
+   ],
+   "cut": true
+  },
+  {
+   "t0": 11.1,
+   "t1": 12.7,
+   "img": "r7.png",
+   "from": [
+    0.55,
+    0.45,
+    1.25
+   ],
+   "to": [
+    0.6,
+    0.38,
+    1.55
+   ],
+   "shake": 3,
+   "cut": true
+  },
+  {
+   "t0": 12.7,
+   "t1": 15.5,
+   "img": "r8.png",
+   "from": [
+    0.5,
+    0.42,
+    1.5
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "cut": true
+  },
+  {
+   "t0": 15.5,
+   "t1": 16.3,
+   "img": "r1.png",
+   "from": [
+    0.35,
+    0.36,
+    1.55
+   ],
+   "to": [
+    0.35,
+    0.36,
+    1.6
+   ],
+   "grade": [
+    0.86,
+    0.06
+   ],
+   "cut": true
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0.0,
+   "t1": 5.0,
+   "text": "வட்டமா இருப்பேன்,\nஉடம்பெல்லாம் ஓட்டை!\nநான் யார்?",
+   "pos": 0.05,
+   "size": 80,
+   "bold": 2
+  },
+  {
+   "t0": 3.1,
+   "t1": 5.0,
+   "text": "நிலா! அதுலயும் ஓட்டை இருக்கு!",
+   "pos": "low",
+   "size": 62,
+   "bold": 1
+  },
+  {
+   "t0": 5.0,
+   "t1": 7.9,
+   "text": "இரவும் வருவேன்,\nகாலையும் வருவேன்!",
+   "pos": 0.05,
+   "size": 80,
+   "bold": 2
+  },
+  {
+   "t0": 7.45,
+   "t1": 8.05,
+   "text": "சுர்ர்ர்…",
+   "pos": 0.64,
+   "size": 90,
+   "bold": 2
+  },
+  {
+   "t0": 8.05,
+   "t1": 8.6,
+   "text": "தோசை!",
+   "pos": "low",
+   "size": 84,
+   "bold": 2
+  },
+  {
+   "t0": 8.6,
+   "t1": 9.5,
+   "text": "பதில்: தோசை!",
+   "pos": "low",
+   "size": 84,
+   "bold": 2
+  },
+  {
+   "t0": 9.55,
+   "t1": 11.1,
+   "text": "இப்போ பிறை நிலா!",
+   "pos": "low",
+   "size": 66,
+   "bold": 1
+  },
+  {
+   "t0": 11.15,
+   "t1": 12.7,
+   "text": "இப்போ… அமாவாசை!",
+   "pos": "low",
+   "size": 66,
+   "bold": 1
+  },
+  {
+   "t0": 12.7,
+   "t1": 15.5,
+   "text": "உங்க வீட்டு தோசை\nஎந்த ஷேப்?",
+   "pos": 0.05,
+   "size": 78,
+   "bold": 2
+  }
+ ]
+}

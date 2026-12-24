@@ -59,11 +59,13 @@
    "slot_s": 4.4
   },
   {
-   "id": "l6",
+   "id": "l7",
    "who": "kamalam",
-   "text": "முதல்ல உண்மை, அப்புறம்தான் பணம்!",
-   "mood": "teasing",
-   "slot_s": 2.4
+   "text": "மறுபடியும் பேரனா?",
+   "mood": "dry, knowing, amused",
+   "slot_s": 1.4,
+   "changed": "24dec NEW"
   }
- ]
+ ],
+ "_note": "kural03 script v4 / animatic v3 (24 Dec 2026): l6 'முதல்ல உண்மை, அப்புறம்தான் பணம்!' DROPPED; l7 Kamalam NEW (marked changed). l1–l5 unchanged, already voiced in voice-kural03-49 (reuse those). v3 file = voice_v3.json."
 }

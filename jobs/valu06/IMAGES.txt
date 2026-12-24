@@ -1,0 +1,10 @@
+Canva AI generate-image (24 Dec 2026, daily run fork), then Phone Wallpaper design -> PNG 1080x1920. Valu style/look ref = E03 hook MAHdTIsfyu4; Cast refs Paati MAHcr5U3umg, Kavin MAHcr99wLQk, Malar MAHcr-TOXBw.
+VALU = chubby orange-and-white cat, crooked left ear, red collar, small round brass bell (own collar + bell only)
+hook_face.png  design DAHenMc8HhA  media MAHenONobzo  Valu's face behind a plain crumpled paper ball, cane basket, low angle
+kavin.png      design DAHenGhIgSg  media MAHenJn7hgA  Kavin pointing down, amazed
+malar_sad.png  design DAHenHZmnZA  media MAHenDT9Q7Q  Malar hugging knees, ball at her feet, Valu looking up
+paw.png        design DAHenCO8GS8  media MAHenIKmzsc  paw nudges the ball into Malar's palm
+drawing.png    design DAHenGLXGMQ  media MAHenJjxRlk  child's crayon drawing of Valu (red collar, gold bell), no letters
+beside.png     design DAHenEzfzCQ  media MAHenN0QDw8  real Valu beside the drawing, same pose (refs hook_face + drawing)
+hug.png        design DAHenMTMnYo  media MAHenEd-KJg  Valu head-butts Malar's cheek, she laughs
+wall.png       design DAHenN79FBI  media MAHenJfV_A4  drawing on a cloth peg high on the wall, Valu proud under it, Paati + kids

@@ -1,0 +1,6 @@
+# Gate 1 — forest fable E02 v10 (குறிஞ்சிக் காட்டுக் கதைகள் E02 "கேட்டுட்டு உதவு"), script + shot list only
+Read: jobs/y2e02/script.md, top block "script v10 (24 Dec 2026)" only. Series E01 (posted): jobs/y2e01 — "look before you run".
+Length 19.2 s, 9:16. Twist heard ~6.0 s (Ponni: she plastered the wall herself, egg inside). Fact + stake 8.15–11.8 (she can't fly while sealed in; black-and-white feather drifts down). New 11.8–15.4: instead of apologising, Chinna gets a daily job from Ponni ("திறக்காத… தினமும் பழம் கொண்டு வா!" / "தினமும் வருவேன்!"). End question 15.5–18.85.
+Assume these become real AI motion: shot 1 (Chinna gasps), shot 4 (beak pokes out), shot 8 (fig handover). All other shots are stills with code camera moves.
+Last round (v9): 8.1 · 7.7 · 8.2 — one judge marked the "helper says sorry" beat stock. Judge whether v10 fixes that.
+Score 0–10 assuming key shots move: hook (does it stop a scroller, does it give the twist away?), twist by ~6 s, any slow stretch, freshness vs common Tamil animal-moral Shorts, end question parents want to answer, ≤ 30 s, safety (no falls/drops, no clawing/breaking, egg not touched, true fact). Return: score, top 3 fixes. Pass = each judge ≥ 8.0 + safety PASS.

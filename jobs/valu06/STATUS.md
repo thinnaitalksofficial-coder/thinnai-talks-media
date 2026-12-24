@@ -7,3 +7,9 @@
 
 - 22 Dec: v3 line-fit rewrite written (see script.md top block, jobs/REWRITE_22DEC_V3.md); all lines fit their slots. Next: spell check of changed lines → gate 1.
 - 22 Dec v4: judges' named fixes applied (see script.md v4 block); waits for spell check of changed lines + gate 1.
+
+## 24 Dec 2026 — pictures + free stills animatic (daily run fork)
+- 8 new Canva AI stills (IMAGES.txt), voice voice-valu06-51 downloaded, sfx_valu06.py (skitter, crinkle, purr, brass bell + p07 sfx), build_vk_valu06.py + plan_vk.json.
+- VALU06_animatic_v1_9x16.mp4: 16.0 s, check.py PASS (-14.6 LUFS). Fixed once: end card moved off faces, duplicate end caption dropped.
+- Continuity worries: crooked-ear side drifts; wall drawing differs from the close-up drawing. Planned clips shots 1, 4, 6 ≈ 375 credits — only after gate 2 passes.
+- Next: gate 2 (3 separate judges + continuity check, brief GATE2_BRIEF.md). 0 credits spent. Not committed.

@@ -1,0 +1,6 @@
+# Gate 1 — station couple E02 v6 (சின்ன ஸ்டேஷன் E02 "மூணாவது ஹார்ன்"), script + shot list only
+Read: jobs/y3e02/script.md, top block "script v6 (24 Dec 2026)" only. Series E01 (posted, our best Instagram 8.4K): jobs/y3e01 — old couple waves a yellow cloth at the 4:10 train, the driver is their son.
+Length 13.2 s, 9:16. Hook 0–2.1: Kamakshi teases "இன்னைக்கு துணி உங்க கையிலயா?!" while grumpy Rangan, who always mocked her wave, has to wave the cloth (her shoulder aches). Plant 2.15–5.05: "ரெண்டு ஹார்ன் எனக்குத்தான்!". Horns 1–2 at 5.2/5.75, third horn (first time ever) 6.45 s, reveal 6.8 s (son in the cab waves at his Appa), Kamakshi mock-jealous, Rangan silently keeps the cloth.
+Already-made motion (paid, reused): shots 1, 3, 3b, 5 (Rangan waving, clip c3f), shot 4 (son in the cab, clip c4). Shots 2a, 2b, 6, 7 are stills with code moves. No new clips.
+Last round (v5): 7.5 · 7.8 · 7.7 — "the hook gives the twist away (two horns… or three?)". Judge whether v6 fixes that.
+Score 0–10: hook (stops a scroller? gives the twist away?), twist by ~7 s, slow stretches, freshness vs E01 and common Tamil Shorts, end question, ≤ 30 s, safety gate (nobody near the moving train, yellow line, track or edge; no readable real names/numbers). Return: score, top 3 fixes. Pass = each judge ≥ 8.0 + safety PASS.

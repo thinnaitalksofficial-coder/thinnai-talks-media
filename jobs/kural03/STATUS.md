@@ -19,3 +19,4 @@
 - Loudness: pre-loud -15.7 → volume +3.2 dB, 4x-oversampled alimiter 0.70 level=false → -14.8 LUFS, TP -2.8. check.py --short PASS (check_animatic_v2.json).
 - /home/claude/work/kural03/KURAL03_animatic_v2_9x16.mp4 (not committed). Review: kural03_v2_contact_sheet.jpg, kural03_v2_first3s.jpg. plan_vk.json = v2 (v1 kept as plan_vk_v1_animatic.json).
 - Next: gate 2 again (3 judges + continuity). Motion plan unchanged in count: k1, k3, k4a ≈ 300 credits after a pass.
+- 24 Dec: script v4 (for animatic v3) written — l6 dropped; phone buzzes again at 11.9 and Kamalam answers 'மறுபடியும் பேரனா?' (l7 NEW, 12.4–13.8), last frame phone at ear loops to frame 1; 13.9 s; kural 8.0–12.35, meaning 2.55 s; shot 7 reuses k4a (0 new pictures). voice.json v4 (v3 = voice_v3.json). Next: spell check CHANGED_LINES_24DEC.md → gate 1 (GATE1_BRIEF_24DEC.md) → voice l7 only → animatic v3.

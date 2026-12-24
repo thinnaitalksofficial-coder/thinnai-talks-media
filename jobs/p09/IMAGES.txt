@@ -1,0 +1,13 @@
+p09 pictures (24 Dec 2026, daily run fork). Local: /home/claude/work/p09/img/ (not in git).
+Canva AI generate-image (PORTRAIT_9_16) with Cast refs (Paati MAHcr5U3umg, Kavin MAHcr99wLQk, Malar MAHcr-TOXBw); full size = Phone Wallpaper design -> PNG 1080x1920.
+Set: dusk inner courtyard (முற்றம்), full moon in the square of sky; kitchen doorway frame only (nothing inside, no stove/flame).
+r1.png design DAHenL7pLjs media MAHenF2Il1U  shots 1 + 9: Paati leans out of the doorway, hand hidden, grin (graded to dusk in code)
+r2.png design DAHenBH0H5k media MAHenF263iI  shot 2: Malar on the courtyard edge points up at the full moon (moon at 728,202 r125)
+r3.png design DAHenAM4gMs media MAHenCbwM-8  shot 3: Paati in the doorway, finger wag, hand behind back
+r4.png design DAHenLnMhOo media MAHenBr2Zpk  shot 4: Kavin sniffs the air, eyes closed (graded darker/cooler in code)
+r5.png design DAHenH_rqxM media MAHenOK79HU  shot 5a: Paati holds out the plate with a round dosa (dosa ellipse centre 507,745, half-axes 300x143)
+r6.png design DAHenK2DvTQ media MAHenOAwBTs  shot 6: Malar holds the bitten crescent dosa beside the moon
+r7.png design DAHenBYVN1A media MAHenDdi9cM  shot 7: Kavin holds the empty plate up to the sky
+r8.png design DAHenHAeymc media MAHenO-RLI4  shot 8: Paati + Kavin + Malar laughing under the moon
+match.mp4 = code composite (match_p09.py): dosa cut from r5, made round, rises and covers the moon in r2.
+Checked by eye: no lamp/flame/stove/steam, no letters/brands/watermark, no water or road; same clothes in every shot.

@@ -1,0 +1,58 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.3,
+ "voices": {
+  "narrator": {
+   "speaker": "neha",
+   "pace": 1.0
+  },
+  "ponni": {
+   "speaker": "pooja",
+   "pitch": 0.2,
+   "pace": 1.1
+  },
+  "chinna": {
+   "speaker": "rohan",
+   "pitch": 0.3,
+   "pace": 1.2
+  },
+  "kannu": {
+   "speaker": "dev",
+   "pitch": 0.1,
+   "pace": 0.95
+  }
+ },
+ "lines": [
+  {
+   "id": "l6",
+   "who": "ponni",
+   "text": "நான் மாசக்கணக்கா உள்ளேதான்… இப்போ பறக்கவே முடியாது!",
+   "mood": "warm, a little stern",
+   "slot_s": 3.65
+  },
+  {
+   "id": "l5",
+   "who": "chinna",
+   "text": "ஓ… சாரி பொன்னி!",
+   "mood": "sheepish",
+   "slot_s": 1.1
+  },
+  {
+   "id": "l6b",
+   "who": "chinna",
+   "text": "பழம் தரட்டுமா?",
+   "mood": "asking, gentle",
+   "slot_s": 1.45
+  },
+  {
+   "id": "l7",
+   "who": "chinna",
+   "text": "உங்க வீட்ல கேட்காம உதவி பண்ணி சொதப்பினது யாரு?",
+   "mood": "playful",
+   "slot_s": 3.35
+  }
+ ],
+ "_note": "y2e02 script v9 (23 Dec 2026, 3:35 PM fix round): 4 new lines l6 (now Ponni, not narrator), l5, l6b, l7. l1, l2 reused from voice-y2e02-47; l3, l4 from voice-y2e02-42. v8 file = voice_v8.json."
+}

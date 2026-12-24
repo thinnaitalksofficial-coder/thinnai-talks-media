@@ -1,3 +1,23 @@
+## v4 (24 Dec) — script for animatic v3, after animatic v2 gate 2 (7.8 / 7.4 / 8.2 = 7.80) — 13.9 s
+Why v4: judges said half the video came after the punch line (kural + closing line ran 8–16 s) and the scam call is a stock idea. v4: the kural card is the only thing after the punch line, then the phone RINGS AGAIN and Kamalam answers with a dry comeback — "மறுபடியும் பேரனா?" ("A grandson again?") — she is already a step ahead of the scammers; the last frame is her phone at her ear, which loops into frame 1. The old closing line l6 "முதல்ல உண்மை, அப்புறம்தான் பணம்!" is dropped. 1 new voice line (l7); l1–l5 reuse voice-kural03-49. 0 new pictures (shot 7 reuses k4a). Kural text exact, "குறள் எண் 423" on screen 8.0–12.35, meaning line 9.8–12.35 (2.55 s).
+Hook (0–3.2): Kamalam paati on the swing, phone to her ear, shocked (**KEY MOTION clip**) + TOP "பேரன் ஆஸ்பத்திரியில… பணம் அனுப்பலாமா?"
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–3.2 | k1: Kamalam on the swing, phone to ear, hand on chest; swing stops | crackle · l1 caller 0.1–3.2 (phone filter) · TOP | **KEY MOTION 1** |
+| 2 | 3.2–4.4 | k2: she lowers the phone, eyes narrow, turns to the bedroom door | l2 3.2–4.4 | punch-in |
+| 3 | 4.4–5.8 | k3: Vetri pushes the curtain aside, toothbrush + foam | ting · l3 4.4–5.8 | **KEY MOTION 2 (twist)** |
+| 4 | 5.8–6.9 | k4a: Kamalam to the phone, cheeky grin | l4 5.8–8.0 | **KEY MOTION 3** |
+| 4b | 6.9–8.0 | k4b: Vetri large and sharp, frozen, foam on his lip | (l4 continues) · call-cut beep 7.9 | punch-in |
+| 5 | 8.0–9.6 | k5 wide: both laughing on the swing, phone face-down on the stool; gold chip "குறள் எண் 423" slides in at 8.0; kural line 1 at 8.0, line 2 at 9.2 | l5 narrator 7.95–12.35 (kural, exact) · soft music | push-in |
+| 6 | 9.6–12.35 | KURAL CARD over k6 (Kamalam relieved laugh) → k5 Vetri side at 11.0: chip + both lines stay; meaning "யார் சொன்னாலும், உண்மையைக் கண்டுபிடிப்பதே அறிவு" 9.8–12.35 (2.55 s) | phone face-down starts to BUZZ at 11.9 (rattle on the stool, screen dark) | slow push, cut at 11.0 |
+| 7 | 12.35–13.9 | k4a reused, tight: Kamalam lifts the phone to her ear again, one eyebrow up, dry grin; last frame = phone at ear (loops into frame 1) | ring cut-off at 12.35 · **l7 Kamalam (NEW): "மறுபடியும் பேரனா?"** (12.4–13.8) · TOP from 12.35: "உங்களுக்கும் இப்படி ஒரு போன் வந்திருக்கா? 👇" · Vetri snort-laugh foley | punch-in |
+Twist 4.4 s, punch line ~6.5 s, kural 8.0–12.35, comeback 12.4 s, end 13.9 s. 3 clips (k1, k3, k4a) ≈ 300 credits only after gate 2 passes. Kural: எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள் / மெய்ப்பொருள் காண்ப தறிவு (423, unchanged).
+
+Lines (v4): l1 caller பாட்டி, பேரன் ஆஸ்பத்திரியில! பணம் வேணும்! · l2 Kamalam இருங்க… வெற்றீ! · l3 Vetri என்ன பாட்டி? · l4 Kamalam அவன் இங்க பல் தேய்க்கிறான்பா! · l5 narrator (kural, exact) · **l7 Kamalam மறுபடியும் பேரனா?** (NEW) · l6 dropped.
+Safety: phone screen stays dark (no numbers, apps or bank names), caller never shown, no stove/lamp/flame, no hospital pictures.
+
+---
 ## v3 (22 Dec) — line-fit rewrite after v2 gate 1 (7.9 / 8.3 / 7.6) — 15.0 s
 Fixes: every line fits its slot (tools/syllable_fit.py); caller line trimmed; l4 and l6 trimmed; the kural card itself is 3.4 s (≤ 3.5) — the narrator starts the kural 1.0 s earlier over the laughing swing shot where the gold chip "குறள் எண் 423" slides in, then the card shows both lines; ends 15.0 s. Kural text exact. Phone screen dark, caller never shown, no stove/lamp.
 Hook (0–3.2): Kamalam paati on the swing, phone to her ear, shocked (**KEY MOTION clip**) + TOP "பேரன் ஆஸ்பத்திரியில… பணம் அனுப்பலாமா?"
