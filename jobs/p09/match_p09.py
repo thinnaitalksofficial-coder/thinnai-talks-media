@@ -3,7 +3,7 @@
 Usage: match_p09.py <work_dir>  -> <work_dir>/img/match.mp4 (0.9 s + 0.5 s pad, 24 fps, 1080x1920, silent)"""
 import sys, subprocess, numpy as np, cv2
 ep = sys.argv[1]; W, H, FPS = 1080, 1920, 24
-r2 = cv2.imread(f'{ep}/img/r2.png'); r5 = cv2.imread(f'{ep}/img/r5.png')
+r2 = cv2.imread(f'{ep}/img/r2.png'); r5 = cv2.imread(f'{ep}/img/r5_day.png')
 # background: r2 cropped around the moon (moon at 728,202 r125 in r2)
 x0, x1, y0, y1 = 391, 1066, 0, 1200; bg = cv2.resize(r2[y0:y1, x0:x1], (W, H), interpolation=cv2.INTER_CUBIC)
 mx, my, mr = (728 - x0) * W / (x1 - x0), (202 - y0) * H / (y1 - y0), 125 * W / (x1 - x0)

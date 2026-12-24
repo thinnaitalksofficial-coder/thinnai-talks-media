@@ -11,3 +11,9 @@ r7.png design DAHenBYVN1A media MAHenDdi9cM  shot 7: Kavin holds the empty plate
 r8.png design DAHenHAeymc media MAHenO-RLI4  shot 8: Paati + Kavin + Malar laughing under the moon
 match.mp4 = code composite (match_p09.py): dosa cut from r5, made round, rises and covers the moon in r2.
 Checked by eye: no lamp/flame/stove/steam, no letters/brands/watermark, no water or road; same clothes in every shot.
+r4.png (24 Dec v3) design DAHeosRQ324 media MAHeovRoaHE  shot 4 REMADE at dusk (indigo sky, warm doorway light); old daylight r4 kept as r4_day.png, not used
+24 Dec v4 dusk remakes (gate 2 v3: Paati's doorway shots read as daylight). Old files kept as r1_day/r3_day/r5_day.png, not used except r5_day for the dosa cut in match_p09.py.
+r1.png  design DAHeotYvymg media MAHeomp0tVc  shots 1a + 9: Paati leans out at dusk, warm doorway light, indigo sky (refs MAHenF2Il1U + MAHcr5U3umg)
+r1b.png design DAHeopBupvc media MAHeoo_0EhU  shot 1b (NEW): closer framing, face + hand behind her back, dusk
+r3.png  design DAHeohgnqcc media MAHeoo3r5A8  shot 3: finger wag in the lit doorway, walls in blue shadow
+r5.png  design DAHeolx-bIg media MAHeol0b0jQ  shot 5a: plate with dosa at dusk, indigo sky

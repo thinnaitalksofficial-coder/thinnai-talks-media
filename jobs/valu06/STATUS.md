@@ -13,3 +13,5 @@
 - VALU06_animatic_v1_9x16.mp4: 16.0 s, check.py PASS (-14.6 LUFS). Fixed once: end card moved off faces, duplicate end caption dropped.
 - Continuity worries: crooked-ear side drifts; wall drawing differs from the close-up drawing. Planned clips shots 1, 4, 6 ≈ 375 credits — only after gate 2 passes.
 - Next: gate 2 (3 separate judges + continuity check, brief GATE2_BRIEF.md). 0 credits spent. Not committed.
+- 24 Dec v2 (gate 2 v1: 7.7 · 7.8 · 7.9, continuity FAIL): 4 free fixes (same drawing composited on the wall peg, ear side checked, no hold > 2.5 s, end text off the wall art). Built in /home/claude/work/valu06/VALU06_animatic_v2_9x16.mp4, 16.0 s, check.py PASS -14.6 LUFS. 0 credits. Next: gate 2 re-check.
+- 24 Dec v3 (gate 2 v2: 8.1 · 8.1 · 7.9): 0–1.4 s shows only the top card (subtitle starts 1.4 s); Malar-sad 2.4–5.0 = 3 quick cuts (wide push 0.8 s → face punch-in 0.9 s → Valu looking up 0.9 s), voice timing unchanged. /home/claude/work/valu06/VALU06_animatic_v3_9x16.mp4, 16.0 s, check.py PASS -14.6 LUFS. Sheets valu06_animatic_v3_*.jpg here. 0 credits. Next: gate 2 re-check.
