@@ -27,3 +27,13 @@ Rebuilt the lost v2/v3 (work folder was wiped) and added the v4 fixes:
 3) wall_v4.png: old peg drawing painted out; the SAME drawing.png artwork hung on the peg ~1.55x the old size (455x644 px), clear of all faces.
 4) v2/v3 kept: Malar-sad 2.4–5.0 = 3 cuts (wide push 0.8 s → face punch-in 0.9 s → Valu looking up 0.9 s); no hold > 2.5 s; ending wall 11.0–12.6 → Valu proud close 12.6–13.9 → punch-in on the wall drawing 13.9–15.0 → end card pull-out 15.0–16.0; end question box pos 0.70, end card 0.74, nothing over the wall art.
 Planned clips unchanged: shots 1, 4, 6 ≈ 375 credits (only after a gate-2 pass). 0 credits spent.
+
+## v5 (25 Dec 3:40 PM) — /home/claude/work/valu06/VALU06_animatic_v5_9x16.mp4
+15.0 s (check.py minimum is 15 s), check.py PASS (-14.5 LUFS, peak -1.3 dBTP). Sheets: valu06_animatic_v5_contact_sheet.jpg, valu06_animatic_v5_first3s.jpg. Plan: plan_vk_v5.json.
+Fixes after gate 2 v4 (7.9 · 8.0 · 8.0, continuity FAIL):
+1) Hug shot 8.8–11.0 s = img/hug_v5.png (Canva MAHeumS46og on design DAHeuvtSDyo; the upright near ear was painted out in code so Valu shows one upright ear and his drooping crooked left ear). Old hug.png and the raw export hug_v5b.png kept.
+2) Crops reframed so the crooked ear stays in frame: hook 0–1.4 s, paw 5.0–6.0 s (near full frame), ending proud-Valu close 12.6–15.0 s.
+3) Captions off faces: end question moved to the bottom (pos 0.84) over the family wall shot and the proud-Valu close; nothing covers a face.
+4) Tail shortened: second wall punch-in and the separate end card ("வாலுதான் மலரோட முதல் ரசிகன்!") cut; the end question sits over the proud-Valu shot; s7 ends 14.25 s, bell 14.3 s, video ends 15.0 s.
+5) Low captions size 66.
+Planned clips unchanged: shots 1, 4, 6 ≈ 375 credits (shot 6 now starts from hug_v5.png).

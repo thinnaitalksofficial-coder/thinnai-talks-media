@@ -11,3 +11,4 @@ wall.png       design DAHenN79FBI  media MAHenJfV_A4  drawing on a cloth peg hig
 25 Dec v4 (daily run fork):
 hook_face_v4.png  Canva generate-image media MAHetGJHRmE (refs beside MAHenN0QDw8 + hook_face MAHenONobzo, same painted style) -> Phone Wallpaper design DAHetNp9GR0 -> PNG 1080x1920. Old hook_face.png kept as backup.
 wall_v4.png       made in code by make_wall_v4.py from wall.png + drawing.png (old peg drawing painted out; SAME drawing.png paper hung on the peg, 455x644 px, ~1.55x the old peg drawing)
+hug_v5.png     Canva generate-image media MAHeumS46og (refs beside MAHenN0QDw8, hook_face_v4 MAHetGJHRmE, first try MAHeustl_h8) -> Phone Wallpaper design DAHeuvtSDyo -> PNG 1080x1920 = hug_v5b.png; Canva drew both ears upright, so the upright near ear (screen-left) was painted out in code (wall texture, colour-matched) -> hug_v5.png. Old hug.png kept. First try design DAHeus9FZ7g not used.

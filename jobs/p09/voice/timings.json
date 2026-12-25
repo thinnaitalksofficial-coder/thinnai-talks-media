@@ -3,42 +3,42 @@
   "id": "s1",
   "who": "paati",
   "start": 0.0,
-  "end": 2.793
+  "end": 3.051
  },
  {
   "id": "s2",
   "who": "malar",
-  "start": 3.093,
-  "end": 5.203
+  "start": 3.351,
+  "end": 5.582
  },
  {
   "id": "s3",
   "who": "paati",
-  "start": 5.503,
-  "end": 8.034
+  "start": 5.882,
+  "end": 8.493
  },
  {
   "id": "s4",
   "who": "kavin",
-  "start": 8.334,
-  "end": 9.193
+  "start": 8.793,
+  "end": 9.502
  },
  {
   "id": "s5",
   "who": "malar",
-  "start": 9.493,
-  "end": 10.865
+  "start": 9.802,
+  "end": 11.513
  },
  {
   "id": "s6",
   "who": "kavin",
-  "start": 11.165,
-  "end": 12.563
+  "start": 11.813,
+  "end": 13.593
  },
  {
   "id": "s7",
   "who": "paati",
-  "start": 12.863,
-  "end": 14.636
+  "start": 13.893,
+  "end": 16.931
  }
 ]

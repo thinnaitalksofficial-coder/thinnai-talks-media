@@ -1,0 +1,454 @@
+{
+ "dur": 15.9,
+ "xf": 0.0,
+ "fps": 24,
+ "out": "P09_animatic_v6_9x16.mp4",
+ "amb": 0.004,
+ "birds": false,
+ "no_fade_in": true,
+ "cap_style": "hc",
+ "voice_release": "voice-p09-52 (s1-s7, s7 atempo 1.15) + sfx_p09.py",
+ "answer_s": 8.3,
+ "motion_clips_planned": [
+  {
+   "shot": "1 (0.0-3.0)",
+   "img": "r1.png (dusk, 24 Dec v4)",
+   "prompt": "Grandmother leans out sideways from the wooden doorway, one hand hidden behind her back, eyebrows lift, playful grin; dusk light. Camera slow push-in. Nothing inside the doorway visible. No text.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 125
+  },
+  {
+   "shot": "5a (8.3-9.0)",
+   "img": "r5.png",
+   "prompt": "Grandmother swings the steel plate with the round dosa out from behind her and holds it up toward the camera, proud smile; dusk light. Camera small push-in. No steam, no fire. No text.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 125
+  }
+ ],
+ "motion_clips_total_credits": 250,
+ "voice": [
+  {
+   "id": "whoosh",
+   "t": 0.0,
+   "vol": 0.6
+  },
+  {
+   "id": "whoosh",
+   "t": 0.8,
+   "vol": 0.4
+  },
+  {
+   "id": "s1",
+   "t": 0.2
+  },
+  {
+   "id": "pop",
+   "t": 3.25,
+   "vol": 0.35
+  },
+  {
+   "id": "s2",
+   "t": 3.3
+  },
+  {
+   "id": "s3",
+   "t": 5.6
+  },
+  {
+   "id": "sizzle",
+   "t": 7.8,
+   "vol": 1.0
+  },
+  {
+   "id": "s4",
+   "t": 8.3
+  },
+  {
+   "id": "ting",
+   "t": 9.0,
+   "vol": 0.55
+  },
+  {
+   "id": "pad",
+   "t": 9.0,
+   "vol": 0.9
+  },
+  {
+   "id": "s5",
+   "t": 9.1
+  },
+  {
+   "id": "s6",
+   "t": 10.9
+  },
+  {
+   "id": "tick",
+   "t": 12.7,
+   "vol": 0.4
+  },
+  {
+   "id": "s7",
+   "t": 12.75
+  },
+  {
+   "id": "ting",
+   "t": 15.4,
+   "vol": 0.35
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 0.8,
+   "img": "r1.png",
+   "from": [
+    0.36,
+    0.4,
+    1.25
+   ],
+   "to": [
+    0.33,
+    0.3,
+    1.8
+   ],
+   "cut": true
+  },
+  {
+   "t0": 0.8,
+   "t1": 1.6,
+   "img": "r2.png",
+   "from": [
+    0.67,
+    0.12,
+    1.9
+   ],
+   "to": [
+    0.67,
+    0.11,
+    2.3
+   ],
+   "cut": true
+  },
+  {
+   "t0": 1.6,
+   "t1": 2.5,
+   "img": "r1b.png",
+   "from": [
+    0.42,
+    0.3,
+    1.7
+   ],
+   "to": [
+    0.42,
+    0.36,
+    1.55
+   ],
+   "cut": true
+  },
+  {
+   "t0": 2.5,
+   "t1": 3.3,
+   "img": "r1b.png",
+   "from": [
+    0.42,
+    0.36,
+    1.9
+   ],
+   "to": [
+    0.42,
+    0.38,
+    2.1
+   ],
+   "cut": true
+  },
+  {
+   "t0": 3.3,
+   "t1": 4.4,
+   "img": "r2.png",
+   "from": [
+    0.4,
+    0.6,
+    1.7
+   ],
+   "to": [
+    0.4,
+    0.55,
+    1.95
+   ],
+   "cut": true
+  },
+  {
+   "t0": 4.4,
+   "t1": 5.6,
+   "img": "r2.png",
+   "from": [
+    0.55,
+    0.4,
+    1.3
+   ],
+   "to": [
+    0.64,
+    0.15,
+    1.4
+   ],
+   "cut": true
+  },
+  {
+   "t0": 5.6,
+   "t1": 6.8,
+   "img": "r3.png",
+   "from": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    1.3
+   ],
+   "cut": true
+  },
+  {
+   "t0": 6.8,
+   "t1": 7.6,
+   "img": "r3.png",
+   "from": [
+    0.52,
+    0.27,
+    1.9
+   ],
+   "to": [
+    0.52,
+    0.25,
+    2.15
+   ],
+   "cut": true
+  },
+  {
+   "t0": 7.6,
+   "t1": 8.3,
+   "img": "r4.png",
+   "from": [
+    0.5,
+    0.32,
+    1.4
+   ],
+   "to": [
+    0.5,
+    0.28,
+    1.7
+   ],
+   "shake": 3,
+   "cut": true,
+   "grade": [
+    0.8,
+    0.12
+   ]
+  },
+  {
+   "t0": 8.3,
+   "t1": 9.0,
+   "img": "r5.png",
+   "from": [
+    0.55,
+    0.42,
+    1.2
+   ],
+   "to": [
+    0.55,
+    0.38,
+    1.4
+   ],
+   "flash": 8.3,
+   "cut": true
+  },
+  {
+   "t0": 9.0,
+   "t1": 9.9,
+   "clip": "match.mp4",
+   "ss": 0.0,
+   "vol": 0,
+   "cut": true
+  },
+  {
+   "t0": 9.9,
+   "t1": 10.9,
+   "img": "r6.png",
+   "from": [
+    0.55,
+    0.3,
+    1.3
+   ],
+   "to": [
+    0.6,
+    0.22,
+    1.6
+   ],
+   "cut": true
+  },
+  {
+   "t0": 10.9,
+   "t1": 11.8,
+   "img": "r7.png",
+   "from": [
+    0.55,
+    0.45,
+    1.25
+   ],
+   "to": [
+    0.57,
+    0.42,
+    1.4
+   ],
+   "grade": [
+    1.12,
+    0.05
+   ],
+   "shake": 3,
+   "cut": true
+  },
+  {
+   "t0": 11.8,
+   "t1": 12.7,
+   "img": "r7.png",
+   "from": [
+    0.58,
+    0.4,
+    1.45
+   ],
+   "to": [
+    0.6,
+    0.38,
+    1.65
+   ],
+   "grade": [
+    1.12,
+    0.05
+   ],
+   "cut": true
+  },
+  {
+   "t0": 12.7,
+   "t1": 14.1,
+   "img": "r8.png",
+   "from": [
+    0.5,
+    0.47,
+    1.15
+   ],
+   "to": [
+    0.5,
+    0.44,
+    1.4
+   ],
+   "cut": true
+  },
+  {
+   "t0": 14.1,
+   "t1": 15.4,
+   "img": "r8.png",
+   "from": [
+    0.5,
+    0.42,
+    1.45
+   ],
+   "to": [
+    0.5,
+    0.4,
+    1.6
+   ],
+   "cut": true
+  },
+  {
+   "t0": 15.4,
+   "t1": 15.9,
+   "img": "r1.png",
+   "from": [
+    0.38,
+    0.45,
+    1.1
+   ],
+   "to": [
+    0.36,
+    0.4,
+    1.25
+   ],
+   "cut": true
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0.0,
+   "t1": 4.4,
+   "text": "வட்டமா இருப்பேன்…\nஉடம்பெல்லாம் ஓட்டை!\nநான் யார்?",
+   "pos": 0.05,
+   "size": 84,
+   "bold": 2
+  },
+  {
+   "t0": 3.35,
+   "t1": 5.6,
+   "text": "நிலா!\nஅதுலயும் ஓட்டை இருக்கு!",
+   "pos": 0.76,
+   "size": 80,
+   "bold": 2
+  },
+  {
+   "t0": 5.6,
+   "t1": 8.3,
+   "text": "இரவும் வருவேன்,\nகாலையும் வருவேன்!",
+   "pos": 0.05,
+   "size": 88,
+   "bold": 2
+  },
+  {
+   "t0": 7.85,
+   "t1": 8.3,
+   "text": "சுர்ர்ர்…",
+   "pos": 0.8,
+   "size": 80,
+   "bold": 2
+  },
+  {
+   "t0": 8.3,
+   "t1": 9.0,
+   "text": "தோசை!",
+   "pos": 0.8,
+   "size": 80,
+   "bold": 2
+  },
+  {
+   "t0": 9.0,
+   "t1": 9.9,
+   "text": "பதில்: தோசை!",
+   "pos": 0.8,
+   "size": 80,
+   "bold": 2
+  },
+  {
+   "t0": 9.95,
+   "t1": 10.9,
+   "text": "இப்போ பிறை நிலா!",
+   "pos": 0.8,
+   "size": 80,
+   "bold": 2
+  },
+  {
+   "t0": 10.95,
+   "t1": 12.7,
+   "text": "இப்போ… அமாவாசை!",
+   "pos": 0.8,
+   "size": 80,
+   "bold": 2
+  },
+  {
+   "t0": 12.75,
+   "t1": 15.4,
+   "text": "நிலாவா? தோசையா?\nநீங்க என்ன சொன்னீங்க?",
+   "pos": 0.78,
+   "size": 80,
+   "bold": 2
+  }
+ ]
+}
