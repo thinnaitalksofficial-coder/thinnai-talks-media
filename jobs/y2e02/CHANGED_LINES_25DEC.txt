@@ -1,0 +1,5 @@
+Forest fable E02 v11 — changed Tamil lines (25 Dec)
+l10 Ponni: குஞ்சு வர்ற வரை உள்ளேதான்!
+l11 Chinna: அப்போ… சாப்பாடு?!
+l12 Chinna (and TOP text): நீங்கன்னா உடைச்சிருப்பீங்களா, கேட்டிருப்பீங்களா?
+(l8, l9 unchanged from v10, already spell-checked 24 Dec)

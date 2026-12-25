@@ -1,0 +1,71 @@
+{
+ "model": "bulbul:v3",
+ "language_code": "ta-IN",
+ "sample_rate": 48000,
+ "gap_seconds": 0.3,
+ "voices": {
+  "narrator": {
+   "speaker": "tarun",
+   "pace": 0.95
+  },
+  "caller": {
+   "speaker": "rahul",
+   "pace": 1.1
+  },
+  "kamalam": {
+   "speaker": "priya",
+   "pitch": -0.2,
+   "pace": 0.95
+  },
+  "vetri": {
+   "speaker": "aayan",
+   "pace": 1.0
+  }
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "caller",
+   "text": "பாட்டி, பேரன் ஆஸ்பத்திரியில! பணம் வேணும்!",
+   "mood": "excited",
+   "slot_s": 3.1
+  },
+  {
+   "id": "l2",
+   "who": "kamalam",
+   "text": "இருங்க… வெற்றீ!",
+   "mood": "curious",
+   "slot_s": 1.2
+  },
+  {
+   "id": "l3",
+   "who": "vetri",
+   "text": "என்ன பாட்டி?",
+   "mood": "surprised",
+   "slot_s": 1.4
+  },
+  {
+   "id": "l4",
+   "who": "kamalam",
+   "text": "அவன் இங்க பல் தேய்க்கிறான்பா!",
+   "mood": "teasing",
+   "slot_s": 2.2
+  },
+  {
+   "id": "l5",
+   "who": "narrator",
+   "text": "எப்பொருள் யார்யார்வாய்க் கேட்பினும், அப்பொருள் மெய்ப்பொருள் காண்ப தறிவு.",
+   "mood": "calm",
+   "slot_s": 4.4
+  },
+  {
+   "id": "l7",
+   "who": "kamalam",
+   "text": "மறுபடியும் பேரனா?",
+   "mood": "dry, knowing, amused",
+   "slot_s": 1.4,
+   "changed": "24dec NEW"
+  }
+ ],
+ "_note": "kural03 script v4 / animatic v3 (24 Dec 2026): l6 'முதல்ல உண்மை, அப்புறம்தான் பணம்!' DROPPED; l7 Kamalam NEW (marked changed). l1–l5 unchanged, already voiced in voice-kural03-49 (reuse those). v3 file = voice_v3.json."
+}

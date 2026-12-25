@@ -9,3 +9,9 @@ Timeline: 0–3.0 Paati leans out (clue 1 on top) · 3.0–5.0 tilt from Malar t
 | 5a (7.9–8.6) | r5.png | Paati swings the plate with the dosa out and holds it up to camera; small push-in; no steam | 125 |
 Total 250 credits (cap 450). Everything else stays code moves (tilt, push, punch-in, match composite).
 Known weak spots for judges to weigh: r1's courtyard floor is shiny (reads as polished stone, not water); Kavin's empty-plate shot (r7) is a little lighter than the rest; no laugh SFX (code-made sound only).
+
+## v5 (25 Dec) — /home/claude/work/p09/P09_animatic_v5_9x16.mp4
+16.3 s, answer heard 8.05 s (Kavin "தோசை!"), check.py PASS (-13.8 LUFS, peak -1.4 dBTP) → check_animatic_v5.json. Sheets: p09_animatic_v5_contact_sheet.jpg, p09_animatic_v5_first3s.jpg. Plan: plan_vk_v5.json.
+Changes from v4 (gate 2 v4: 7.6 · 7.7 · 8.1): 1) two-shot opening: Paati leaning out of the dusk doorway 0–0.8 s (push-in) → hard cut to the round moon close-up 0.8–1.6 s (with a soft whoosh) → closer Paati face 1.6–3.0 s; frame 1 moves. 2) Top clue caption shortened to 4 words in 2 lines, size 88: "வட்டமா இருப்பேன்… / உடம்பெல்லாம் ஓட்டை!" (the "நான் யார்?" line dropped from the card; it stays in the voice). 3) End question names the moon guess: "நிலாவா? தோசையா? / நீங்க என்ன சொன்னீங்க?" (12.7–15.5 s). Spoken end line s7 is unchanged ("உங்க வீட்டு தோசை எந்த ஷேப்?") — if judges want voice and text to match, a new s7 line is a free Sarvam re-run.
+Planned clips unchanged: shot 1 Paati leans out + shot 5a plate swing ≈ 250 OpenArt credits, only after a pass.
+Stills: all 10 re-exported from the logged Canva designs into jobs/p09/img (the old /home/claude/work folder was gone); no new pictures.

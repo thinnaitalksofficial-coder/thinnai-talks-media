@@ -52,13 +52,6 @@
    "slot_s": 2.2
   },
   {
-   "id": "l5",
-   "who": "narrator",
-   "text": "எப்பொருள் யார்யார்வாய்க் கேட்பினும், அப்பொருள் மெய்ப்பொருள் காண்ப தறிவு.",
-   "mood": "calm",
-   "slot_s": 4.4
-  },
-  {
    "id": "l7",
    "who": "kamalam",
    "text": "மறுபடியும் பேரனா?",
@@ -67,5 +60,5 @@
    "changed": "24dec NEW"
   }
  ],
- "_note": "kural03 script v4 / animatic v3 (24 Dec 2026): l6 'முதல்ல உண்மை, அப்புறம்தான் பணம்!' DROPPED; l7 Kamalam NEW (marked changed). l1–l5 unchanged, already voiced in voice-kural03-49 (reuse those). v3 file = voice_v3.json."
+ "_note": "kural03 script v5 (25 Dec 2026): l5 narrator kural reading DROPPED (kural shown on screen in a lower band over moving shots instead of a 4.4 s still card). l7 Kamalam (24 Dec, not yet voiced) kept, moved to 10.7 s. l1-l4 reuse voice-kural03-49. v4 file = voice_v4.json."
 }

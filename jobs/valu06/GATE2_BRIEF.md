@@ -18,3 +18,12 @@ Safety: no vehicles/water/fire; no readable text in frames; pet rule — Valu to
 16.0 s, check.py PASS (-14.6 LUFS, peak -1.2). Sheets: valu06_animatic_v2_contact_sheet.jpg, valu06_animatic_v2_first3s.jpg (same folder).
 Free fixes: 1) wall_v2.png = wall.png with the old peg drawing painted out and the SAME reveal drawing (drawing.png paper, same artwork/colours/ground) composited on the cloth peg in code. 2) Crooked ear checked in all 8 stills: folded ear is screen-right in every front view (his left); in the hug profile it is the near ear (his left) — no mirroring needed. Collar + brass bell correct everywhere. 3) No hold > 2.5 s: Malar-sad split 2.4–3.7 wide push + 3.7–5.0 face punch-in; ending = wall 11.0–12.6 → Valu proud close (beside.png) 12.6–13.9 → wall punch-in on the drawing 13.9–15.0 → end card pull-out 15.0–16.0. 4) End question box moved to the lower third (pos 0.70), end card 0.74: nothing covers the wall art.
 Planned clips unchanged (shots 1, 4, 6 ≈ 375 credits).
+
+## v4 (25 Dec) — /home/claude/work/valu06/VALU06_animatic_v4_9x16.mp4 (plan jobs/valu06/plan_vk_v4.json)
+16.0 s, check.py PASS (-14.6 LUFS, peak -1.2 dBTP). Sheets: valu06_animatic_v4_contact_sheet.jpg, valu06_animatic_v4_first3s.jpg.
+Rebuilt the lost v2/v3 (work folder was wiped) and added the v4 fixes:
+1) Hook: one short top card only, "வாலு ஏன் இதையே / கொண்டு வர்றான்?" (5 words), 0–1.4 s, no subtitle under it; low subtitle starts 1.4 s.
+2) hook_face_v4.png redrawn in Canva in the same painted style as the other stills (crooked left ear screen-right, red collar + brass bell, plain paper ball, cane basket).
+3) wall_v4.png: old peg drawing painted out; the SAME drawing.png artwork hung on the peg ~1.55x the old size (455x644 px), clear of all faces.
+4) v2/v3 kept: Malar-sad 2.4–5.0 = 3 cuts (wide push 0.8 s → face punch-in 0.9 s → Valu looking up 0.9 s); no hold > 2.5 s; ending wall 11.0–12.6 → Valu proud close 12.6–13.9 → punch-in on the wall drawing 13.9–15.0 → end card pull-out 15.0–16.0; end question box pos 0.70, end card 0.74, nothing over the wall art.
+Planned clips unchanged: shots 1, 4, 6 ≈ 375 credits (only after a gate-2 pass). 0 credits spent.

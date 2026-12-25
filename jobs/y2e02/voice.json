@@ -26,11 +26,20 @@
  },
  "lines": [
   {
-   "id": "l6",
+   "id": "l10",
    "who": "ponni",
-   "text": "நான் மாசக்கணக்கா உள்ளேதான்… இப்போ பறக்கவே முடியாது!",
-   "mood": "warm, a little stern",
-   "slot_s": 3.65
+   "text": "குஞ்சு வர்ற வரை உள்ளேதான்!",
+   "mood": "warm, matter-of-fact, a little proud",
+   "slot_s": 1.7,
+   "changed": "25dec NEW"
+  },
+  {
+   "id": "l11",
+   "who": "chinna",
+   "text": "அப்போ… சாப்பாடு?!",
+   "mood": "worried, wide-eyed",
+   "slot_s": 1.1,
+   "changed": "25dec NEW"
   },
   {
    "id": "l8",
@@ -49,12 +58,13 @@
    "changed": "24dec NEW"
   },
   {
-   "id": "l7",
+   "id": "l12",
    "who": "chinna",
-   "text": "உங்க வீட்ல கேட்காம உதவி பண்ணி சொதப்பினது யாரு?",
-   "mood": "playful",
-   "slot_s": 3.35
+   "text": "நீங்கன்னா உடைச்சிருப்பீங்களா, கேட்டிருப்பீங்களா?",
+   "mood": "playful, to camera",
+   "slot_s": 3.0,
+   "changed": "25dec NEW"
   }
  ],
- "_note": "y2e02 script v10 (24 Dec 2026): l5 ('ஓ… சாரி பொன்னி!') and l6b ('பழம் தரட்டுமா?') DROPPED; l8 Ponni + l9 Chinna NEW (marked changed). l6, l7 = v9 lines (never voiced, still need voice). l1, l2 reused from voice-y2e02-47; l3, l4 from voice-y2e02-42. v9 file = voice_v9.json."
+ "_note": "y2e02 script v11 (25 Dec 2026): l6 (fact, 3.65 s) and l7 (end question) DROPPED; l10 Ponni fact (1.7 s), l11 Chinna open question, l12 end question NEW. l8, l9 from v10 (never voiced). l1-l2 reuse voice-y2e02-47, l3-l4 reuse voice-y2e02-42. v10 file = voice_v10.json."
 }

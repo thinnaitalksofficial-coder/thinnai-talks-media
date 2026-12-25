@@ -1,3 +1,27 @@
+# Y2 குறிஞ்சிக் காட்டுக் கதைகள் — E02 "கேட்டுட்டு உதவு" — script v11 (25 Dec 2026), 19.0 s, 9:16 — overrides v10 and older below
+Why v11: v10 gate 1 = 7.3 · 7.1 · 7.0 (twist needs explaining, 3.6 s fact stretch, story closes after 6 s). v11: (1) frame 1 is the strange thing itself — the whole sealed mud wall with a yellow beak poking out of a slit (s4 wide), so nothing needs explaining later; (2) the fact is ONE 1.7 s beat said by Ponni ("குஞ்சு வர்ற வரை உள்ளேதான்!") with the black-and-white feather drifting past; (3) a new open question right after the twist — Chinna: "அப்போ… சாப்பாடு?!" (how does she eat for months?) — is only answered by the fig handover at ~14.5 s; (4) two-sided end question (break it or ask first?). 3 new lines (l10, l11, l12); l8, l9 from v10; l1–l4 reused audio, l3/l4 moved 0.2–0.4 s earlier.
+Hook: TOP "பொன்னியை உள்ள பூட்டினது யாரு? 🤔" over the sealed wall + beak; l1 is the same shocked question.
+
+| # | Time | Picture (still / motion) | Voice / on-screen text / sound |
+|---|---|---|---|
+| 1 | 0.0–1.2 | s4 WIDE STILL, fast push-in: whole sealed mud wall on the trunk, yellow beak tip poking out of the slit, warm glow inside | TOP "பொன்னியை உள்ள பூட்டினது யாரு? 🤔" (0.0–5.5) · l1 Chinna (reused 47) from 0.1 · gasp sting |
+| 1b | 1.2–2.45 | s1 + PLANNED MOTION clip A: Chinna beside the hollow, gasps, paw to mouth | (l1 continues to ~2.4) |
+| 2 | 2.45–3.9 | s2 STILL + small shake: Chinna pats the wall with both paws | l2 Chinna (reused 47) 2.45: "பொன்னி! நான் திறந்து விடுறேன்!" · pat-pat |
+| 3 | 3.9–5.5 | s3 STILL, ease paws → eye: Kannu knocks politely, Chinna's paws stop | l3 Kannu (reused 42) 3.9: "இரு… கேட்டுப் பாப்போம்." · two soft knocks |
+| 4 | 5.5–7.9 | s4 tight + PLANNED MOTION clip B: Ponni's beak pushes out of the slit | l4 Ponni (reused 42) 5.55: "நானேதான் பூசினேன்! உள்ள என் முட்டை இருக்கு!" — **twist heard ~5.7 s** · pop + chime |
+| 5 | 7.9–9.6 | s4 wide crop STILL + push: moon icons flick crescent → full → crescent (code); one black-and-white flight feather drifts past the slit | **l10 Ponni (NEW) 7.95: "குஞ்சு வர்ற வரை உள்ளேதான்!"** (the one fact beat, 1.7 s) |
+| 5b | 9.6–10.8 | s5 STILL, punch-in: Chinna frozen, paws up, eyes wide | **l11 Chinna (NEW) 9.65: "அப்போ… சாப்பாடு?!"** · low "uh-oh" note |
+| 6 | 10.8–13.1 | s4 tight crop STILL (beak only, tighter than shot 4), punch-in: beak taps the wall twice, points at Chinna | l8 Ponni (v10) 10.85: "திறக்காத… தினமும் பழம் கொண்டு வா!" · two beak taps |
+| 7 | 13.1–14.3 | s6 STILL: Chinna snaps to attention, ripe wild fig held up | l9 Chinna (v10) 13.15: "தினமும் வருவேன்!" · boing |
+| 8 | 14.3–15.6 | PLANNED MOTION clip C from s6: Ponni's beak takes the fig through the slit (answers "சாப்பாடு?"), Kannu smiles | soft chime |
+| 9 | 15.6–19.0 | s7 STILL, branch crop (no sky/drop): Chinna winks to camera, second fig under his arm | **l12 Chinna (NEW) 15.7: "நீங்கன்னா உடைச்சிருப்பீங்களா, கேட்டிருப்பீங்களா?"** · TOP from 15.6: same words + 👇 · flute out |
+
+Dropped from v10: l6 "நான் மாசக்கணக்கா உள்ளேதான்… இப்போ பறக்கவே முடியாது!" (3.65 s fact stretch — "can't fly" is now shown by the feather), l7 old end question. No moral text.
+Pictures: all reused (s1, s2, s3, s4 ×4 crops, s5, s6, s7). No new Canva stills needed. s8 not used.
+Fact (true): the female great hornbill seals herself in the nest hollow until the chick is ready and moults her flight feathers there; the male feeds her fruit (often figs) through the slit.
+Planned motion (gate 3, only after gate 2 passes): A s1 gasp, B s4 beak out, C s6 fig handover — OpenArt Kling 3.0 std ×3 ≈ 300–375 credits (4 s ≈ 100, 5 s ≈ 125).
+Safety: tight on the trunk, no ground/drop/sky, patting/knocking only, fig = natural food, egg never shown. Continuity as v10 (s6/s7 locked to s1).
+
 # Y2 குறிஞ்சிக் காட்டுக் கதைகள் — E02 "கேட்டுட்டு உதவு" — script v10 (24 Dec 2026), 19.2 s, 9:16 — overrides v9 and older below
 Why v10: v9 gate 1 = 8.1 · 7.7 · 8.2 — one judge under 8.0 for the stock "helper says sorry" beat. v10 drops "ஓ… சாரி பொன்னி!" and "பழம் தரட்டுமா?". Instead Ponni, stuck inside, turns Chinna's energy into a DAILY JOB ("திறக்காத… தினமும் பழம் கொண்டு வா!") — the squirrel becomes her fruit-runner (the job the male hornbill really does). The drifting feather is now black-and-white (a real great-hornbill flight feather), so "she can't fly" is seen, not only said. 2 new lines (l8 Ponni, l9 Chinna); l6, l7 kept from v9; l1–l4 reused audio. Shots 1–5b unchanged from v9.
 Hook: top text only "பொன்னியை உள்ள பூட்டினது யாரு? 🤔"; l1 is the same shocked question.
