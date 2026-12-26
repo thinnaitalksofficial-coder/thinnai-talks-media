@@ -21,3 +21,7 @@
 - Next: gate 2 again (3 judges + continuity). Motion plan unchanged in count: k1, k3, k4a ≈ 300 credits after a pass.
 - 24 Dec: script v4 (for animatic v3) written — l6 dropped; phone buzzes again at 11.9 and Kamalam answers 'மறுபடியும் பேரனா?' (l7 NEW, 12.4–13.8), last frame phone at ear loops to frame 1; 13.9 s; kural 8.0–12.35, meaning 2.55 s; shot 7 reuses k4a (0 new pictures). voice.json v4 (v3 = voice_v3.json). Next: spell check CHANGED_LINES_24DEC.md → gate 1 (GATE1_BRIEF_24DEC.md) → voice l7 only → animatic v3.
 - 25 Dec v5: kural text exact (drop the trailing period in plan_vk.json when rebuilding). Gate 1: 7.4 · 7.8 · 7.7 = 7.63, safety PASS — not passed. Judges: opening caller line too long (cut to ≤ 2 s or cold-open on something odd), scam idea is stock, from 9.3 s kural + meaning + question + subtitle compete — one text block at a time; add a short new caller line before "மறுபடியும் பேரனா?".
+
+## 26 Dec 2026 — daily run script fork
+- v6 written (script.md top block): odd cold open — the real Vetri sits beside paati while the phone "Vetri" claims to be in hospital; paati hands him the phone; he answers. One text block at a time; new caller line (பேத்தி) before the comeback. 16.4 s, kural 423 exact, "குறள் எண் 423" on screen 6.6–9.0. 4 new pictures (k1n, k2n, k3n, k7n). Changed lines: CHANGED_LINES_26DEC.md. Gate-1 brief: GATE1_BRIEF_26DEC.md.
+- NOT YET CHECKED: separate spell check + 3 gate-1 judges must be run by the parent (this fork may not start sub-agents). 0 credits.

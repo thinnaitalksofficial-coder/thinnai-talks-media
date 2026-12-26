@@ -1,3 +1,23 @@
+## v6 (26 Dec) — new trouble shape after v5 gate 1 (7.4 / 7.8 / 7.7) — 16.4 s
+Why v6: judges kept calling the "grandson in hospital" call a stock scam story, the caller opening ran 3.2 s, and up to 4 text layers competed from 9.3 s. v6 keeps the same family and place (Kamalam paati and grandson Vetri, the wooden swing in their front room) and the same kural (423), but changes the shape: an ODD COLD OPEN — the real Vetri is sitting RIGHT BESIDE paati on the swing while the phone (on speaker, held between them) shouts that "Vetri" is in hospital. The comedy is not "spot the scam" but paati handing the phone to the real Vetri, who answers it. ONE text block on screen at a time (no subtitle under a card, no CTA over the kural).
+Hook (0–1.8): Kamalam and Vetri side by side on the swing, both staring at the phone held between them (**KEY MOTION clip**: swing sways, both heads lean in) · l1 caller (speaker filter) 0.0–1.8 · TOP 0–1.8 "ஆஸ்பத்திரியில பேரனா?! 😳" (asks; does not tell that the real Vetri is the one beside her or what she will do)
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–1.8 | k1n (NEW): Kamalam + Vetri side by side on the swing, phone on speaker held between them, both lean in | crackle · **l1 caller 0.0–1.8** · TOP hook only | **KEY MOTION 1** |
+| 2 | 1.8–3.4 | k2n (NEW): Kamalam slowly turns her head to Vetri, one eyebrow up; Vetri blinks, shrugs | **l2 Kamalam (whisper) 1.9–3.3** · subtitle only | punch-in |
+| 3 | 3.4–5.6 | k3n (NEW): Kamalam calmly hands the phone to Vetri; he takes it, deadpan | **l3 Vetri 3.5–5.5** (into the phone) · subtitle only | **KEY MOTION 2 (twist)** |
+| 4 | 5.6–6.6 | k5 (reuse): both burst out laughing, swing rocks | call-cut beep 5.6 · laugh foley · no text | push-in |
+| 5 | 6.6–9.0 | k6 (reuse, Kamalam laughing close-up) → k5 Vetri side at 7.8 | l5 narrator 6.7–10.9 (kural, exact) · ONE block: chip "குறள் எண் 423" + both kural lines | slow push |
+| 6 | 9.0–11.0 | k5 two-shot | (l5 continues) · ONE block replaces it: meaning "யார் சொன்னாலும், உண்மையைக் கண்டுபிடிப்பதே அறிவு" | slow push |
+| 7 | 11.0–12.6 | k7n (NEW): the phone rings again in Vetri's palm (screen dark); both look at it | ring · **l6 caller (NEW, speaker filter) 11.1–12.5** · subtitle only | punch-in |
+| 8 | 12.6–14.4 | k4a (reuse): Kamalam takes the phone to her ear, dry grin | **l7 Kamalam (NEW) 12.7–14.3** · subtitle only · Vetri snort-laugh | punch-in |
+| 9 | 14.4–16.4 | k1n tight (loops into frame 1): both lean back on the swing, grinning | TOP CTA only "உங்களுக்கு இப்படி ஒரு போன் வந்திருக்கா? 👇" | pull-out |
+Twist 3.4–5.5 s (the real Vetri answers), laugh 5.6 s, kural 6.6–11.0 (meaning 2.0 s), comeback 12.7 s, end 16.4 s. Clips (only after gate 2): k1n swing sway + lean-in, k3n phone hand-over, k4a phone to ear ≈ 3 × 100–113 credits.
+Kural 423 (அறிவுடைமை), unchanged, exact: எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள் / மெய்ப்பொருள் காண்ப தறிவு.
+
+Lines (v6): l1 caller பாட்டி! நான்தான் வெற்றி… ஆஸ்பத்திரியில! · l2 Kamalam நீ எப்போடா ஆஸ்பத்திரி போன? · l3 Vetri ஹலோ… நான்தான் வெற்றி. நீங்க யாரு? · l5 narrator (kural, exact) · l6 caller (NEW) பாட்டி, நான் உங்க பேத்தி! · l7 Kamalam எனக்கு பேரன் மட்டும்தான்மா!
+New pictures: k1n, k2n, k3n, k7n (same Kamalam and Vetri looks, same swing room as k4a/k5/k6). Safety: phone screen always dark (no numbers, apps, bank names), caller never shown, no stove/lamp/flame, no hospital pictures, nobody near water/vehicles.
 ## v5 (25 Dec) — after v4 gate 1 (7.6 · 7.2 · 6.9) — 12.4 s
 Why v5: judges said a 4.4 s still kural card sat after the punch line. v5 has NO still card: the kural rides in a lower gold band over moving shots, and Paati's comeback lands inside it. The narrator's 4.4 s reading (l5) is dropped — the punch line, the phone buzzing again and "மறுபடியும் பேரனா?" now run back to back (8.0–12.4). Same cast, same flat, all pictures reused (0 new). The scam idea stays; what is fresh is that Kamalam is a step ahead — the comeback, not the lesson, ends the video. "குறள் எண் 423" + both kural lines on screen 8.0–12.4 (4.4 s, over 3 shots), meaning line 9.3–12.4.
 Hook (0–3.2): Kamalam paati on the swing, phone to ear, shocked (KEY MOTION clip) + TOP "பேரன் ஆஸ்பத்திரியில… பணம் அனுப்பலாமா?"

@@ -1,0 +1,3 @@
+# Gate 1 brief (26 Dec 2026) — score the script + shot list ALONE (top block of y1e03/script.md), assuming the KEY MOTION shots move.
+Score each 0–10 (one decimal): hook (does the first 2 s stop the scroll WITHOUT giving away the twist?), when the twist lands, slow stretches, freshness vs stock Shorts, length ≤ 30 s, end question. Safety gate (must PASS): nobody near moving vehicles, water or fire/lamps/stoves; no readable real names, brands, numbers or logos; pet rule (cats never eat or wear human/salty food); child-appropriate. Pass = each judge ≥ 8.0.
+Previous scores: v4 7.8 · 8.2 · 7.9 (wanted: l3 addressed to her husband; end question about news anyone has had)

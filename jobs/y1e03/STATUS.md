@@ -4,3 +4,7 @@
 
 - 22 Dec: v3 line-fit rewrite written (see script.md top block, jobs/REWRITE_22DEC_V3.md); all lines fit their slots. Next: spell check of changed lines → gate 1.
 - 22 Dec v4: judges' named fixes applied (see script.md v4 block); waits for spell check of changed lines + gate 1.
+
+## 26 Dec 2026 — daily run script fork
+- v5 written (script.md top block): l3 "என்னங்க… ரெட்டைப் பெண் குழந்தை!", end line + CTA about good news anyone has had. 17.6 s; pictures, timing and 3 planned clips unchanged. Changed lines: CHANGED_LINES_26DEC.md. Gate-1 brief: GATE1_BRIEF_26DEC.md.
+- NOT YET CHECKED: this fork may not start sub-agents, so the separate spell check + 3 gate-1 judges must be run by the parent (or the next run). 0 credits.
