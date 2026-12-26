@@ -8,3 +8,4 @@
 ## 26 Dec 2026 — daily run script fork
 - v5 written (script.md top block): l3 "என்னங்க… ரெட்டைப் பெண் குழந்தை!", end line + CTA about good news anyone has had. 17.6 s; pictures, timing and 3 planned clips unchanged. Changed lines: CHANGED_LINES_26DEC.md. Gate-1 brief: GATE1_BRIEF_26DEC.md.
 - NOT YET CHECKED: this fork may not start sub-agents, so the separate spell check + 3 gate-1 judges must be run by the parent (or the next run). 0 credits.
+- 26 Dec v5: spell check PASS (separate haiku). Gate 1 (3 haiku judges): 7.0 · 7.0 · 7.0 — NOT PASSED. Problems: stock beat sequence (fear → joy → sweets), top text repeats l1 word for word, 2.0–5.6 s three reaction beats with no new info, slow tail 10.4–17.6 s (two holds), generic end question. Next: face in frame 1 (hand to mouth), text ≠ voice in the hook, cut t5 to ~2 s, drop the sweets beat, a concrete end question, ≤ 15 s.
