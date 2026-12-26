@@ -1,0 +1,351 @@
+{
+ "dur": 15.0,
+ "xf": 0.2,
+ "out": "VALU06_animatic_v7_9x16.mp4",
+ "amb": 0.004,
+ "birds": true,
+ "no_fade_in": true,
+ "cap_style": "hc",
+ "voice_release": "voice-valu06-51",
+ "twist_seen_s": 6.0,
+ "twist_said_s": 6.2,
+ "motion_clips_planned": [
+  {
+   "shot": "1 (0.0-1.4, hook)",
+   "img": "hook_face.png",
+   "prompt": "The orange-and-white cat peeks out from behind the crumpled plain paper ball, then bats it with one paw so it rolls out of frame across the red floor; small bell on his collar jingles. Camera low and still. No text.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 125
+  },
+  {
+   "shot": "4 (5.0-6.0, paw)",
+   "img": "paw.png",
+   "prompt": "The cat's paw gently pushes the crumpled paper ball into the little girl's open palm; her fingers close around it. Camera still, close. No text.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 125
+  },
+  {
+   "shot": "6 (8.8-11.0, hug)",
+   "img": "hug.png",
+   "prompt": "The cat rubs and head-butts the laughing girl's cheek; she hugs him closer, eyes closed, laughing. Camera slow push-in. No text.",
+   "tool": "OpenArt Kling 3.0 std 5 s",
+   "credits": 125
+  }
+ ],
+ "motion_clips_total_credits": 375,
+ "texts": [
+  {
+   "t0": 0.0,
+   "t1": 2.4,
+   "text": "வாலு ஏன் இதையே\nகொண்டு வர்றான்?",
+   "pos": 0.05,
+   "size": 84,
+   "bold": 2
+  },
+  {
+   "t0": 2.4,
+   "t1": 3.2,
+   "text": "நான் வரைஞ்சது குப்பை, வாலு… விடு.",
+   "pos": 0.8,
+   "size": 60
+  },
+  {
+   "t0": 6.0,
+   "t1": 8.8,
+   "text": "அது வாலுவோட படம்!",
+   "pos": 0.05,
+   "size": 84,
+   "bold": 2
+  },
+  {
+   "t0": 6.2,
+   "t1": 8.8,
+   "text": "அது அவன் படம்டி! குப்பை இல்ல.",
+   "pos": 0.8,
+   "size": 60
+  },
+  {
+   "t0": 8.8,
+   "t1": 11.0,
+   "text": "உனக்குப் பிடிச்சிருக்கா, வாலு?",
+   "pos": 0.8,
+   "size": 60
+  },
+  {
+   "t0": 11.0,
+   "t1": 13.8,
+   "text": "உங்க குட்டி வரைஞ்ச படத்தை\nமுதல்ல ரசிச்சது யாரு?",
+   "pos": 0.78,
+   "size": 62
+  }
+ ],
+ "voice": [
+  {
+   "id": "skitter",
+   "t": 0.0,
+   "vol": 0.8
+  },
+  {
+   "id": "bell",
+   "t": 0.1,
+   "vol": 0.6
+  },
+  {
+   "id": "s1",
+   "t": 0.2
+  },
+  {
+   "id": "s2",
+   "t": 2.4
+  },
+  {
+   "id": "bell",
+   "t": 5.0,
+   "vol": 0.5
+  },
+  {
+   "id": "crinkle",
+   "t": 5.2,
+   "vol": 0.8
+  },
+  {
+   "id": "pad",
+   "t": 6.0,
+   "vol": 1.0
+  },
+  {
+   "id": "ting",
+   "t": 6.0,
+   "vol": 0.75
+  },
+  {
+   "id": "s4",
+   "t": 6.2
+  },
+  {
+   "id": "s5",
+   "t": 8.8
+  },
+  {
+   "id": "purr",
+   "t": 8.9,
+   "vol": 0.7
+  },
+  {
+   "id": "pad",
+   "t": 11.0,
+   "vol": 0.7
+  },
+  {
+   "id": "s7",
+   "t": 11.2
+  },
+  {
+   "id": "bell",
+   "t": 13.8,
+   "vol": 0.6
+  },
+  {
+   "id": "bell",
+   "t": 6.0,
+   "vol": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 0.7,
+   "img": "hook_face.png",
+   "from": [
+    0.52,
+    0.4,
+    1.8
+   ],
+   "to": [
+    0.52,
+    0.43,
+    2.35
+   ],
+   "shake": 7,
+   "cut": true
+  },
+  {
+   "t0": 0.7,
+   "t1": 1.4,
+   "img": "hook_face.png",
+   "from": [
+    0.45,
+    0.55,
+    1.35
+   ],
+   "to": [
+    0.4,
+    0.62,
+    1.5
+   ],
+   "cut": true
+  },
+  {
+   "t0": 1.4,
+   "t1": 2.4,
+   "img": "kavin.png",
+   "from": [
+    0.5,
+    0.35,
+    1.5
+   ],
+   "to": [
+    0.5,
+    0.25,
+    2.0
+   ],
+   "cut": true
+  },
+  {
+   "t0": 2.4,
+   "t1": 3.2,
+   "img": "malar_sad.png",
+   "from": [
+    0.5,
+    0.55,
+    1.0
+   ],
+   "to": [
+    0.47,
+    0.5,
+    1.15
+   ],
+   "cut": true
+  },
+  {
+   "t0": 3.2,
+   "t1": 4.1,
+   "img": "malar_sad.png",
+   "from": [
+    0.42,
+    0.36,
+    1.9
+   ],
+   "to": [
+    0.42,
+    0.34,
+    2.15
+   ],
+   "cut": true
+  },
+  {
+   "t0": 4.1,
+   "t1": 5.0,
+   "img": "malar_sad.png",
+   "from": [
+    0.78,
+    0.5,
+    2.0
+   ],
+   "to": [
+    0.78,
+    0.47,
+    2.25
+   ],
+   "cut": true
+  },
+  {
+   "t0": 5.0,
+   "t1": 6.0,
+   "img": "paw.png",
+   "from": [
+    0.55,
+    0.55,
+    1.1
+   ],
+   "to": [
+    0.55,
+    0.62,
+    1.35
+   ],
+   "cut": true
+  },
+  {
+   "t0": 6.0,
+   "t1": 7.3,
+   "img": "drawing.png",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.45,
+    1.4
+   ],
+   "cut": true,
+   "flash": 6.0,
+   "shake": 3
+  },
+  {
+   "t0": 7.3,
+   "t1": 8.8,
+   "img": "beside.png",
+   "from": [
+    0.3,
+    0.78,
+    2.2
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "cut": true
+  },
+  {
+   "t0": 8.8,
+   "t1": 11.0,
+   "img": "hug_v6.png",
+   "from": [
+    0.45,
+    0.4,
+    1.25
+   ],
+   "to": [
+    0.4,
+    0.33,
+    1.55
+   ],
+   "cut": true
+  },
+  {
+   "t0": 11.0,
+   "t1": 13.8,
+   "img": "wall_v6.png",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.45,
+    0.33,
+    1.45
+   ],
+   "cut": true
+  },
+  {
+   "t0": 13.8,
+   "t1": 15.0,
+   "img": "beside.png",
+   "from": [
+    0.55,
+    0.42,
+    1.55
+   ],
+   "to": [
+    0.55,
+    0.4,
+    1.85
+   ],
+   "cut": true
+  }
+ ]
+}
