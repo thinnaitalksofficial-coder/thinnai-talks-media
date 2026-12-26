@@ -149,5 +149,5 @@ for k in range(int(P['dur'] / 2.3) if P.get('birds', True) else 0):  # gentle bi
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'f64le', '-ar', str(SR), '-ac', '1', '-i', '-', f'{ep}/mix_v.wav'], input=np.clip(mix, -1, 1).tobytes(), check=True)
 out = f"{ep}/{P['out']}"
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', f'{ep}/video_v.mp4', '-i', f'{ep}/mix_v.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
-                '-af', 'loudnorm=I=-13.6:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', out], check=True)
+                '-af', 'loudnorm=I=-13.6:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', out], check=True)
 print(out)
