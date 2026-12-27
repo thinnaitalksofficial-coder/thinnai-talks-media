@@ -1,3 +1,24 @@
+## v6 (27 Dec) — new letter twist after v5 gate 1 (7.0 · 7.0 · 7.0) — 13.9 s
+Why v6: judges called the night-telegram twins story a stock fear → joy → sweets sequence, with hook text repeating the voice and a 7 s slow tail. v6 keeps the series cast and place (Sundaram the postman, Ponnaiyan and Selvi, their blue door under the electric bulb at dusk) but changes the letter: a letter posted FORTY YEARS AGO finally arrives. Inside: "என்னைக் கட்டிக்கிறீங்களா?" — a marriage proposal, and the sender is Selvi herself, now his wife of forty years. No fear beat, no tears, no sweets; comedy and warmth.
+Title idea: நாப்பது வருஷம் லேட்டான கடிதம் 💌 | அஞ்சல் அண்ணா
+Hook (0–2.4): Sundaram's FACE in frame 1 — close-up at the blue door under the bulb, holding up a yellowed, dusty envelope, eyes wide (**KEY MOTION**: he lifts it and blows the dust off) · l1 Sundaram · TOP "யாரோட கடிதம்? யாருக்கு? 💌" (asks; text ≠ voice; does not tell who sent it)
+
+| # | Time | Picture | Voice / text / sound | Motion |
+|---|---|---|---|---|
+| 1 | 0–2.4 | t1n (NEW): Sundaram face close-up, yellowed envelope held up beside his face, dust puff | dust puff + soft creak · **l1 Sundaram 0.1–2.4** · TOP hook only | **KEY MOTION 1** |
+| 2 | 2.4–4.2 | t2n (NEW): Ponnaiyan in the doorway opens the letter (paper back to camera), eyebrows shoot up | paper rustle · **l2 Ponnaiyan (reading aloud) 2.5–4.2 — the letter is a proposal** · subtitle only | **KEY MOTION 2** |
+| 3 | 4.2–5.5 | t3n (NEW): he turns slowly to Selvi behind him; she freezes and pulls her saree end over her mouth | **l3 Ponnaiyan 4.2–5.5 — TWIST: the sender is Selvi** · sting · subtitle only | punch-in |
+| 4 | 5.5–8.0 | t4n (NEW): Selvi lowers the saree end, shy then cheeky smile | **l4 Selvi 5.5–8.0** · Sundaram chuckle · subtitle only | **KEY MOTION 3** |
+| 5 | 8.0–10.0 | t5n (NEW): Ponnaiyan grins, letter pressed to his chest, leans toward Selvi | **l5 Ponnaiyan 8.0–9.9** · subtitle only | push-in |
+| 6 | 10.0–11.9 | t6n (NEW): Sundaram close, laughing, nods to camera | **l6 Sundaram 10.0–11.8** · soft music in · subtitle only | slow push |
+| 7 | 11.9–13.9 | t7n (NEW): warm wide of the blue door: Selvi swats Ponnaiyan with the letter, Sundaram laughing on the step | TOP CTA only "உங்க வீட்டுல முதல்ல காதலைச் சொன்னது யாரு — அப்பாவா, அம்மாவா? 👇" | slow pull-out |
+Letter twist in the first 2.4 s (forty years late) + proposal at 2.5 s, sender twist 4.2 s, her comeback 5.5–8.0, tail 2.0 s, end 13.9 s. End question is concrete and two-sided (dad or mum).
+Lines (v6): l1 Sundaram நாப்பது வருஷம் லேட்டான கடிதம்! · l2 Ponnaiyan என்னைக் கட்டிக்கிறீங்களா? · l3 Ponnaiyan செல்வி… நீயா?! · l4 Selvi அது வரல… அதான் நானே வந்துட்டேன்! · l5 Ponnaiyan பதில் இப்போ சொல்லட்டுமா? · l6 Sundaram தபால் லேட்டு… காதல் இல்ல!
+All lines fit their slots (tools/syllable_fit.py). Voices locked as before (Sundaram gokul, Ponnaiyan rahul, Selvi shreya).
+New pictures t1n–t7n (same Sundaram khaki uniform + grey moustache, same Ponnaiyan and Selvi looks and blue door as E03 v5 stills). Planned motion (gate 3, only after gate 2): t1n dust blow, t2n letter opens, t4n saree end down ≈ 3 × 100–113 credits.
+Safety: envelope, stamp, postmark and letter text never readable (back of paper to camera, blurred); no postal logos; no bicycle, road or vehicles; electric bulb only (no lamp/flame); no real names on screen.
+
+---
 ## v5 (26 Dec) — fixes after v4 gate 1 (7.8 / 8.2 / 7.9) — 17.6 s
 Fixes (judges' named fixes only; pictures, timing and clips unchanged from v4): l3 Selvi now speaks to her husband: "என்னங்க… ரெட்டைப் பெண் குழந்தை!" (she was wrongly calling Ponnaiyan "அண்ணே"); the end question is about good news anyone has had, not telegrams (few viewers ever got one): l6 Selvi "உங்க வீட்டுக்கு வந்த மறக்க முடியாத நல்ல செய்தி எது?" and TOP 14.2–17.6 "உங்க வீட்டுக்கு வந்த மறக்க முடியாத நல்ல செய்தி எது? 👇". Hook unchanged: TOP "ராத்திரியில தந்தி… என்ன செய்தி? 😨" + l1 Ponnaiyan (off-screen) "ராத்திரியில தந்தியா?!" — it asks, it does not tell the news. Same cast (Sundaram the postman, Ponnaiyan, Selvi) and the same blue door under the electric bulb; telegram text never readable; no postal logos; no bicycle/road frame.
 

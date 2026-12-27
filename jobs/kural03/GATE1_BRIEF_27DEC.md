@@ -1,0 +1,4 @@
+# Gate 1 brief (27 Dec 2026) — score the script + shot list ALONE (top block "v7" of kural03/script.md), assuming the KEY MOTION shots move.
+Score each 0–10 (one decimal): hook (does the first 2 s stop the scroll WITHOUT giving away the twist?), when the twist lands, slow stretches, freshness vs stock Shorts (this is a NEW premise: no phone scam), length ≤ 30 s, end question (two-sided?). Safety gate (must PASS): nobody near moving vehicles, water or fire/lamps/stoves; no readable real names, brands, numbers or logos; pet rule; child-appropriate. Kural text must be exact and "குறள் எண் 423" on screen. Pass = each judge ≥ 8.0.
+Previous: v6 5.5 · 5.8 · 5.5 (twist given away in frame 1, stock scam call, 4.4 s kural block over reused shots).
+Known trade-off to judge: the kural is spoken by the characters (kids recite line 1, Saroja finishes line 2) for 4.4 s over moving shots instead of a narrator over a still card.

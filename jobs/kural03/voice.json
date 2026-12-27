@@ -4,61 +4,84 @@
  "sample_rate": 48000,
  "gap_seconds": 0.3,
  "voices": {
-  "narrator": {
-   "speaker": "tarun",
-   "pace": 0.95
-  },
-  "caller": {
-   "speaker": "rahul",
-   "pace": 1.1
-  },
-  "kamalam": {
+  "jaya": {
    "speaker": "priya",
-   "pitch": -0.2,
+   "pace": 1.05
+  },
+  "saroja": {
+   "speaker": "shreya",
+   "pitch": -0.3,
    "pace": 0.95
   },
-  "vetri": {
+  "ilango": {
    "speaker": "aayan",
    "pace": 1.0
+  },
+  "kids": {
+   "speaker": "advait",
+   "pitch": 0.3,
+   "pace": 1.1
   }
  },
  "lines": [
   {
    "id": "l1",
-   "who": "caller",
-   "text": "பாட்டி, பேரன் ஆஸ்பத்திரியில! பணம் வேணும்!",
-   "mood": "excited",
-   "slot_s": 3.1
+   "who": "jaya",
+   "text": "அவன் தனியாதானே இருக்கான்?!",
+   "mood": "whisper",
+   "slot_s": 1.9
   },
   {
    "id": "l2",
-   "who": "kamalam",
-   "text": "இருங்க… வெற்றீ!",
-   "mood": "curious",
+   "who": "saroja",
+   "text": "நேரா கேட்டுடுவோம்!",
+   "mood": "firm",
    "slot_s": 1.2
   },
   {
    "id": "l3",
-   "who": "vetri",
-   "text": "என்ன பாட்டி?",
-   "mood": "surprised",
-   "slot_s": 1.4
+   "who": "ilango",
+   "text": "பாட்டி? கிளாஸ் நடக்குது!",
+   "mood": "whisper",
+   "slot_s": 1.7
   },
   {
    "id": "l4",
-   "who": "kamalam",
-   "text": "அவன் இங்க பல் தேய்க்கிறான்பா!",
-   "mood": "teasing",
-   "slot_s": 2.2
+   "who": "kids",
+   "text": "குட் மார்னிங் சார்!",
+   "mood": "cheerful",
+   "slot_s": 1.1,
+   "note": "laptop speaker filter; layer a second take for a chorus"
+  },
+  {
+   "id": "l5",
+   "who": "ilango",
+   "text": "கனடா பசங்க… அங்க காலை!",
+   "mood": "whisper",
+   "slot_s": 1.9
+  },
+  {
+   "id": "l6",
+   "who": "kids",
+   "text": "எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள்",
+   "mood": "recite",
+   "slot_s": 2.7,
+   "note": "kural 423 line 1, exact; kids recite on the laptop"
   },
   {
    "id": "l7",
-   "who": "kamalam",
-   "text": "மறுபடியும் பேரனா?",
-   "mood": "dry, knowing, amused",
-   "slot_s": 1.4,
-   "changed": "24dec NEW"
+   "who": "saroja",
+   "text": "மெய்ப்பொருள் காண்ப தறிவு",
+   "mood": "wry",
+   "slot_s": 1.6,
+   "note": "kural 423 line 2, exact; to the two neighbours"
+  },
+  {
+   "id": "l8",
+   "who": "jaya",
+   "text": "என் பேரனையும் சேர்த்துக்கோப்பா!",
+   "mood": "sheepish",
+   "slot_s": 1.9
   }
- ],
- "_note": "kural03 script v5 (25 Dec 2026): l5 narrator kural reading DROPPED (kural shown on screen in a lower band over moving shots instead of a 4.4 s still card). l7 Kamalam (24 Dec, not yet voiced) kept, moved to 10.7 s. l1-l4 reuse voice-kural03-49. v4 file = voice_v4.json."
+ ]
 }

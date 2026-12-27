@@ -1,0 +1,3 @@
+# Gate 1 brief (27 Dec 2026) — score the script + shot list ALONE (top block "v6" of y1e03/script.md), assuming the KEY MOTION shots move.
+Score each 0–10 (one decimal): hook (does the first 2 s stop the scroll WITHOUT giving away the twist? postman's face in frame 1?), when the twist lands, slow stretches, freshness vs stock Shorts (v5 was a stock fear → joy → sweets sequence), length ≤ 30 s, end question (concrete?). Safety gate (must PASS): nobody near moving vehicles, water or fire/lamps/stoves; no readable real names, brands, numbers or logos; pet rule; child-appropriate. Pass = each judge ≥ 8.0.
+Previous: v5 7.0 · 7.0 · 7.0 (stock beats, hook text = voice, slow tail, generic end question).

@@ -23,45 +23,45 @@
  "lines": [
   {
    "id": "l1",
-   "who": "ponnaiyan",
-   "text": "ராத்திரியில தந்தியா?!",
-   "mood": "worried",
-   "slot_s": 1.8
+   "who": "sundaram",
+   "text": "நாப்பது வருஷம் லேட்டான கடிதம்!",
+   "mood": "amazed",
+   "slot_s": 2.3
   },
   {
    "id": "l2",
    "who": "ponnaiyan",
-   "text": "மீனாவுக்கு என்னாச்சோ!",
-   "mood": "sad",
-   "slot_s": 2.2
+   "text": "என்னைக் கட்டிக்கிறீங்களா?",
+   "mood": "reading, puzzled",
+   "slot_s": 1.8
   },
   {
    "id": "l3",
-   "who": "selvi",
-   "text": "அண்ணே… ரெட்டைப் பெண் குழந்தை!",
-   "mood": "surprised",
-   "slot_s": 2.2
+   "who": "ponnaiyan",
+   "text": "செல்வி… நீயா?!",
+   "mood": "shocked",
+   "slot_s": 1.3
   },
   {
    "id": "l4",
-   "who": "ponnaiyan",
-   "text": "ரெண்டு பேத்தி! முதல் இனிப்பு உனக்கு!",
-   "mood": "happy",
-   "slot_s": 2.6
+   "who": "selvi",
+   "text": "அது வரல… அதான் நானே வந்துட்டேன்!",
+   "mood": "shy, cheeky",
+   "slot_s": 2.5
   },
   {
    "id": "l5",
-   "who": "sundaram",
-   "text": "முப்பது வருஷத்துல… சிரிப்ப கொண்டு வந்த முதல் தந்தி!",
-   "mood": "happy",
-   "slot_s": 3.7
+   "who": "ponnaiyan",
+   "text": "பதில் இப்போ சொல்லட்டுமா?",
+   "mood": "teasing",
+   "slot_s": 1.9
   },
   {
    "id": "l6",
-   "who": "selvi",
-   "text": "மறக்க முடியாத தந்தி உங்களுக்கு வந்திருக்கா?",
+   "who": "sundaram",
+   "text": "தபால் லேட்டு… காதல் இல்ல!",
    "mood": "warm",
-   "slot_s": 3.3
+   "slot_s": 1.8
   }
  ]
 }
